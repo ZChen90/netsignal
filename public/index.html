@@ -4,22 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NetSignal</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: a trading-desk sheet. Summary strip, then map beside a detail panel, then the feed, the board and the calendar. */
 :root{
-  --bg:#f3f4f1; --panel:#ffffff; --ink:#16212b; --muted:#5d6b76; --line:#d9ddd8;
+  --bg:#f3f4f1; --panel:#ffffff; --ink:#16212b; --muted:#52606a; --line:#d9ddd8; --border:#707d86;
   --accent:#1f4e79; --accent-soft:#e3ecf4;
-  --pos:#1d7a4f; --pos-soft:#e2f2ea; --neg:#b3372f; --neg-soft:#f8e6e3; --flat:#7a8590;
-  --strong:#6d28d9; --strong-soft:#ede7fb; --mod:#b45309; --mod-soft:#fbefd9;
-  --display:"Newsreader",Georgia,serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pos:#17694a; --pos-soft:#e2f2ea; --neg:#a8302a; --neg-soft:#f8e6e3; --flat:#616d77;
+  --strong:#5b21b6; --strong-soft:#ede7fb; --mod:#8f4206; --mod-soft:#fbefd9;
+  --display:ui-serif,"New York","Iowan Old Style",Georgia,serif; --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
-  --bg:#11171c; --panel:#1a2229; --ink:#e7ecef; --muted:#97a4ae; --line:#2c3740;
+  --bg:#11171c; --panel:#1a2229; --ink:#e7ecef; --muted:#a5b1ba; --line:#2c3740; --border:#75828b;
   --accent:#8fbde6; --accent-soft:#1f3345; --pos:#5cc292; --pos-soft:#17332a; --neg:#f0857c; --neg-soft:#3a2020; --flat:#8a96a0; --strong:#b79cf5; --strong-soft:#2a2244; --mod:#f0b057; --mod-soft:#3a2c14;}}
 :root[data-theme="dark"]{color-scheme:dark;
-  --bg:#11171c; --panel:#1a2229; --ink:#e7ecef; --muted:#97a4ae; --line:#2c3740;
+  --bg:#11171c; --panel:#1a2229; --ink:#e7ecef; --muted:#a5b1ba; --line:#2c3740; --border:#75828b;
   --accent:#8fbde6; --accent-soft:#1f3345; --pos:#5cc292; --pos-soft:#17332a; --neg:#f0857c; --neg-soft:#3a2020; --flat:#8a96a0; --strong:#b79cf5; --strong-soft:#2a2244; --mod:#f0b057; --mod-soft:#3a2c14;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);font-variant-numeric:tabular-nums}
@@ -29,6 +27,44 @@ h2{font-size:22px} a{color:var(--accent)} button,select{font:inherit;color:inher
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .muted{color:var(--muted)} .small{font-size:13px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* Redesign, December 2026: new items in the page instead of a dialog on arrival, readable phone layout, larger targets. */
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+header{border-bottom:1px solid var(--line)!important;align-items:center!important}
+header h1{font-size:24px!important}
+header p{font-size:14px}
+#jump{display:flex;gap:2px;padding:3px;border:1px solid var(--border);border-radius:11px;background:var(--panel);align-self:flex-start;max-width:100%;overflow-x:auto}
+#jump a{flex:none;min-height:32px;padding:0 12px;display:inline-flex;align-items:center;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+#jump a:hover{background:var(--accent-soft)}
+.chip{border-color:var(--border)!important;min-height:32px;padding:0 12px!important;display:inline-flex;align-items:center;font-weight:600;font-size:14px}
+#filters select{border-color:var(--border)!important;min-height:32px;border-radius:8px!important}
+.btn{min-height:36px;border-radius:8px!important;font-weight:600}
+.btn.ghost{border-color:var(--border)!important}
+.linkbtn{min-height:24px}
+#map text{font-size:12px!important}
+.tile{border-left-width:1px!important;border-radius:14px!important}
+.ev{border-radius:14px!important}
+.ev.lvl3,.ev.lvl2{border-left-width:1px!important;box-shadow:none!important}
+.ev.lvl3{border-color:var(--strong)!important}.ev.lvl2{border-color:var(--mod)!important}
+.panel{border-radius:14px!important}
+#new{display:flex;flex-direction:column;gap:12px}
+#new[hidden],#new-more[hidden]{display:none}
+#new .hd{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+#new h2{font-size:clamp(22px,3vw,28px)}
+#newlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#new .al{border-left:0!important;border:1px solid var(--mod)!important;border-radius:14px!important;padding:12px 14px!important;gap:6px!important}
+#new .al.l3{border-color:var(--strong)!important}
+#new .acts{display:flex;gap:8px;flex-wrap:wrap}
+#cos{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+@media (max-width:820px){
+  /* The graph cannot be read at this width: the watchlist and connections list take its place. */
+  #mapwrap>.panel:first-child{display:none}
+  #newlist{grid-template-columns:minmax(0,1fr)}
+  .chip,#filters select,.btn,#jump a{min-height:44px}
+  .linkbtn,.ev a,#detail a{min-height:32px;display:inline-flex;align-items:center}
+  header p{display:none}
+}
 </style>
 </head>
 <body>
@@ -59,6 +95,14 @@ header p{margin:4px 0 0;max-width:62ch}
 .bars i:nth-child(1){height:6px}.bars i:nth-child(2){height:9px}.bars i:nth-child(3){height:12px}
 .bars.s1 i:nth-child(-n+1),.bars.s2 i:nth-child(-n+2),.bars.s3 i{opacity:1}
 </style>
+<nav id="jump" aria-label="Sections"><a href="#h-top">Signals</a><a href="#h-map">Connections</a><a href="#h-feed">News</a><a href="#h-board">Impact board</a><a href="#h-cal">Coming up</a><a href="#h-how">How ratings work</a></nav>
+
+<section id="new" aria-labelledby="h-new" hidden>
+  <div class="hd"><h2 id="h-new">New since your last visit</h2><span class="muted small" id="new-sub"></span></div>
+  <div id="newlist"></div>
+  <div class="acts"><button class="btn ghost" type="button" id="new-more" hidden></button><button class="btn ghost" type="button" id="new-read">Mark all as read</button></div>
+</section>
+
 <section aria-labelledby="h-top">
   <h2 id="h-top">Strongest signals now</h2>
   <p class="muted small" style="margin:2px 0 10px">Ratings are estimates from public news. They are not investment advice and can be wrong.</p>
@@ -88,7 +132,7 @@ header p{margin:4px 0 0;max-width:62ch}
 .linkbtn{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer;text-align:left}
 </style>
 <section aria-labelledby="h-map">
-  <h2 id="h-map">Network</h2>
+  <h2 id="h-map">Connections</h2>
   <p class="muted small" style="margin:2px 0 10px">Select a person or company to see its connections and filter the news below.</p>
   <div id="mapwrap">
     <div class="panel">
@@ -180,7 +224,7 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 
 </main>
 <div id="ov" hidden><div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlg-h"><div class="hd"><h2 id="dlg-h">Alerts</h2><div class="small muted" id="dlg-sub"></div></div><div class="bd" id="dlg-bd"></div><div class="ft"><button class="btn ghost" type="button" id="dlg-view">Show in news feed</button><button class="btn" type="button" id="dlg-ok">Got it</button></div></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="d3.min.js"></script>
 <script>
 (function(){
 const GROUPS={tech:["Tech and AI","#1f6fb5"],investor:["Investors","#8a5a00"],official:["Politicians and officials","#7a3fa0"],europe:["European executives","#1d7a4f"],china:["China","#b3372f"]};
@@ -234,7 +278,8 @@ function select(id,scroll){sel=sel===id?null:id;paintMap();renderDetail();render
 function eventsFor(id){return D.events.filter(e=>e.people.includes(id)||e.impacts.some(i=>i.company===id));}
 function renderDetail(){const box=$("detail");
   if(!sel){box.replaceChildren(h("h3",{},"Watchlist"),h("p",{class:"muted small",style:"margin:0"},D.people.length+" people and "+D.companies.length+" companies or market groups."),
-    h("ul",{},D.people.map(p=>h("li",{},h("button",{class:"linkbtn",type:"button",onclick:()=>select(p.id)},p.name),h("span",{class:"muted small"}," "+p.role)))));return;}
+    h("ul",{},D.people.map(p=>h("li",{},h("button",{class:"linkbtn",type:"button",onclick:()=>select(p.id)},p.name),h("span",{class:"muted small"}," "+p.role)))),
+    h("details",{},h("summary",{class:"small",style:"cursor:pointer;min-height:32px"},"Companies and market groups ("+D.companies.length+")"),h("ul",{id:"cos"},D.companies.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(c=>h("li",{},h("button",{class:"linkbtn",type:"button",onclick:()=>select(c.id)},c.name),h("span",{class:"muted small"}," "+(c.ticker?c.ticker+" · ":"")+c.market))))));return;}
   const p=P[sel],c=C[sel];
   const ls=D.links.filter(l=>l.a===sel||l.b===sel).map(l=>{const o=l.a===sel?l.b:l.a;return h("li",{},h("button",{class:"linkbtn",type:"button",onclick:()=>select(o)},name(o)),h("span",{class:"small muted"}," "+l.note));});
   const evs=eventsFor(sel);
@@ -247,7 +292,7 @@ function renderChips(){const mk=(k,l)=>h("button",{class:"chip",type:"button","a
   $("groupchips").replaceChildren(mk("","All"),...Object.entries(GROUPS).map(([k,g])=>mk(k,g[0])));}
 
 function renderFeed(){const dir=$("f-dir").value,str=$("f-str").value,mkt=$("f-mkt").value;
-  $("selchip").replaceChildren(sel?h("button",{class:"chip","aria-pressed":"true",type:"button",onclick:()=>select(sel)},name(sel)+" ✕"):"");
+  $("selchip").replaceChildren(sel?h("button",{class:"chip","aria-pressed":"true",type:"button",onclick:()=>select(sel)},name(sel)+" · clear"):"");
   const ok=i=>(!dir||i.dir===dir)&&(!str||i.strength===str)&&(!mkt||C[i.company].market===mkt);
   const list=D.events.filter(e=>(!grp||e.people.some(p=>P[p].group===grp))&&(!sel||e.people.includes(sel)||e.impacts.some(i=>i.company===sel))&&(!(dir||str||mkt)||e.impacts.some(ok)));
   $("feed").replaceChildren(...(list.length?list.map(evCard):[h("p",{class:"muted"},"No news matches these filters. Clear a filter to see more.")]));}
@@ -276,15 +321,26 @@ function openAlerts(onlyNew){const seen=seenGet();let items=alertItems();if(only
   shown=items.map(x=>x.key);const s=items.filter(x=>x.n===3).length,m=items.length-s;
   $("dlg-h").textContent=onlyNew?"New alerts":"Current alerts";
   $("dlg-sub").textContent=items.length?s+" strong and "+m+" moderate. Ratings are estimates, not advice.":"Nothing with a strong or moderate effect right now.";
-  $("dlg-bd").replaceChildren(...items.map(x=>h("div",{class:"al l"+x.n},h("div",{class:"small",style:"display:flex;gap:8px;flex-wrap:wrap;align-items:center"},tag(x.n),h("span",{class:"muted"},(x.up?"Coming up ":"")+fmt(x.date))),h("div",{class:"t"},x.title),
-    x.up?h("div",{class:"small"},x.note):h("div",{style:"display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center"},x.imp.map(i=>h("span",{class:"small",style:"display:inline-flex;gap:6px;align-items:center"},C[i.company].name,sig(i.dir,i.strength)))))));
+  $("dlg-bd").replaceChildren(...items.map(alertCard));
   $("ov").hidden=false;$("dlg-ok").focus();}
-function closeAlerts(){$("ov").hidden=true;seenAdd(shown);updateBell();}
+function alertCard(x){return (h("div",{class:"al l"+x.n},h("div",{class:"small",style:"display:flex;gap:8px;flex-wrap:wrap;align-items:center"},tag(x.n),h("span",{class:"muted"},(x.up?"Coming up ":"")+fmt(x.date))),h("div",{class:"t"},x.title),
+    x.up?h("div",{class:"small"},x.note):h("div",{style:"display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center"},x.imp.map(i=>h("span",{class:"small",style:"display:inline-flex;gap:6px;align-items:center"},C[i.company].name,sig(i.dir,i.strength))))));}
+// New items are listed in the page; no dialog opens by itself.
+let newAll=false;
+function renderNew(){const seen=seenGet(),items=alertItems().filter(x=>!seen.has(x.key)),box=$("new");
+  box.hidden=!items.length;if(!items.length)return;
+  const s=items.filter(x=>x.n===3).length,m=items.length-s,show=newAll?items:items.slice(0,4);
+  $("new-sub").textContent=s+" strong, "+m+" moderate. Ratings are estimates, not advice.";
+  $("newlist").replaceChildren(...show.map(alertCard));
+  const more=$("new-more");more.hidden=items.length<=4;more.textContent=newAll?"Show fewer":"Show "+(items.length-4)+" more";more.setAttribute("aria-expanded",String(newAll));}
+function closeAlerts(){$("ov").hidden=true;seenAdd(shown);updateBell();renderNew();}
 function updateBell(){const seen=seenGet(),all=alertItems(),n=all.filter(x=>!seen.has(x.key)).length;$("bell").textContent=n?"Alerts ("+n+" new)":"Alerts ("+all.length+")";$("bell").setAttribute("aria-pressed",String(n>0));}
 function setupAlerts(){$("bell").addEventListener("click",()=>openAlerts(false));$("dlg-ok").addEventListener("click",closeAlerts);
   $("dlg-view").addEventListener("click",()=>{closeAlerts();$("h-feed").scrollIntoView({behavior:"smooth",block:"start"});});
   $("ov").addEventListener("click",e=>{if(e.target===$("ov"))closeAlerts();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("ov").hidden)closeAlerts();});
-  updateBell();openAlerts(true);}
+  $("new-more").addEventListener("click",()=>{newAll=!newAll;renderNew();});
+  $("new-read").addEventListener("click",()=>{seenAdd(alertItems().map(x=>x.key));newAll=false;renderNew();updateBell();});
+  updateBell();renderNew();}
 function renderCal(){$("cal").replaceChildren(...D.calendar.slice().sort((a,b)=>a.date.localeCompare(b.date)).flatMap(c=>[h("div",{class:"d"},fmt(c.date)),h("div",{},c.what,h("span",{class:"muted small"}," · "+c.people.map(name).join(", ")),c.expect?h("div",{class:"small",style:"margin-top:3px"},h("span",{class:"sig l"+SV[c.expect.strength]},h("span",{class:"bars s"+SV[c.expect.strength],"aria-hidden":"true"},h("i"),h("i"),h("i")),c.expect.strength[0].toUpperCase()+c.expect.strength.slice(1)+" effect expected")," ",h("span",{class:"muted"},c.expect.companies.map(name).join(", ")+". "+c.expect.note)):null)]));}
 })();
 </script>
