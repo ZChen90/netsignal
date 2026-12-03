@@ -1,0 +1,1123 @@
+{
+  "updated": "2026-12-03",
+  "people": [
+    {
+      "id": "musk",
+      "name": "Elon Musk",
+      "role": "CEO of Tesla and SpaceX",
+      "group": "tech"
+    },
+    {
+      "id": "huang",
+      "name": "Jensen Huang",
+      "role": "CEO of Nvidia",
+      "group": "tech"
+    },
+    {
+      "id": "altman",
+      "name": "Sam Altman",
+      "role": "CEO of OpenAI",
+      "group": "tech"
+    },
+    {
+      "id": "abel",
+      "name": "Greg Abel",
+      "role": "CEO of Berkshire Hathaway",
+      "group": "investor"
+    },
+    {
+      "id": "warsh",
+      "name": "Kevin Warsh",
+      "role": "Chair of the US Federal Reserve",
+      "group": "official"
+    },
+    {
+      "id": "trump",
+      "name": "Donald Trump",
+      "role": "US President",
+      "group": "official"
+    },
+    {
+      "id": "xi",
+      "name": "Xi Jinping",
+      "role": "President of China",
+      "group": "official"
+    },
+    {
+      "id": "lagarde",
+      "name": "Christine Lagarde",
+      "role": "President of the ECB",
+      "group": "official"
+    },
+    {
+      "id": "merz",
+      "name": "Friedrich Merz",
+      "role": "German Chancellor",
+      "group": "official"
+    },
+    {
+      "id": "klein",
+      "name": "Christian Klein",
+      "role": "CEO of SAP",
+      "group": "europe"
+    },
+    {
+      "id": "blume",
+      "name": "Oliver Blume",
+      "role": "CEO of Volkswagen Group",
+      "group": "europe"
+    },
+    {
+      "id": "busch",
+      "name": "Roland Busch",
+      "role": "CEO of Siemens",
+      "group": "europe"
+    },
+    {
+      "id": "arnault",
+      "name": "Bernard Arnault",
+      "role": "Chairman and CEO of LVMH",
+      "group": "europe"
+    },
+    {
+      "id": "fouquet",
+      "name": "Christophe Fouquet",
+      "role": "CEO of ASML",
+      "group": "europe"
+    },
+    {
+      "id": "leijun",
+      "name": "Lei Jun",
+      "role": "Founder and CEO of Xiaomi",
+      "group": "china"
+    },
+    {
+      "id": "keller",
+      "name": "Jim Keller",
+      "role": "CEO of Tenstorrent",
+      "group": "tech"
+    }
+  ],
+  "companies": [
+    {
+      "id": "tsla",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "market": "US"
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "ticker": "",
+      "market": "US"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ticker": "",
+      "market": "Private"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "market": "US"
+    },
+    {
+      "id": "amd",
+      "name": "AMD",
+      "ticker": "AMD",
+      "market": "US"
+    },
+    {
+      "id": "amzn",
+      "name": "Amazon",
+      "ticker": "AMZN",
+      "market": "US"
+    },
+    {
+      "id": "msft",
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "market": "US"
+    },
+    {
+      "id": "brk",
+      "name": "Berkshire Hathaway",
+      "ticker": "BRK.B",
+      "market": "US"
+    },
+    {
+      "id": "usgrowth",
+      "name": "US growth stocks",
+      "ticker": "Nasdaq 100",
+      "market": "US"
+    },
+    {
+      "id": "usbanks",
+      "name": "US banks",
+      "ticker": "sector",
+      "market": "US"
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "ticker": "SAP.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "sie",
+      "name": "Siemens",
+      "ticker": "SIE.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "vow",
+      "name": "Volkswagen",
+      "ticker": "VOW3.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "ticker": "BMW.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "mbg",
+      "name": "Mercedes-Benz",
+      "ticker": "MBG.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "lvmh",
+      "name": "LVMH",
+      "ticker": "MC.PA",
+      "market": "Europe"
+    },
+    {
+      "id": "asml",
+      "name": "ASML",
+      "ticker": "ASML.AS",
+      "market": "Europe"
+    },
+    {
+      "id": "dbk",
+      "name": "Deutsche Bank",
+      "ticker": "DBK.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "vna",
+      "name": "Vonovia",
+      "ticker": "VNA.DE",
+      "market": "Europe"
+    },
+    {
+      "id": "tsmc",
+      "name": "TSMC",
+      "ticker": "2330.TW",
+      "market": "Asia"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "ticker": "1810.HK",
+      "market": "China/HK"
+    },
+    {
+      "id": "baba",
+      "name": "Alibaba",
+      "ticker": "9988.HK",
+      "market": "China/HK"
+    },
+    {
+      "id": "tencent",
+      "name": "Tencent",
+      "ticker": "0700.HK",
+      "market": "China/HK"
+    },
+    {
+      "id": "smic",
+      "name": "SMIC",
+      "ticker": "0981.HK",
+      "market": "China/HK"
+    },
+    {
+      "id": "tenstorrent",
+      "name": "Tenstorrent",
+      "ticker": "",
+      "market": "Private"
+    },
+    {
+      "id": "intc",
+      "name": "Intel",
+      "ticker": "INTC",
+      "market": "US"
+    },
+    {
+      "id": "qcom",
+      "name": "Qualcomm",
+      "ticker": "QCOM",
+      "market": "US"
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung Electronics",
+      "ticker": "005930.KS",
+      "market": "Asia"
+    },
+    {
+      "id": "lge",
+      "name": "LG Electronics",
+      "ticker": "066570.KS",
+      "market": "Asia"
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai Motor",
+      "ticker": "005380.KS",
+      "market": "Asia"
+    }
+  ],
+  "links": [
+    {
+      "a": "musk",
+      "b": "tsla",
+      "type": "leads",
+      "note": "CEO, roughly 20% of voting power"
+    },
+    {
+      "a": "musk",
+      "b": "spacex",
+      "type": "leads",
+      "note": "CEO and controlling shareholder"
+    },
+    {
+      "a": "huang",
+      "b": "nvda",
+      "type": "leads",
+      "note": "Co-founder and CEO"
+    },
+    {
+      "a": "altman",
+      "b": "openai",
+      "type": "leads",
+      "note": "CEO"
+    },
+    {
+      "a": "abel",
+      "b": "brk",
+      "type": "leads",
+      "note": "CEO since January 2026"
+    },
+    {
+      "a": "klein",
+      "b": "sap",
+      "type": "leads",
+      "note": "CEO"
+    },
+    {
+      "a": "blume",
+      "b": "vow",
+      "type": "leads",
+      "note": "CEO"
+    },
+    {
+      "a": "busch",
+      "b": "sie",
+      "type": "leads",
+      "note": "CEO"
+    },
+    {
+      "a": "arnault",
+      "b": "lvmh",
+      "type": "leads",
+      "note": "Chairman and CEO"
+    },
+    {
+      "a": "fouquet",
+      "b": "asml",
+      "type": "leads",
+      "note": "CEO"
+    },
+    {
+      "a": "leijun",
+      "b": "xiaomi",
+      "type": "leads",
+      "note": "Founder and CEO"
+    },
+    {
+      "a": "tsla",
+      "b": "spacex",
+      "type": "deal",
+      "note": "All-stock merger talks; Tesla holds SpaceX stock from its xAI investment"
+    },
+    {
+      "a": "spacex",
+      "b": "openai",
+      "type": "deal",
+      "note": "OpenAI models stay in SpaceX's Grok Build coding tool"
+    },
+    {
+      "a": "openai",
+      "b": "amzn",
+      "type": "deal",
+      "note": "Expanded AWS partnership announced at re:Invent"
+    },
+    {
+      "a": "openai",
+      "b": "msft",
+      "type": "investor",
+      "note": "Microsoft is a long-standing investor and cloud partner"
+    },
+    {
+      "a": "nvda",
+      "b": "tsmc",
+      "type": "supplier",
+      "note": "TSMC manufactures Nvidia's chips"
+    },
+    {
+      "a": "asml",
+      "b": "tsmc",
+      "type": "supplier",
+      "note": "ASML supplies TSMC's lithography machines"
+    },
+    {
+      "a": "nvda",
+      "b": "baba",
+      "type": "customer",
+      "note": "US approved Nvidia and AMD chip shipments to Alibaba"
+    },
+    {
+      "a": "nvda",
+      "b": "tencent",
+      "type": "customer",
+      "note": "US approved Nvidia and AMD chip shipments to Tencent"
+    },
+    {
+      "a": "nvda",
+      "b": "amd",
+      "type": "rival",
+      "note": "Competing AI chip makers under the same export rules"
+    },
+    {
+      "a": "nvda",
+      "b": "smic",
+      "type": "rival",
+      "note": "Chinese chipmakers gain when US chips are restricted"
+    },
+    {
+      "a": "trump",
+      "b": "nvda",
+      "type": "policy",
+      "note": "Sets export controls on AI chips"
+    },
+    {
+      "a": "trump",
+      "b": "huang",
+      "type": "contact",
+      "note": "Huang lobbied the administration on chip exports"
+    },
+    {
+      "a": "trump",
+      "b": "xi",
+      "type": "contact",
+      "note": "Reported summit in preparation"
+    },
+    {
+      "a": "trump",
+      "b": "vow",
+      "type": "policy",
+      "note": "Tariffs; Audi US plant plan"
+    },
+    {
+      "a": "trump",
+      "b": "bmw",
+      "type": "policy",
+      "note": "Proposed tariffs on the EU"
+    },
+    {
+      "a": "trump",
+      "b": "mbg",
+      "type": "policy",
+      "note": "Proposed tariffs on the EU"
+    },
+    {
+      "a": "xi",
+      "b": "baba",
+      "type": "policy",
+      "note": "US-China trade and tech policy"
+    },
+    {
+      "a": "xi",
+      "b": "tencent",
+      "type": "policy",
+      "note": "US-China trade and tech policy"
+    },
+    {
+      "a": "trump",
+      "b": "asml",
+      "type": "policy",
+      "note": "Draft MATCH Act could curb ASML's China exports"
+    },
+    {
+      "a": "warsh",
+      "b": "usgrowth",
+      "type": "policy",
+      "note": "Interest rates drive growth-stock valuations"
+    },
+    {
+      "a": "warsh",
+      "b": "usbanks",
+      "type": "policy",
+      "note": "Interest rates drive bank margins"
+    },
+    {
+      "a": "lagarde",
+      "b": "dbk",
+      "type": "policy",
+      "note": "ECB rates drive bank margins"
+    },
+    {
+      "a": "lagarde",
+      "b": "vna",
+      "type": "policy",
+      "note": "ECB rates drive property financing costs"
+    },
+    {
+      "a": "merz",
+      "b": "sie",
+      "type": "policy",
+      "note": "German industrial and energy policy"
+    },
+    {
+      "a": "merz",
+      "b": "vow",
+      "type": "policy",
+      "note": "German industrial policy"
+    },
+    {
+      "a": "keller",
+      "b": "tenstorrent",
+      "type": "leads",
+      "note": "CEO; the company aims for an IPO"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "nvda",
+      "type": "rival",
+      "note": "Builds AI chips and servers on an open RISC-V design that compete with Nvidia"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "intc",
+      "type": "contact",
+      "note": "Held takeover talks in 2026; Tenstorrent raised money instead"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "qcom",
+      "type": "contact",
+      "note": "Held takeover talks in 2026; Tenstorrent raised money instead"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "samsung",
+      "type": "customer",
+      "note": "Licenses Tenstorrent processor technology; Samsung funds are investors"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "lge",
+      "type": "investor",
+      "note": "Investor in the $1.5 billion round and a technology licensee"
+    },
+    {
+      "a": "tenstorrent",
+      "b": "hyundai",
+      "type": "investor",
+      "note": "Investor in the $1.5 billion round of October 2026"
+    },
+    {
+      "a": "keller",
+      "b": "amd",
+      "type": "contact",
+      "note": "Former senior chip architect at AMD"
+    },
+    {
+      "a": "keller",
+      "b": "tsla",
+      "type": "contact",
+      "note": "Former Tesla executive"
+    },
+    {
+      "a": "keller",
+      "b": "intc",
+      "type": "contact",
+      "note": "Former Intel executive"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "date": "2026-12-03",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "title": "Jensen Huang testifies in public before the Senate Banking Committee",
+      "where": "Washington, DC",
+      "summary": "Second congressional appearance this week, after about 12 hours of closed-door House questioning on Tuesday. Senators are asking about the alleged diversion of advanced Nvidia chips to China and Huang's relationship with a woman suspected of being a Chinese agent; he says he shared nothing confidential. Nvidia stock was down about 3% on Wednesday. A White House adviser said export controls will tighten if the diversion is confirmed.",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/03/jensen-huang-returns-timeline-of-the-nvidia-scandal-as-he-testifies-to-senate-today/"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868653"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "strong",
+          "why": "Leadership uncertainty plus a real chance of tighter export rules on its best-selling chips."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Tighter export rules would apply to AMD's China sales too."
+        },
+        {
+          "company": "tsmc",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Makes the chips; lower China volumes would be a small part of its orders."
+        },
+        {
+          "company": "smic",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Chinese chipmakers gain when US chips are harder to get; Hong Kong chip stocks rose this week."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "date": "2026-12-03",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla and SpaceX aim to agree a merger before Christmas",
+      "where": "Tesla annual shareholder meeting, 3 December",
+      "summary": "The Wall Street Journal reported an all-stock deal valuing SpaceX near $1.81 trillion and Tesla near $1.58 trillion. CNBC now reports a target of a deal before Christmas. No terms are final and no merger filing has appeared. Reports say Tesla holders would get a premium, while SpaceX holders could be diluted.",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html"
+        },
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Reported premium for Tesla holders; much of it may already be in the price."
+        },
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "New shares issued to pay for Tesla would dilute existing SpaceX holders."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "date": "2026-12-02",
+      "people": [
+        "altman",
+        "musk"
+      ],
+      "title": "OpenAI and SpaceX agree to keep OpenAI models in Grok Build",
+      "where": "",
+      "summary": "OpenAI had planned to cut off the coding tool, which SpaceX bought under the name Cursor. The new agreement reverses that. Financial terms were not published.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/openai-and-elon-musks-spacex-strike-a-surprise-ai-coding-deal/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Keeps its coding tool competitive; the tool's revenue is not reported separately."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "date": "2026-12-01",
+      "people": [
+        "altman"
+      ],
+      "title": "Sam Altman on stage at AWS re:Invent as OpenAI and Amazon expand their partnership",
+      "where": "Las Vegas",
+      "summary": "Altman appeared with AWS CEO Matt Garman and predicted a 'new renaissance' in AI by the end of 2027. The two companies announced a major expansion of their partnership.",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/pro/the-rate-of-change-has-really-been-astonishing-openai-ceo-sam-altman-says-the-new-renaissance-could-shake-up-everything-we-know-about-ai"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "amzn",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "More OpenAI workloads on AWS support cloud revenue."
+        },
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "OpenAI spreading work to a rival cloud slightly weakens Microsoft's position."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "date": "2026-11-30",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman and Brockman propose limits on how far AI may surpass humans",
+      "where": "",
+      "summary": "In an essay, OpenAI's leaders asked other labs to agree on an intelligence ceiling with safeguards at each level. Enforcement and cooperation with China remain open.",
+      "sources": [
+        {
+          "name": "The Rundown",
+          "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e6",
+      "date": "2026-12-01",
+      "people": [
+        "abel"
+      ],
+      "title": "Warren Buffett dies at 96; Greg Abel leads Berkshire alone",
+      "where": "Omaha",
+      "summary": "Buffett handed the CEO role to Abel in January. Reuters reports investors appear satisfied with Abel so far. Berkshire bought back $9.6 billion of its own stock in the third quarter and holds about $352 billion in cash.",
+      "sources": [
+        {
+          "name": "Reuters via Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/greg-abel-berkshire-warren-buffett/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crash-coming-even-133701644.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "brk",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Loss of the founder's presence, but succession was completed 11 months ago and buybacks support the share."
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "date": "2026-12-02",
+      "people": [
+        "klein"
+      ],
+      "title": "SAP reportedly weighs at least 10,000 job cuts in AI shift",
+      "where": "Walldorf",
+      "summary": "Reports of a large restructuring follow 25% cloud revenue growth in the third quarter. JPMorgan put SAP on positive catalyst watch this week.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/SAP/"
+        },
+        {
+          "name": "Der Aktionär",
+          "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-hoeher-sap-ottobock-infineon-siemens-energy-rheinmetall-nvidia-marvell-im-fokus-20456702.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sap",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Lower costs help margins, set against restructuring charges and execution risk."
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "date": "2026-12-03",
+      "people": [
+        "blume",
+        "trump"
+      ],
+      "title": "Audi and Volkswagen boards to discuss disputed US plant next week",
+      "where": "Germany",
+      "summary": "Audi's supervisory board meets Monday; the plan may also reach the group board. Audi's CEO drew criticism for appearing on stage with President Trump.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A new plant means heavy spending and internal conflict, partly offset by lower tariff exposure."
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "date": "2026-12-01",
+      "people": [
+        "trump"
+      ],
+      "title": "Washington proposes a further round of tariffs on the EU and Asian partners",
+      "where": "Washington, DC",
+      "summary": "A Fortune commentary describes a proposal last week covering the EU, Japan, South Korea, Taiwan and several Southeast Asian countries.",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/01/china-syndrome-ai-lead-chip-export-controls-congress/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "German carmakers export heavily to the US."
+        },
+        {
+          "company": "bmw",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "German carmakers export heavily to the US."
+        },
+        {
+          "company": "mbg",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "German carmakers export heavily to the US."
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "date": "2026-12-03",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "US adds trade pressure on China ahead of a reported Trump-Xi meeting",
+      "where": "",
+      "summary": "Proposed Section 301 tariffs and a business warning from Washington arrived alongside new Chinese export controls on robots.",
+      "sources": [
+        {
+          "name": "FinancialMarkets.com",
+          "url": "https://www.financialmarkets.com/article/washington-stacks-new-china-trade-pressure-ahead-of-a-reported-trump-xi-meeting"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Trade tension weighs on Hong Kong tech sentiment; Alibaba has fallen three days in a row."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Trade tension weighs on Hong Kong tech sentiment."
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "date": "2026-12-02",
+      "people": [
+        "fouquet",
+        "trump"
+      ],
+      "title": "ASML faces possible China export curbs under the draft MATCH Act",
+      "where": "",
+      "summary": "Bernstein estimates 16% of ASML revenue would be at risk if certain machine exports to China were banned outright. CEO Christophe Fouquet warned that a total ban would push China to build its own suppliers. He also says supply for 2027 and 2028 will not fully meet demand.",
+      "sources": [
+        {
+          "name": "boerse-global.de",
+          "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-s-buyback-rolls-on-as-the-hague-prepares-to-fight-washington-s-chip-bill/70574567"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/asml-ceo-warns-total-chip-export-ban-will-backfire-push-china-domestic-rivals/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Meaningful revenue at risk, cushioned by an order book that is full through 2028."
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "date": "2026-12-01",
+      "people": [
+        "arnault"
+      ],
+      "title": "LVMH names Damien Bertrand to run Louis Vuitton",
+      "where": "Paris",
+      "summary": "The brand's current number two takes over LVMH's largest fashion house while the luxury market slows. Arnault may now lead the family holding company until age 95.",
+      "sources": [
+        {
+          "name": "AFP via Bourse Direct",
+          "url": "https://boursedirect.fr/en/news/category/economie/lvmh-remanie-la-direction-de-louis-vuitton-dans-un-marche-du-luxe-qui-ralentit-afp-5f825243891b4eb981da0812d5e19765d1c4ab26"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "lvmh",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "An orderly internal succession at the most profitable brand removes a small uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "date": "2026-12-02",
+      "people": [
+        "leijun"
+      ],
+      "title": "Xiaomi falls to its lowest price since mid-October",
+      "where": "Hong Kong",
+      "summary": "The share touched HK$24.8 after revenue fell 5.2% in the September quarter. The Hang Seng closed at 22,663, with car and tech stocks down and chipmakers up.",
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/sg/news/2026/12/02/hang-seng-slides-as-xiaomi-geely-and-byd-tumble-what-comes-next/"
+        },
+        {
+          "name": "Dimsum Daily",
+          "url": "https://www.dimsumdaily.hk/hong-kong-shares-close-lower-as-carmakers-and-tech-stocks-retreat%EF%BF%BC/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "xiaomi",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Falling revenue and a weak market for Hong Kong tech."
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "date": "2026-11-30",
+      "people": [
+        "lagarde"
+      ],
+      "title": "Lagarde tells the European Parliament the ECB will keep a measured approach",
+      "where": "Brussels",
+      "summary": "Euro-area inflation reached 4% in October. Markets price about a 93% chance of a rise in the deposit rate from 2.50% to 2.75% on 17 December. Lagarde steps down in February 2027.",
+      "sources": [
+        {
+          "name": "Roic AI",
+          "url": "https://www.roic.ai/news/lagarde-signals-ecb-ready-to-create-new-tools-if-needed-to-meet-mandate-11-30-2026"
+        },
+        {
+          "name": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "dbk",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Higher rates widen lending margins; a hike is already expected."
+        },
+        {
+          "company": "vna",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Higher rates raise refinancing costs for property companies."
+        }
+      ]
+    },
+    {
+      "id": "e15",
+      "date": "2026-12-02",
+      "people": [
+        "warsh"
+      ],
+      "title": "Fed expected to raise rates on 9 December; size is the open question",
+      "where": "Washington, DC",
+      "summary": "The target range is 3.75% to 4.00%. Markets expect a quarter-point rise, and some officials have argued for a half point. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
+      "sources": [
+        {
+          "name": "J.P. Morgan Chase",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+        },
+        {
+          "name": "MarketReview",
+          "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Higher rates lower the value of future profits; a half-point move would make this strong."
+        },
+        {
+          "company": "usbanks",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Higher rates help lending margins; a quarter point is already priced in."
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "date": "2026-12-03",
+      "people": [
+        "merz"
+      ],
+      "title": "Merz and von der Leyen pitch Europe to top researchers from abroad",
+      "where": "Munich",
+      "summary": "The EU Commission wants to nearly double Horizon science funding for 2028 to 2034. Separately, the coalition is close to a pension reform deal that economists criticise as too slow.",
+      "sources": [
+        {
+          "name": "Reuters via onvista",
+          "url": "https://www.onvista.de/news/2026/12-03-merz-und-von-der-leyen-werben-um-spitzenforscher-aus-dem-ausland-0-20-26585859"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e17",
+      "date": "2026-12-02",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens CEO Roland Busch's pay rises nearly 19%",
+      "where": "Munich",
+      "summary": "The increase reflects a strong share price and bonus payouts for fiscal 2025/26.",
+      "sources": [
+        {
+          "name": "Der Spiegel via News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/siemens-ceo-roland-busch-gets-19percent-pay-raise-to-multi-million-euros-fe5ea3fb"
+        }
+      ],
+      "impacts": []
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "what": "Audi supervisory board meets; US plant plan may be on the agenda",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "Spending and governance dispute over a US plant."
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "what": "Fed rate decision, 20:00 CET; Warsh press conference 20:30 CET",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "A quarter-point rise is expected; a half point would make the effect strong."
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "what": "Merz answers questions in the Bundestag, 14:00 CET",
+      "people": [
+        "merz"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "what": "ECB rate decision, 14:15 CET; Lagarde press conference 14:45 CET",
+      "people": [
+        "lagarde"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "dbk",
+          "vna"
+        ],
+        "note": "A rise to 2.75% is widely expected; the outlook for 2027 matters more than the move."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "what": "Reported target date for a Tesla-SpaceX merger agreement",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "strong",
+        "companies": [
+          "tsla",
+          "spacex"
+        ],
+        "note": "Reported target, not a confirmed date. The exchange ratio decides who gains."
+      }
+    }
+  ]
+}
