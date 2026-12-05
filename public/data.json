@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "people": [
     {
       "id": "musk",
@@ -108,7 +108,7 @@
     {
       "id": "spacex",
       "name": "SpaceX",
-      "ticker": "",
+      "ticker": "SPCX",
       "market": "US"
     },
     {
@@ -291,7 +291,7 @@
       "a": "musk",
       "b": "spacex",
       "type": "leads",
-      "note": "CEO and controlling shareholder"
+      "note": "CEO; holds about 80% of voting power"
     },
     {
       "a": "huang",
@@ -351,7 +351,7 @@
       "a": "tsla",
       "b": "spacex",
       "type": "deal",
-      "note": "All-stock merger talks; Tesla holds SpaceX stock from its xAI investment"
+      "note": "All-stock merger talks; Tesla's chair says no agreement has been reached yet. Tesla holds SpaceX stock from its xAI investment"
     },
     {
       "a": "spacex",
@@ -459,7 +459,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "Draft MATCH Act could curb ASML's China exports"
+      "note": "Draft MATCH Act, reportedly cleared for attachment to the annual defence bill, could curb ASML's China exports and servicing"
     },
     {
       "a": "warsh",
@@ -556,9 +556,341 @@
       "b": "intc",
       "type": "contact",
       "note": "Former Intel executive"
+    },
+    {
+      "a": "openai",
+      "b": "nvda",
+      "type": "customer",
+      "note": "OpenAI's planned computing spending drives demand for AI chips; reports of a revenue shortfall hit chip stocks"
     }
   ],
   "events": [
+    {
+      "id": "e18",
+      "date": "2026-12-04",
+      "people": [
+        "huang"
+      ],
+      "title": "Nvidia delays its quarterly report and discloses weaknesses in internal controls",
+      "where": "",
+      "summary": "Nvidia told the SEC it will file its third-quarter report late, within the five-day extension, and disclosed material weaknesses in internal controls, saying senior management failed to report personal relationships as company policy requires. It said previously issued results were not misstated but that its auditor's report on internal controls should no longer be relied upon. An internal investigation covers Huang's conduct, a former sales executive and possible export-control violations. The share fell about 8% in regular trading and further after hours.",
+      "sources": [
+        {
+          "name": "The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/04/nvidia-delays-quarterly-filing-admits-management-f/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "strong",
+          "why": "A late filing and admitted control failures add legal and leadership risk to the export inquiry; the share fell about 8%."
+        },
+        {
+          "company": "tsmc",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Nvidia is re-checking some shipments of controlled products in Taiwan, and it is a major TSMC customer."
+        }
+      ]
+    },
+    {
+      "id": "e19",
+      "date": "2026-12-04",
+      "people": [
+        "altman"
+      ],
+      "title": "Report that OpenAI is behind its revenue targets triggers an AI stock sell-off",
+      "where": "",
+      "summary": "The Wall Street Journal reported that OpenAI ended November with annualised revenue of about $50 billion, roughly flat over two months and nearly 20% below its internal target. Bloomberg separately reported an internal memo telling staff to treat revenue as the top priority ahead of a planned listing. Chip and AI infrastructure shares fell in the US, Europe and Asia; the Nasdaq was down more than 2% at midday, and in Hong Kong SMIC lost 4.5% as the Hang Seng fell for a fourth day to 22,272.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+        },
+        {
+          "name": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/307729422"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Slower revenue at a leading AI buyer raises doubts about how much computing spending can be sustained."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "AI chip makers fell together on the report."
+        },
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Microsoft is a long-standing OpenAI investor and cloud partner."
+        },
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The Nasdaq fell more than 2% and the US chip index more than 5% on the day."
+        },
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "European chip-equipment shares fell with the wider AI sell-off."
+        },
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Hong Kong chip shares reversed gains after the report; SMIC fell 4.5%."
+        },
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Alibaba fell 1.3% as Hong Kong tech shares extended their losing run."
+        }
+      ]
+    },
+    {
+      "id": "e20",
+      "date": "2026-12-04",
+      "people": [
+        "blume"
+      ],
+      "title": "IG Metall calls a Volkswagen wage deal this year unrealistic; strikes possible from January",
+      "where": "Germany",
+      "summary": "The union said Volkswagen had not answered key questions and proposed a further round of talks on 7 January, after the next scheduled round on 15 December in Zwickau. The strike truce runs out at the end of the year, and the union has threatened walkouts from early January. Volkswagen preferred shares lost 6.7% over the week, the weakest performance in the DAX, with the labour dispute among the cited reasons.",
+      "sources": [
+        {
+          "name": "Reuters via TimesLIVE",
+          "url": "https://timeslive.co.za/motoring/2026-12-04-volkswagen-deal-unrealistic-this-year-ig-metall-says-as-strikes-near"
+        },
+        {
+          "name": "ad-hoc-news.de",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/volkswagen-aktie-dax-verlierer-der-woche-minus-67-prozent-schlusslicht-im-dax"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Strikes from January would cost output while the group is already loss-making and restructuring."
+        }
+      ]
+    },
+    {
+      "id": "e21",
+      "date": "2026-12-04",
+      "people": [
+        "trump"
+      ],
+      "title": "Trump threatens tariffs of up to 300% on companies that sell in the US without building there",
+      "where": "Reagan National Defense Forum, Simi Valley, California",
+      "summary": "In a keynote speech, the president said firms selling in the US without US factories or workers would face tariffs of 100% to 300% depending on the industry, naming China, Japan, South Korea, Mexico and Canada as countries that had taken advantage of the US on trade. He announced no specific measure or date. He also stressed US leadership in chips and AI and urged Congress to approve a $1.5 trillion defence budget.",
+      "sources": [
+        {
+          "name": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879012"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e23",
+      "date": "2026-12-04",
+      "people": [
+        "arnault"
+      ],
+      "title": "Arnault drops behind Inditex founder on Bloomberg's wealth index as luxury slump weighs on LVMH",
+      "where": "",
+      "summary": "Bloomberg reports that Amancio Ortega has overtaken Bernard Arnault as Europe's richest person. The shift is attributed to the slump in the luxury market, which has reduced the value of Arnault's LVMH holding, while Inditex has grown strongly.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/zara-founder-ortega-becomes-richer-than-arnault-on-luxury-slump"
+        },
+        {
+          "name": "Inshorts",
+          "url": "https://inshorts.com/en/news/zara-founder-ortega-overtakes-lvmh-s-arnault-as-europe-s-richest-person-1796452851313"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e24",
+      "date": "2026-12-04",
+      "people": [
+        "xi"
+      ],
+      "title": "China's leadership reported to be preparing 2027 economic priorities",
+      "where": "Beijing",
+      "summary": "According to a report, the Politburo, chaired by Xi Jinping, is due to assess the economy in the coming days, followed by the Central Economic Work Conference, which sets tasks such as growth and deficit goals; no dates have been published. Official targets are announced in March. The report says US limits on AI chips may push Beijing further toward technological self-sufficiency.",
+      "sources": [
+        {
+          "name": "RBC-Ukraine via News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/china-prepares-2027-economic-plans-as-us-pressure-mounts-8ecbd816"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e2",
+      "date": "2026-12-04",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla chair says no merger agreement with SpaceX yet; both shares fall",
+      "where": "Tesla annual shareholder meeting, near Austin, Texas",
+      "summary": "At Tesla's annual meeting on 3 December, chair Robyn Denholm, who leads the special committee on the talks, said the two sides are making progress but have not reached an agreement and cannot guarantee one. That followed a report hours earlier that the companies aim to announce an all-stock deal before Christmas. On Friday SpaceX fell about 5% to below its $135 IPO price and Tesla fell about 3%, according to market reports. Shareholders re-elected Musk, Denholm and JB Straubel; a merger would need a separate vote.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/04/teslas-chair-just-threw-cold-water-on-a-tesla-spacex-merger-by-christmas/"
+        },
+        {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/spacex-shares-sink-below-ipo-price-as-tesla-chair-says-no-merger-deal"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Doubt about the timing of a deal that reportedly carries a premium for Tesla holders; the share fell about 3% on Friday."
+        },
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share slipped below its IPO price on Friday amid deal uncertainty and a wider tech sell-off."
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "date": "2026-12-04",
+      "people": [
+        "fouquet",
+        "trump"
+      ],
+      "title": "Dutch government rejects US concessions on ASML export bill as it moves toward the defence bill",
+      "where": "",
+      "summary": "Bloomberg reports that the Dutch trade minister rejected concessions offered by US lawmakers on the MATCH Act and wants the bill dropped, after the Dutch parliament wrote to Congress opposing it. Reports also say the Senate Banking chair has cleared the bill, with two other chip export measures, for attachment to the annual defence bill; it is not yet law. The bill would restrict sales and servicing of older ASML machines in China, and J.P. Morgan estimates it could leave 2028 revenue about 10% below earlier forecasts. ASML shares fell 3.3% on Friday in a wider tech sell-off.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act"
+        },
+        {
+          "name": "Techzine",
+          "url": "https://www.techzine.eu/news/privacy-compliance/146272/dutch-send-letter-to-u-s-to-keep-asmls-exports-to-china-alive/"
+        },
+        {
+          "name": "boerse-global.de",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-s-restructuring-retreat-meets-a-dutch-pushback-on-washington-s-chip-curbs/70648940"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The bill is closer to a vote and would hit China sales and servicing, cushioned by an order book that is full through 2028."
+        }
+      ]
+    },
+    {
+      "id": "e15",
+      "date": "2026-12-04",
+      "people": [
+        "warsh"
+      ],
+      "title": "US loses 6,000 jobs in November; quarter-point Fed rise on 9 December still expected",
+      "where": "Washington, DC",
+      "summary": "Payrolls fell by 6,000 in November against forecasts of a gain, earlier months were revised down by 78,000, and the unemployment rate edged down to 4.0%. With inflation well above target, economists still expect the Fed to lift its 3.75% to 4.00% range by a quarter point on 9 December. Reuters reports that traders trimmed bets on further rises in 2027 after the data. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
+      "sources": [
+        {
+          "name": "Global Finance",
+          "url": "https://gfmag.com/news/weak-jobs-report-unlikely-to-derail-fed-rate-hike/"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+        },
+        {
+          "name": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Higher rates lower the value of future profits; the weak jobs data makes a half-point move, which would be strong, less likely."
+        },
+        {
+          "company": "usbanks",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Higher rates help lending margins; a quarter point is already priced in."
+        }
+      ]
+    },
+    {
+      "id": "e22",
+      "date": "2026-12-03",
+      "people": [
+        "leijun"
+      ],
+      "title": "Xiaomi confirms its Xiaomi 18 phone will launch in China this month",
+      "where": "",
+      "summary": "Xiaomi announced the December launch of its new flagship phone on Weibo, and president Lu Weibing repeated it; no exact date has been given. The launch comes as the share trades near its lowest level since mid-October after a fall in quarterly revenue.",
+      "sources": [
+        {
+          "name": "Beebom",
+          "url": "https://gadgets.beebom.com/news/xiaomi-18-dual-200-mp-cameras-launch-confirmed"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "xiaomi",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A flagship launch supports phone sales, but it is a regular product cycle the market expects."
+        }
+      ]
+    },
     {
       "id": "e1",
       "date": "2026-12-03",
@@ -568,19 +900,19 @@
       ],
       "title": "Jensen Huang testifies in public before the Senate Banking Committee",
       "where": "Washington, DC",
-      "summary": "Second congressional appearance this week, after about 12 hours of closed-door House questioning on Tuesday. Senators are asking about the alleged diversion of advanced Nvidia chips to China and Huang's relationship with a woman suspected of being a Chinese agent; he says he shared nothing confidential. Nvidia stock was down about 3% on Wednesday. A White House adviser said export controls will tighten if the diversion is confirmed.",
+      "summary": "In public testimony on 3 December, Huang said for the first time that he believes advanced Nvidia chips have been smuggled into China, while maintaining that Nvidia follows the law and that he shared nothing confidential with a former reseller executive whom US officials link to Chinese intelligence. Senators from both parties questioned his credibility and some want to subpoena Nvidia's board. The House Intelligence Committee has scheduled a classified hearing with him for 10 December, and Commerce Secretary Howard Lutnick is due to testify publicly on 17 December.",
       "sources": [
+        {
+          "name": "NPR via KPBS",
+          "url": "https://www.kpbs.org/news/2026/12/04/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+        },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
-        },
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/03/jensen-huang-returns-timeline-of-the-nvidia-scandal-as-he-testifies-to-senate-today/"
-        },
-        {
-          "name": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868653"
         }
       ],
       "impacts": [
@@ -588,7 +920,7 @@
           "company": "nvda",
           "dir": "negative",
           "strength": "strong",
-          "why": "Leadership uncertainty plus a real chance of tighter export rules on its best-selling chips."
+          "why": "Leadership uncertainty, a widening congressional inquiry and a real chance of tighter export rules on its best-selling chips."
         },
         {
           "company": "amd",
@@ -611,42 +943,109 @@
       ]
     },
     {
-      "id": "e2",
+      "id": "e7",
       "date": "2026-12-03",
       "people": [
-        "musk"
+        "klein"
       ],
-      "title": "Tesla and SpaceX aim to agree a merger before Christmas",
-      "where": "Tesla annual shareholder meeting, 3 December",
-      "summary": "The Wall Street Journal reported an all-stock deal valuing SpaceX near $1.81 trillion and Tesla near $1.58 trillion. CNBC now reports a target of a deal before Christmas. No terms are final and no merger filing has appeared. Reports say Tesla holders would get a premium, while SpaceX holders could be diluted.",
+      "title": "SAP chief gives no job guarantee as reports point to at least 10,000 cuts",
+      "where": "Walldorf",
+      "summary": "Reports say SAP is weighing at least 10,000 job cuts as it reorganises around AI, following 25% cloud revenue growth in the third quarter. In an interview reported on 3 December, CEO Christian Klein neither confirmed nor denied the figure, said he could not promise that all jobs would be unchanged in a year, and described the shift as deeper than the earlier move to the cloud. He also said there was no sign that customer business data had been accessed in a recent security incident.",
       "sources": [
         {
           "name": "Fortune",
-          "url": "https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/"
+          "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html"
-        },
-        {
-          "name": "Electrek",
-          "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+          "name": "ad-hoc-news.de",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/sap-aktie-ceo-klein-gibt-keine-jobgarantie-im-ki-umbruch/70639451"
         }
       ],
       "impacts": [
         {
-          "company": "tsla",
+          "company": "sap",
           "dir": "positive",
-          "strength": "moderate",
-          "why": "Reported premium for Tesla holders; much of it may already be in the price."
-        },
-        {
-          "company": "spacex",
-          "dir": "negative",
           "strength": "weak",
-          "why": "New shares issued to pay for Tesla would dilute existing SpaceX holders."
+          "why": "Lower costs help margins, set against restructuring charges and execution risk."
         }
       ]
+    },
+    {
+      "id": "e8",
+      "date": "2026-12-03",
+      "people": [
+        "blume",
+        "trump"
+      ],
+      "title": "Audi and Volkswagen boards to discuss disputed $4 billion US plant next week",
+      "where": "Germany",
+      "summary": "Audi's supervisory board meets on Monday 7 December, and the Volkswagen group board follows on 10 December, where a source told Reuters the plan may be on the agenda depending on Monday's outcome. Audi plans to invest about $4 billion in an assembly plant in Georgia to reduce its US tariff burden. Labour representatives are wary of building abroad while German sites face closure, and Audi's CEO drew criticism for announcing the plan on stage with President Trump.",
+      "sources": [
+        {
+          "name": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/motoring/2026-12-03-audi-vw-to-hold-board-meetings-on-us-plant-next-week-source-confirms/"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A new plant means heavy spending and internal conflict, partly offset by lower tariff exposure."
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "date": "2026-12-03",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "US adds trade pressure on China ahead of a reported Trump-Xi meeting",
+      "where": "",
+      "summary": "Proposed Section 301 tariffs and a business warning from Washington arrived alongside new Chinese export controls on robots.",
+      "sources": [
+        {
+          "name": "FinancialMarkets.com",
+          "url": "https://www.financialmarkets.com/article/washington-stacks-new-china-trade-pressure-ahead-of-a-reported-trump-xi-meeting"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Trade tension weighs on Hong Kong tech sentiment; Alibaba has fallen three days in a row."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Trade tension weighs on Hong Kong tech sentiment."
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "date": "2026-12-03",
+      "people": [
+        "merz"
+      ],
+      "title": "Merz and von der Leyen pitch Europe to top researchers from abroad",
+      "where": "Munich",
+      "summary": "The EU Commission wants to nearly double Horizon science funding for 2028 to 2034. Separately, the coalition is close to a pension reform deal that economists criticise as too slow.",
+      "sources": [
+        {
+          "name": "Reuters via onvista",
+          "url": "https://www.onvista.de/news/2026/12-03-merz-und-von-der-leyen-werben-um-spitzenforscher-aus-dem-ausland-0-20-26585859"
+        }
+      ],
+      "impacts": []
     },
     {
       "id": "e3",
@@ -672,6 +1071,51 @@
           "why": "Keeps its coding tool competitive; the tool's revenue is not reported separately."
         }
       ]
+    },
+    {
+      "id": "e13",
+      "date": "2026-12-02",
+      "people": [
+        "leijun"
+      ],
+      "title": "Xiaomi falls to its lowest price since mid-October",
+      "where": "Hong Kong",
+      "summary": "The share touched HK$24.8 after revenue fell 5.2% in the September quarter. The Hang Seng closed at 22,663, with car and tech stocks down and chipmakers up.",
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/sg/news/2026/12/02/hang-seng-slides-as-xiaomi-geely-and-byd-tumble-what-comes-next/"
+        },
+        {
+          "name": "Dimsum Daily",
+          "url": "https://www.dimsumdaily.hk/hong-kong-shares-close-lower-as-carmakers-and-tech-stocks-retreat%EF%BF%BC/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "xiaomi",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Falling revenue and a weak market for Hong Kong tech."
+        }
+      ]
+    },
+    {
+      "id": "e17",
+      "date": "2026-12-02",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens CEO Roland Busch's pay rises nearly 19%",
+      "where": "Munich",
+      "summary": "The increase reflects a strong share price and bonus payouts for fiscal 2025/26.",
+      "sources": [
+        {
+          "name": "Der Spiegel via News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/siemens-ceo-roland-busch-gets-19percent-pay-raise-to-multi-million-euros-fe5ea3fb"
+        }
+      ],
+      "impacts": []
     },
     {
       "id": "e4",
@@ -704,23 +1148,6 @@
       ]
     },
     {
-      "id": "e5",
-      "date": "2026-11-30",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman and Brockman propose limits on how far AI may surpass humans",
-      "where": "",
-      "summary": "In an essay, OpenAI's leaders asked other labs to agree on an intelligence ceiling with safeguards at each level. Enforcement and cooperation with China remain open.",
-      "sources": [
-        {
-          "name": "The Rundown",
-          "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e6",
       "date": "2026-12-01",
       "people": [
@@ -745,59 +1172,6 @@
           "dir": "negative",
           "strength": "weak",
           "why": "Loss of the founder's presence, but succession was completed 11 months ago and buybacks support the share."
-        }
-      ]
-    },
-    {
-      "id": "e7",
-      "date": "2026-12-02",
-      "people": [
-        "klein"
-      ],
-      "title": "SAP reportedly weighs at least 10,000 job cuts in AI shift",
-      "where": "Walldorf",
-      "summary": "Reports of a large restructuring follow 25% cloud revenue growth in the third quarter. JPMorgan put SAP on positive catalyst watch this week.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/SAP/"
-        },
-        {
-          "name": "Der Aktionär",
-          "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-hoeher-sap-ottobock-infineon-siemens-energy-rheinmetall-nvidia-marvell-im-fokus-20456702.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sap",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Lower costs help margins, set against restructuring charges and execution risk."
-        }
-      ]
-    },
-    {
-      "id": "e8",
-      "date": "2026-12-03",
-      "people": [
-        "blume",
-        "trump"
-      ],
-      "title": "Audi and Volkswagen boards to discuss disputed US plant next week",
-      "where": "Germany",
-      "summary": "Audi's supervisory board meets Monday; the plan may also reach the group board. Audi's CEO drew criticism for appearing on stage with President Trump.",
-      "sources": [
-        {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A new plant means heavy spending and internal conflict, partly offset by lower tariff exposure."
         }
       ]
     },
@@ -838,66 +1212,6 @@
       ]
     },
     {
-      "id": "e10",
-      "date": "2026-12-03",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "US adds trade pressure on China ahead of a reported Trump-Xi meeting",
-      "where": "",
-      "summary": "Proposed Section 301 tariffs and a business warning from Washington arrived alongside new Chinese export controls on robots.",
-      "sources": [
-        {
-          "name": "FinancialMarkets.com",
-          "url": "https://www.financialmarkets.com/article/washington-stacks-new-china-trade-pressure-ahead-of-a-reported-trump-xi-meeting"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Trade tension weighs on Hong Kong tech sentiment; Alibaba has fallen three days in a row."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Trade tension weighs on Hong Kong tech sentiment."
-        }
-      ]
-    },
-    {
-      "id": "e11",
-      "date": "2026-12-02",
-      "people": [
-        "fouquet",
-        "trump"
-      ],
-      "title": "ASML faces possible China export curbs under the draft MATCH Act",
-      "where": "",
-      "summary": "Bernstein estimates 16% of ASML revenue would be at risk if certain machine exports to China were banned outright. CEO Christophe Fouquet warned that a total ban would push China to build its own suppliers. He also says supply for 2027 and 2028 will not fully meet demand.",
-      "sources": [
-        {
-          "name": "boerse-global.de",
-          "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-s-buyback-rolls-on-as-the-hague-prepares-to-fight-washington-s-chip-bill/70574567"
-        },
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/asml-ceo-warns-total-chip-export-ban-will-backfire-push-china-domestic-rivals/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Meaningful revenue at risk, cushioned by an order book that is full through 2028."
-        }
-      ]
-    },
-    {
       "id": "e12",
       "date": "2026-12-01",
       "people": [
@@ -922,32 +1236,21 @@
       ]
     },
     {
-      "id": "e13",
-      "date": "2026-12-02",
+      "id": "e5",
+      "date": "2026-11-30",
       "people": [
-        "leijun"
+        "altman"
       ],
-      "title": "Xiaomi falls to its lowest price since mid-October",
-      "where": "Hong Kong",
-      "summary": "The share touched HK$24.8 after revenue fell 5.2% in the September quarter. The Hang Seng closed at 22,663, with car and tech stocks down and chipmakers up.",
+      "title": "Altman and Brockman propose limits on how far AI may surpass humans",
+      "where": "",
+      "summary": "In an essay, OpenAI's leaders asked other labs to agree on an intelligence ceiling with safeguards at each level. Enforcement and cooperation with China remain open.",
       "sources": [
         {
-          "name": "Invezz",
-          "url": "https://invezz.com/sg/news/2026/12/02/hang-seng-slides-as-xiaomi-geely-and-byd-tumble-what-comes-next/"
-        },
-        {
-          "name": "Dimsum Daily",
-          "url": "https://www.dimsumdaily.hk/hong-kong-shares-close-lower-as-carmakers-and-tech-stocks-retreat%EF%BF%BC/"
+          "name": "The Rundown",
+          "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
         }
       ],
-      "impacts": [
-        {
-          "company": "xiaomi",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Falling revenue and a weak market for Hong Kong tech."
-        }
-      ]
+      "impacts": []
     },
     {
       "id": "e14",
@@ -982,80 +1285,12 @@
           "why": "Higher rates raise refinancing costs for property companies."
         }
       ]
-    },
-    {
-      "id": "e15",
-      "date": "2026-12-02",
-      "people": [
-        "warsh"
-      ],
-      "title": "Fed expected to raise rates on 9 December; size is the open question",
-      "where": "Washington, DC",
-      "summary": "The target range is 3.75% to 4.00%. Markets expect a quarter-point rise, and some officials have argued for a half point. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
-      "sources": [
-        {
-          "name": "J.P. Morgan Chase",
-          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
-        },
-        {
-          "name": "MarketReview",
-          "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Higher rates lower the value of future profits; a half-point move would make this strong."
-        },
-        {
-          "company": "usbanks",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Higher rates help lending margins; a quarter point is already priced in."
-        }
-      ]
-    },
-    {
-      "id": "e16",
-      "date": "2026-12-03",
-      "people": [
-        "merz"
-      ],
-      "title": "Merz and von der Leyen pitch Europe to top researchers from abroad",
-      "where": "Munich",
-      "summary": "The EU Commission wants to nearly double Horizon science funding for 2028 to 2034. Separately, the coalition is close to a pension reform deal that economists criticise as too slow.",
-      "sources": [
-        {
-          "name": "Reuters via onvista",
-          "url": "https://www.onvista.de/news/2026/12-03-merz-und-von-der-leyen-werben-um-spitzenforscher-aus-dem-ausland-0-20-26585859"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e17",
-      "date": "2026-12-02",
-      "people": [
-        "busch"
-      ],
-      "title": "Siemens CEO Roland Busch's pay rises nearly 19%",
-      "where": "Munich",
-      "summary": "The increase reflects a strong share price and bonus payouts for fiscal 2025/26.",
-      "sources": [
-        {
-          "name": "Der Spiegel via News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/siemens-ceo-roland-busch-gets-19percent-pay-raise-to-multi-million-euros-fe5ea3fb"
-        }
-      ],
-      "impacts": []
     }
   ],
   "calendar": [
     {
       "date": "2026-12-07",
-      "what": "Audi supervisory board meets; US plant plan may be on the agenda",
+      "what": "Audi supervisory board meets; $4 billion US plant plan may be on the agenda",
       "people": [
         "blume"
       ],
@@ -1064,7 +1299,7 @@
         "companies": [
           "vow"
         ],
-        "note": "Spending and governance dispute over a US plant."
+        "note": "A go-ahead would add spending and sharpen the dispute with labour; a delay would leave tariff exposure unchanged."
       }
     },
     {
@@ -1079,8 +1314,24 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "A quarter-point rise is expected; a half point would make the effect strong."
-      }
+        "note": "A quarter-point rise is expected after weak November jobs data; a half point or a signal of more rises in 2027 would make the effect strong."
+      },
+      "alerted": "2026-12-05"
+    },
+    {
+      "date": "2026-12-09",
+      "what": "Around this date: end of the five-day extension Nvidia said it would use for its delayed quarterly report (date derived from the SEC extension rule, not stated by the company)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "strong",
+        "companies": [
+          "nvda"
+        ],
+        "note": "A filing with no restatement would ease pressure; a further delay or new findings from the internal investigation would add to it."
+      },
+      "alerted": "2026-12-05"
     },
     {
       "date": "2026-12-09",
@@ -1088,6 +1339,82 @@
       "people": [
         "merz"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Jensen Huang at a classified House Intelligence Committee hearing",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "nvda",
+          "amd"
+        ],
+        "note": "The hearing is closed, so the effect depends on what lawmakers say afterwards about chip diversion and export rules."
+      },
+      "alerted": "2026-12-05"
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Volkswagen group supervisory board meets; Audi's US plant may be on the agenda (reported)",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "Depends on the outcome of Audi's board meeting on 7 December."
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "what": "US consumer price data for November",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "usgrowth"
+        ],
+        "note": "Arrives a day after the Fed decision; a high reading would raise expectations of further rises in 2027."
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "what": "US government funding deadline; the defence bill carrying the MATCH Act and two other chip export measures may be attached to a stopgap (reported, no vote scheduled)",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "asml",
+          "nvda",
+          "amd"
+        ],
+        "note": "Passage with the chip measures intact would be negative for ASML's China business and for AI chip exporters; removal or delay would ease it."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "what": "Volkswagen and IG Metall wage talks, Zwickau",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "The union says a deal this year is unrealistic; a surprise agreement would remove the January strike risk."
+      }
     },
     {
       "date": "2026-12-17",
@@ -1105,6 +1432,22 @@
       }
     },
     {
+      "date": "2026-12-17",
+      "what": "Commerce Secretary Howard Lutnick testifies publicly to the Senate Banking Committee on Nvidia chip exports",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "nvda",
+          "amd"
+        ],
+        "note": "Any commitment to tighter export rules or licence reviews would enlarge the effect."
+      }
+    },
+    {
       "date": "2026-12-25",
       "what": "Reported target date for a Tesla-SpaceX merger agreement",
       "people": [
@@ -1116,7 +1459,42 @@
           "tsla",
           "spacex"
         ],
-        "note": "Reported target, not a confirmed date. The exchange ratio decides who gains."
+        "note": "Reported target, not a confirmed date; Tesla's chair says no agreement is guaranteed. The exchange ratio decides who gains."
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Strike truce at Volkswagen expires; IG Metall threatens strikes from early January",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "vow"
+        ],
+        "note": "Larger if walkouts begin at several plants; smaller if talks are extended."
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "what": "Siemens press conference at CES media day, Las Vegas, 20:00 CET",
+      "people": [
+        "busch"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "what": "Further Volkswagen wage talks in Hanover proposed by IG Metall (not confirmed)",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "Matters more if strikes have already begun."
       }
     }
   ]
