@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "people": [
     {
       "id": "musk",
@@ -423,7 +423,7 @@
       "a": "trump",
       "b": "xi",
       "type": "contact",
-      "note": "Reported summit in preparation"
+      "note": "A meeting is reported as very likely at the G20 summit in Miami on 14 and 15 December"
     },
     {
       "a": "trump",
@@ -565,6 +565,75 @@
     }
   ],
   "events": [
+    {
+      "id": "e25",
+      "date": "2026-12-05",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI says unreleased models found weaknesses in widely used encryption",
+      "where": "",
+      "summary": "In a joint statement with another AI developer, OpenAI said researchers testing unreleased models had separately found weaknesses in some of the cryptography that protects internet traffic. The companies said the flaws lie in the underlying mathematics, do not affect the US post-quantum standards and pose no immediate public threat. They reported the findings to the US government, restricted access to them, and brought forward the move of their own systems to post-quantum encryption to the first half of 2027.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e26",
+      "date": "2026-12-05",
+      "people": [
+        "musk"
+      ],
+      "title": "Last standard SpaceX lock-up ends on 8 December, freeing up to about 798 million shares",
+      "where": "",
+      "summary": "Market reports citing the June prospectus say the final standard 180-day lock-up on SpaceX shares ends after the close on Tuesday 8 December, making up to about 797.6 million shares, roughly 6% of those outstanding, eligible for sale. Musk's own holding stays locked until June 2027. Analysts quoted in the reports note that eligible shares are not necessarily sold. SpaceX closed at $132.01 on Friday, down 4.9% and below its $135 IPO price.",
+      "sources": [
+        {
+          "name": "Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/size-spacexs-lockup-expiry-dec-093102194.html"
+        },
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/spacex-spcx-stock-132-saturday-week-ahead-lock-up-expires-tuesday-bull-139-bear-126/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A large block of shares can be sold while the price is already below the IPO level, though the date has long been known."
+        }
+      ]
+    },
+    {
+      "id": "e27",
+      "date": "2026-12-04",
+      "people": [
+        "musk"
+      ],
+      "title": "US safety regulator closes Tesla sudden-acceleration petition without a recall",
+      "where": "",
+      "summary": "The US road safety agency NHTSA closed its review of a petition that sought a recall of an estimated 2.2 million Tesla vehicles built from 2013 to 2023 over alleged sudden unintended acceleration. The agency said it found no basis to link the petitioner's theory of an electronics fault to the reported incidents, and that pressing the wrong pedal was the likely cause in the cases it reviewed. A separate review of Tesla robotaxi behaviour in school zones continues.",
+      "sources": [
+        {
+          "name": "Tesla North (citing Reuters and NHTSA)",
+          "url": "https://teslanorth.com/2026/12/05/tesla-unintended-acceleration-recall-petition-denied/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Removes the risk of a large recall, but the case was old and the agency had rejected similar claims before."
+        }
+      ]
+    },
     {
       "id": "e18",
       "date": "2026-12-04",
@@ -1303,6 +1372,21 @@
       }
     },
     {
+      "date": "2026-12-08",
+      "what": "Last standard SpaceX lock-up ends after the close; up to about 797.6 million shares become eligible for sale (reported from the prospectus)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "spacex"
+        ],
+        "note": "Negative if early holders sell heavily while the share is below its IPO price; smaller if a Tesla merger announcement looks near and holders wait."
+      },
+      "alerted": "2026-12-06"
+    },
+    {
       "date": "2026-12-09",
       "what": "Fed rate decision, 20:00 CET; Warsh press conference 20:30 CET",
       "people": [
@@ -1314,7 +1398,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "A quarter-point rise is expected after weak November jobs data; a half point or a signal of more rises in 2027 would make the effect strong."
+        "note": "Futures put the chance of a quarter-point rise at about 93% after weak November jobs data; a half point or a signal of more rises in 2027 would make the effect strong."
       },
       "alerted": "2026-12-05"
     },
@@ -1342,7 +1426,7 @@
     },
     {
       "date": "2026-12-10",
-      "what": "Jensen Huang at a classified House Intelligence Committee hearing",
+      "what": "Jensen Huang at a classified House Intelligence Committee hearing (the committee says he is set to appear)",
       "people": [
         "huang"
       ],
@@ -1385,6 +1469,20 @@
       }
     },
     {
+      "date": "2026-12-10",
+      "what": "Tesla starts Cybercab robotaxi rides in Miami (date given by Tesla's Robotaxi account)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "tsla"
+        ],
+        "note": "A third Cybercab city after Austin and Dallas; matters more if the launch is delayed or expands quickly."
+      }
+    },
+    {
       "date": "2026-12-11",
       "what": "US government funding deadline; the defence bill carrying the MATCH Act and two other chip export measures may be attached to a stopgap (reported, no vote scheduled)",
       "people": [
@@ -1400,6 +1498,24 @@
           "amd"
         ],
         "note": "Passage with the chip measures intact would be negative for ASML's China business and for AI chip exporters; removal or delay would ease it."
+      },
+      "alerted": "2026-12-06"
+    },
+    {
+      "date": "2026-12-14",
+      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and a Trump-Xi meeting is reported as very likely (not confirmed)",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "baba",
+          "tencent",
+          "nvda"
+        ],
+        "note": "New US tariffs on excess capacity are expected to be announced; a Trump-Xi understanding on trade or chips would shrink the effect, a failed meeting would enlarge it."
       }
     },
     {
@@ -1414,6 +1530,21 @@
           "vow"
         ],
         "note": "The union says a deal this year is unrealistic; a surprise agreement would remove the January strike risk."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "what": "China's Central Economic Work Conference expected around this date (reported expectation; Beijing has published no date)",
+      "people": [
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "baba",
+          "tencent"
+        ],
+        "note": "Larger if the readout signals more stimulus for consumption or a higher deficit for 2027."
       }
     },
     {
