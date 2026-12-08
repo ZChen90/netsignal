@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "people": [
     {
       "id": "musk",
@@ -351,7 +351,7 @@
       "a": "tsla",
       "b": "spacex",
       "type": "deal",
-      "note": "All-stock merger talks; Tesla's chair says no agreement has been reached yet. Tesla holds SpaceX stock from its xAI investment"
+      "note": "All-stock merger talks ended on 7 December without agreement on valuation. Tesla holds SpaceX stock from its xAI investment"
     },
     {
       "a": "spacex",
@@ -423,7 +423,7 @@
       "a": "trump",
       "b": "xi",
       "type": "contact",
-      "note": "A meeting is reported as very likely at the G20 summit in Miami on 14 and 15 December"
+      "note": "A meeting is expected at the G20 summit in Miami on 14 and 15 December (reported, not confirmed)"
     },
     {
       "a": "trump",
@@ -562,9 +562,252 @@
       "b": "nvda",
       "type": "customer",
       "note": "OpenAI's planned computing spending drives demand for AI chips; reports of a revenue shortfall hit chip stocks"
+    },
+    {
+      "a": "nvda",
+      "b": "msft",
+      "type": "deal",
+      "note": "Reported founding members, with OpenAI and Notion, of a consortium on sharing data between AI agents"
     }
   ],
   "events": [
+    {
+      "id": "e37",
+      "date": "2026-12-08",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China's November exports rise 30% and the 11-month trade surplus reaches a record $1.16 trillion",
+      "where": "",
+      "summary": "Customs data show exports rose 30.2% from a year earlier in November and imports 41.8%, leaving a monthly surplus of $117.5 billion, slightly below forecasts. Exports to the US rose 40.2% to $47.4 billion. Reports attribute the growth to global demand for AI infrastructure such as chips, servers and network equipment. The figures arrive before the G20 summit in Miami, where Xi is expected to meet Trump, and before the US-China tariff truce expires in January.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
+        },
+        {
+          "name": "MarketScreener (Reuters)",
+          "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e26",
+      "date": "2026-12-08",
+      "people": [
+        "musk"
+      ],
+      "title": "Last standard SpaceX lock-up ends after today's close, a day after merger talks with Tesla ended",
+      "where": "",
+      "summary": "Market reports citing the June prospectus say the final standard 180-day lock-up on SpaceX shares ends after the close on Tuesday 8 December, making up to about 797.6 million shares, roughly 6% of those outstanding, eligible for sale from Wednesday. Musk's own holding stays locked until June 2027. Analysts quoted in the reports note that eligible shares are not necessarily sold. SpaceX closed at $128.20 on Monday, down 2.9% in its third straight fall and below its $135 IPO price, after the company said talks with Tesla had ended and it would pursue its stand-alone strategy.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/size-spacexs-lockup-expiry-dec-093102194.html"
+        },
+        {
+          "name": "GoTrade",
+          "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-8-2026/"
+        },
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/spacex-lockup-ends-tonight-with-7976-million-shares-free-to-sell-after-tesla-talks-collapse/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A large block of shares can be sold while the price is below the IPO level and the merger prospect is gone, though the date has long been known."
+        }
+      ]
+    },
+    {
+      "id": "e31",
+      "date": "2026-12-07",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla and SpaceX end merger talks after failing to agree on valuation; Tesla falls about 10%",
+      "where": "",
+      "summary": "Tesla said in a regulatory filing on Monday that the special committees of the two companies could not agree on terms, including valuation, and that talks on a combination have ended; it dissolved its committee and ended its advisers' engagements. SpaceX said in its own filing that it will focus on its stand-alone strategy. Neither company said whether talks could resume. Tesla closed down 10.4% at $368.12, and SpaceX, after rising before the open, closed down 2.9% at $128.20.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "name": "The Library (AP figures)",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "negative",
+          "strength": "strong",
+          "why": "The deal reportedly carried a premium for Tesla holders and had lifted the share since October; it fell about 10% when the talks ended."
+        },
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Avoids issuing many new shares, but the share still closed down about 3% with a lock-up expiry a day away."
+        }
+      ]
+    },
+    {
+      "id": "e32",
+      "date": "2026-12-07",
+      "people": [
+        "huang"
+      ],
+      "title": "Investor sues Nvidia's board over Huang's reinstatement; report describes confidential 2020 agreement with China",
+      "where": "",
+      "summary": "A shareholder filed a derivative suit in Delaware's Court of Chancery alleging that Nvidia's directors breached their duties by reinstating Jensen Huang as chief executive before the independent investigation into his conduct, which began after an undisclosed personal relationship came to light, was finished. Separately, CBS News reported on a confidential agreement with Chinese regulators tied to Nvidia's 2020 Mellanox purchase; reports note the agreement alone does not show a breach of US export law. Vice President JD Vance said Huang is not and has not been under investigation and urged Congress to strengthen export controls. Nvidia closed down 5.7% at $130.87, with its delayed quarterly report due by Wednesday.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang"
+        },
+        {
+          "name": "Yahoo Finance (Decrypt)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html"
+        },
+        {
+          "name": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261207-gap2030-vancehuang1.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Adds litigation over the board's handling of its chief executive and a new line of scrutiny on China ties, on top of the late filing; the share fell about 6%."
+        }
+      ]
+    },
+    {
+      "id": "e33",
+      "date": "2026-12-07",
+      "people": [
+        "altman",
+        "huang"
+      ],
+      "title": "Nvidia, OpenAI and Microsoft reported to form a group to make AI agents work together",
+      "where": "",
+      "summary": "Bloomberg News reported, as relayed by Reuters, that Nvidia, OpenAI, Microsoft and Notion are forming a consortium to let users move data and context between different AI agents. Members commit to wider support for new and existing technical standards, and the companies issued a letter inviting others to join. The companies did not immediately comment to Reuters.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+        },
+        {
+          "name": "Yahoo Finance (Reuters)",
+          "url": "https://ca.finance.yahoo.com/news/nvidia-openai-microsoft-form-consortium-173107909.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e34",
+      "date": "2026-12-07",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman backs government oversight of AI cryptography research as NSA is reported to weigh restrictions",
+      "where": "a16z podcast",
+      "summary": "In the podcast interview released on Sunday, Sam Altman called AI-driven cryptography research a major national security issue and said the government is right to assert authority over how new encryption is tested and rolled out. He said he knows of no immediate crisis but urged a faster move to more secure encryption. Reuters, as cited by Forbes, reported that the NSA is weighing rules that could require security clearances for sensitive cryptography work and prior disclosure of major findings, and that several AI developers have paused some of this research at the agency's request.",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/openai-ceo-sam-altman-backs-government-oversight-of-encryption-research-as-nsa-reportedly-eyes-restrictions/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e35",
+      "date": "2026-12-07",
+      "people": [
+        "arnault"
+      ],
+      "title": "Deutsche Bank cuts LVMH to hold, citing a weaker luxury outlook",
+      "where": "",
+      "summary": "Deutsche Bank lowered its rating on LVMH from buy to hold on Monday and reduced its valuation estimate, pointing to weaker consumer confidence, higher oil prices and volatile markets. The bank expects fourth-quarter growth of about 2%, down from about 4% in the third quarter, and sees little visibility on a recovery. It cut its rating on Hermès as well. The analyst view is reported here as news, not as a recommendation.",
+      "sources": [
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-deutsche-bank-cuts-rating-to-hold-target-to-eur-435/70654242"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/herm-s-international-stock-deutsche-bank-cuts-rating-to-hold/70655352"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "lvmh",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "One broker's lower rating adds to doubts about a luxury recovery but changes nothing in the business itself."
+        }
+      ]
+    },
+    {
+      "id": "e36",
+      "date": "2026-12-07",
+      "people": [
+        "lagarde"
+      ],
+      "title": "European Parliament committee backs Pablo Hernández de Cos to succeed Lagarde at the ECB",
+      "where": "Brussels",
+      "summary": "The Parliament's economic and monetary affairs committee endorsed the Council's recommendation to appoint Pablo Hernández de Cos as ECB president by 41 votes to 1, with 4 abstentions, in a non-binding secret vote. The opinion goes to the full Parliament in December. Reports say EU leaders are expected to make the appointment at their summit on 17 December and that Christine Lagarde is due to leave on 7 February.",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/economy-en/2026/12/07/ecb-ep-committee-approves-recommendation-appointing-de-cos-as-president/"
+        },
+        {
+          "name": "PiQ Markets",
+          "url": "https://piqmarkets.com/story/meps-back-de-cos-for-ecb-president-in-non-binding-committee-vote"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e38",
+      "date": "2026-12-07",
+      "people": [
+        "trump"
+      ],
+      "title": "Senate postpones stopgap funding vote four days before the deadline; Trump warns of troop withdrawals in a shutdown",
+      "where": "Washington, DC",
+      "summary": "The Senate put off a procedural vote planned for Monday evening on the bill meant to carry a stopgap funding measure, with no new time set and a dispute over Iran war funding unresolved. Reports differ on whether the stopgap would run to 19 or 31 March. The House plan is a bare stopgap, while a Senate alternative would combine it with the annual defence policy bill, to which three chip export measures were reported cleared for attachment last week. Trump wrote on Truth Social that a shutdown would lead him to move troops from Asia, Europe and Africa and halt foreign aid. Funding runs out on Friday 11 December.",
+      "sources": [
+        {
+          "name": "Global 1 News",
+          "url": "https://global1.news/senate-postpones-stopgap-vote-friday-deadline-four-days-away"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+        }
+      ],
+      "impacts": []
+    },
     {
       "id": "e24",
       "date": "2026-12-07",
@@ -573,7 +816,7 @@
       ],
       "title": "Politburo under Xi sets 2027 economic line: more active fiscal policy, moderately loose monetary policy",
       "where": "Beijing",
-      "summary": "The Politburo, chaired by Xi Jinping, met on 7 December to assess the economy and set priorities for 2027, according to state media. The readout calls for a more proactive and effective fiscal policy, a moderately loose monetary policy, steps to expand consumption and stop the fall in investment, efforts to stabilise the housing market and better mechanisms to steady capital markets. The Central Economic Work Conference, which turns this into detailed tasks, normally follows within days; no date has been published. Hong Kong's Hang Seng was little changed at 22,266 at midday, before the readout.",
+      "summary": "The Politburo, chaired by Xi Jinping, met on 7 December to assess the economy and set priorities for 2027, according to state media. The readout calls for a more proactive and effective fiscal policy, a moderately loose monetary policy, steps to expand consumption and stop the fall in investment, efforts to stabilise the housing market and better mechanisms to steady capital markets. The Central Economic Work Conference, which turns this into detailed tasks, normally follows within days; no date has been published. Hong Kong's Hang Seng closed 0.36% higher at 22,351.86 on Monday, ending a four-session fall, with a property index up 4.4%.",
       "sources": [
         {
           "name": "China News Service",
@@ -584,8 +827,8 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34645220"
         },
         {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/307893242"
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-36-prozent-higher-as-tech-stocks-lead-gains/70655636"
         }
       ],
       "impacts": [
@@ -611,19 +854,19 @@
       ],
       "title": "Xiaomi sets 10 December for the China launch of its Xiaomi 18 phone",
       "where": "",
-      "summary": "Xiaomi president Lu Weibing announced on Weibo that the Xiaomi 18 flagship will launch in China on 10 December at 19:00 local time, after the company had earlier confirmed only a December launch. The share trades near its lowest level since mid-October after a fall in quarterly revenue; it slipped 0.5% to HK$23.90 in Hong Kong on Monday morning.",
+      "summary": "Xiaomi president Lu Weibing announced on Weibo that the Xiaomi 18 flagship will launch in China on 10 December at 19:00 local time, after the company had earlier confirmed only a December launch. The share has traded near its lowest level since mid-October after a fall in quarterly revenue; it rose 0.75% on Monday and a further 3.2% to HK$24.98 by mid-morning on Tuesday, according to market reports that gave no specific cause.",
       "sources": [
-        {
-          "name": "Beebom",
-          "url": "https://gadgets.beebom.com/news/xiaomi-18-dual-200-mp-cameras-launch-confirmed"
-        },
         {
           "name": "Beebom",
           "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
         },
         {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/307893242"
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-36-prozent-higher-as-tech-stocks-lead-gains/70655636"
+        },
+        {
+          "name": "The Library",
+          "url": "https://thelibraryestate.com/hong-kong-markets-mid-morning-update-index-flat-as-tencent-and-xiaomi-carry-tech-dec-8-2026/"
         }
       ],
       "impacts": [
@@ -642,21 +885,21 @@
         "blume",
         "trump"
       ],
-      "title": "Audi board meets on disputed $4 billion US plant; leaked papers describe a US exit as the fallback",
+      "title": "Audi board unanimously backs US plant; Volkswagen board still has to approve, union warns of up to 12,500 job cuts",
       "where": "Germany",
-      "summary": "Audi's supervisory board meets on Monday 7 December, and the Volkswagen group board follows on 10 December, where a source told Reuters the plan may be on the agenda depending on Monday's outcome; no result had been reported by the time of this update. Audi plans to invest about $4 billion in an assembly plant in Georgia to reduce its US tariff burden. Internal group documents reported by Bild describe a withdrawal from the US market as the alternative if the plant is not built, with Audi losing about €800 million a year there at present. Labour representatives are wary of building abroad while German sites face closure.",
+      "summary": "Audi's supervisory board approved plans for a US plant unanimously on 7 December, subject to approval by the Volkswagen group board, which needs a two-thirds majority for new plants and is reported to meet on Thursday 10 December. Audi said it will give location, cost and timing only after final approval; the plan announced in October named Georgia, about $4 billion and roughly 200,000 SUVs a year. Audi and labour also agreed an outlook for the Neckarsulm plant that depends on sharply lower costs, and IG Metall says management's demands could mean up to 12,500 job cuts in Germany, which the works council rejects. Volkswagen shares were little changed, at about €63.80.",
       "sources": [
         {
-          "name": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/motoring/2026-12-03-audi-vw-to-hold-board-meetings-on-us-plant-next-week-source-confirms/"
+          "name": "finanzen.net (dpa-AFX)",
+          "url": "https://www.finanzen.net/nachricht/aktien/standortentscheidung-volkswagen-aktie-kaum-veraendert-audi-aufsichtsrat-billigt-neues-us-werk-00-16105824"
         },
         {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/audi-volkswagen-to-hold-board-meetings-on-us-plant-next-week-source-says-5063788"
+          "name": "Automobil Produktion",
+          "url": "https://www.automobil-produktion.de/management/audi-aufsichtrat-segnet-plaene-fuer-werk-in-den-usa-ab/2779987"
         },
         {
-          "name": "Electrek",
-          "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit"
+          "name": "Börse Express",
+          "url": "https://www.boerse-express.com/news/articles/volkswagen-aktie-betriebsrat-und-ig-metall-greifen-den-vorstand-an-969844"
         }
       ],
       "impacts": [
@@ -664,7 +907,7 @@
           "company": "vow",
           "dir": "negative",
           "strength": "weak",
-          "why": "Either outcome costs money: a new plant means heavy spending and internal conflict, while no plant leaves Audi loss-making in the US or leaving it."
+          "why": "The plant means heavy spending and a sharper conflict with labour over German jobs, though it would cut tariff costs later; the share barely moved."
         }
       ]
     },
@@ -763,34 +1006,6 @@
         }
       ],
       "impacts": []
-    },
-    {
-      "id": "e26",
-      "date": "2026-12-05",
-      "people": [
-        "musk"
-      ],
-      "title": "Last standard SpaceX lock-up ends on 8 December, freeing up to about 798 million shares",
-      "where": "",
-      "summary": "Market reports citing the June prospectus say the final standard 180-day lock-up on SpaceX shares ends after the close on Tuesday 8 December, making up to about 797.6 million shares, roughly 6% of those outstanding, eligible for sale. Musk's own holding stays locked until June 2027. Analysts quoted in the reports note that eligible shares are not necessarily sold. SpaceX closed at $132.01 on Friday, down 4.9% and below its $135 IPO price.",
-      "sources": [
-        {
-          "name": "Motley Fool via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/size-spacexs-lockup-expiry-dec-093102194.html"
-        },
-        {
-          "name": "FinanceFeeds",
-          "url": "https://financefeeds.com/spacex-spcx-stock-132-saturday-week-ahead-lock-up-expires-tuesday-bull-139-bear-126/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "A large block of shares can be sold while the price is already below the IPO level, though the date has long been known."
-        }
-      ]
     },
     {
       "id": "e27",
@@ -1071,7 +1286,7 @@
       ],
       "title": "US loses 6,000 jobs in November; quarter-point Fed rise on 9 December still expected",
       "where": "Washington, DC",
-      "summary": "Payrolls fell by 6,000 in November against forecasts of a gain, earlier months were revised down by 78,000, and the unemployment rate edged down to 4.0%. With inflation well above target, economists still expect the Fed to lift its 3.75% to 4.00% range by a quarter point on 9 December; futures pricing on Monday put the chance of a quarter point at about 95% and of a half point at about 5%. Reuters reports that traders trimmed bets on further rises in 2027 after the data. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
+      "summary": "Payrolls fell by 6,000 in November against forecasts of a gain, earlier months were revised down by 78,000, and the unemployment rate edged down to 4.0%. With inflation well above target, economists still expect the Fed to lift its 3.75% to 4.00% range by a quarter point on 9 December; Reuters reported on Monday that futures fully price a rise this week and imply about 89 basis points of tightening by July, with the 10-year Treasury yield near 5.04%. The Nasdaq Composite fell 1.5% on Monday ahead of the decision. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
       "sources": [
         {
           "name": "Global Finance",
@@ -1082,8 +1297,8 @@
           "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
         },
         {
-          "name": "The Thursday Times",
-          "url": "https://thursdaytimes.com/2026/12/07/news/economy/fed-expected-raise-rates-quarter-point-9-december/"
+          "name": "RTÉ (Reuters)",
+          "url": "https://www.rte.ie/news/business/2026/1207/1601930-markets-asia-nvidia/"
         }
       ],
       "impacts": [
@@ -1470,20 +1685,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-07",
-      "what": "Audi supervisory board meets; $4 billion US plant plan may be on the agenda",
-      "people": [
-        "blume"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "vow"
-        ],
-        "note": "A go-ahead would add spending and sharpen the dispute with labour; a refusal would bring the reported US exit scenario closer."
-      }
-    },
-    {
       "date": "2026-12-08",
       "what": "Last standard SpaceX lock-up ends after the close; up to about 797.6 million shares become eligible for sale (reported from the prospectus)",
       "people": [
@@ -1494,7 +1695,7 @@
         "companies": [
           "spacex"
         ],
-        "note": "Negative if early holders sell heavily while the share is below its IPO price; smaller if a Tesla merger announcement looks near and holders wait."
+        "note": "Negative if early holders sell heavily with the share below its IPO price and the Tesla merger talks now ended; smaller if holders wait, since eligible shares are not necessarily sold."
       },
       "alerted": "2026-12-06"
     },
@@ -1510,7 +1711,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures put the chance of a quarter-point rise at about 95% and of a half point at about 5%; a half point or projections pointing to more rises in 2027 would make the effect strong."
+        "note": "Futures fully price a quarter-point rise to 4.00% to 4.25%; a half point or projections pointing to more rises in 2027 would make the effect strong."
       },
       "alerted": "2026-12-05"
     },
@@ -1525,7 +1726,7 @@
         "companies": [
           "nvda"
         ],
-        "note": "A filing with no restatement would ease pressure; a further delay or new findings from the internal investigation would add to it."
+        "note": "A filing with no restatement would ease pressure; a further delay or new findings from the internal investigation would add to it. The share fell again on 7 December after a shareholder suit against the board."
       },
       "alerted": "2026-12-05"
     },
@@ -1554,7 +1755,7 @@
     },
     {
       "date": "2026-12-10",
-      "what": "Volkswagen group supervisory board meets; Audi's US plant may be on the agenda (reported)",
+      "what": "Volkswagen group supervisory board is reported to vote on Audi's US plant, which Audi's own board approved on 7 December; a two-thirds majority is needed",
       "people": [
         "blume"
       ],
@@ -1563,12 +1764,12 @@
         "companies": [
           "vow"
         ],
-        "note": "Depends on the outcome of Audi's board meeting on 7 December."
+        "note": "Approval is expected according to Reuters; a refusal would be a surprise and would revive the reported US exit scenario for Audi."
       }
     },
     {
       "date": "2026-12-10",
-      "what": "US consumer price data for November",
+      "what": "US consumer price data for November, 14:30 CET",
       "people": [
         "warsh"
       ],
@@ -1625,7 +1826,7 @@
     },
     {
       "date": "2026-12-11",
-      "what": "US government funding deadline; Senate leaders are reported to be discussing a stopgap to March, and the defence bill carrying the MATCH Act and two other chip export measures may be attached (reported, no vote scheduled)",
+      "what": "US government funding deadline; the Senate postponed a test vote on 7 December and no new time is set. A stopgap to 19 or 31 March is reported; a Senate version may combine it with the defence bill carrying the MATCH Act and two other chip export measures (reported, no vote scheduled)",
       "people": [
         "trump",
         "fouquet",
@@ -1638,13 +1839,13 @@
           "nvda",
           "amd"
         ],
-        "note": "Passage with the chip measures intact would be negative for ASML's China business and for AI chip exporters; removal or delay would ease it."
+        "note": "Passage with the chip measures intact would be negative for ASML's China business and for AI chip exporters; a bare stopgap without the defence bill would delay that question, and a shutdown would add wider market pressure."
       },
       "alerted": "2026-12-06"
     },
     {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and a Trump-Xi meeting is reported as very likely (not confirmed)",
+      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (reported, not confirmed)",
       "people": [
         "trump",
         "xi"
@@ -1721,25 +1922,11 @@
     },
     {
       "date": "2026-12-17",
-      "what": "EU leaders' summit in Brussels, 17 and 18 December",
+      "what": "EU leaders' summit in Brussels, 17 and 18 December; leaders are reported to be due to appoint Pablo Hernández de Cos as the next ECB president",
       "people": [
-        "merz"
+        "merz",
+        "lagarde"
       ]
-    },
-    {
-      "date": "2026-12-25",
-      "what": "Reported target date for a Tesla-SpaceX merger agreement",
-      "people": [
-        "musk"
-      ],
-      "expect": {
-        "strength": "strong",
-        "companies": [
-          "tsla",
-          "spacex"
-        ],
-        "note": "Reported target, not a confirmed date; Tesla's chair says no agreement is guaranteed. The exchange ratio decides who gains."
-      }
     },
     {
       "date": "2026-12-29",
