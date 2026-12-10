@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "people": [
     {
       "id": "musk",
@@ -578,6 +578,217 @@
   ],
   "events": [
     {
+      "id": "e54",
+      "date": "2026-12-10",
+      "people": [
+        "huang"
+      ],
+      "title": "TSMC reports November revenue of about NT$562 billion, up roughly 64% from a year earlier",
+      "where": "",
+      "summary": "TSMC reported November revenue of about NT$561.9 billion on Thursday 10 December, roughly 64% more than a year earlier, according to Bloomberg and CNBC. Growth was at about the same pace as in October, which reports read as a sign that demand for AI chips remains strong after the recent sell-off in the sector.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+        },
+        {
+          "name": "Let's Data Science (citing Bloomberg)",
+          "url": "https://letsdatascience.com/news/tsmc-reports-64-jump-in-november-revenue-on-ai-demand-2cb20387"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsmc",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Monthly sales kept growing at October's pace, in line with what analysts expect for the quarter."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Steady orders at its main manufacturer point to continued demand for AI chips."
+        }
+      ]
+    },
+    {
+      "id": "e49",
+      "date": "2026-12-09",
+      "people": [
+        "warsh",
+        "trump"
+      ],
+      "title": "Fed raises rates a quarter point to 4.00% to 4.25% and signals further rises in 2027",
+      "where": "Washington, DC",
+      "summary": "The Federal Reserve raised its target range by a quarter point on Wednesday 9 December in a unanimous 12 to 0 vote, its second rise this year. Warsh said the median policymaker expects the rate at 4.6% at the end of 2027, which points to about half a point more. He said he had not received the email urging lower rates that a Trump aide was reported to have sent, and Trump repeated his demand for cuts on Truth Social. US indices fell nearly 1% after the decision and ended roughly flat; Hong Kong's monetary authority matched the rise and the Hang Seng slipped on Thursday morning.",
+      "sources": [
+        {
+          "name": "Yahoo Finance (Fed live coverage)",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+        },
+        {
+          "name": "Yahoo Finance (markets)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/308276702"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The rise itself was expected, but projections of roughly two more rises in 2027 keep pressure on highly valued shares; indices recovered their losses by the close."
+        }
+      ]
+    },
+    {
+      "id": "e50",
+      "date": "2026-12-09",
+      "people": [
+        "blume"
+      ],
+      "title": "Volkswagen books €3.5 billion for job cuts and lowers its 2026 revenue and margin outlook",
+      "where": "",
+      "summary": "Volkswagen said late on Tuesday 8 December that it will book €3.5 billion this year for severance and early retirement covering about 15,000 jobs at Volkswagen and Audi in Germany, Reuters reports. It lowered its 2026 outlook to revenue of about €310 billion, from €315 billion, and an operating margin before special items of 3.5%, from 4%. On Wednesday it added a bonus of up to €50,000 for non-production staff who accept voluntary redundancy by the end of February. The share fell 1.8% in evening trade and rose 1.5% on Wednesday, when Deutsche Bank analysts said the costliest part of the restructuring appeared to be done.",
+      "sources": [
+        {
+          "name": "Reuters via RTÉ",
+          "url": "https://www.rte.ie/news/business/2026/1209/1602244-volkswagen-flags-3-5-billion-in-job-cut-costs/"
+        },
+        {
+          "name": "Reuters via WKZO",
+          "url": "https://wkzo.com/2026/12/09/volkswagen-shares-rise-after-reaching-restructuring-milestone-in-job-cuts-drive/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/vw-to-take-3-5-billion-hit-on-job-cuts-as-turnaround-speeds-up"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The 2026 outlook was cut, but the share recovered the next day as analysts saw the charge as progress in the restructuring."
+        }
+      ]
+    },
+    {
+      "id": "e51",
+      "date": "2026-12-09",
+      "people": [
+        "altman"
+      ],
+      "title": "Microsoft falls about 4% as software shares slide",
+      "where": "",
+      "summary": "Microsoft fell about 4% in Wednesday trading, removing roughly $135 billion of market value, as software shares declined broadly, Forbes reports. The drop came a day after the company's president, Brad Smith, published a warning about loss of control over AI and called for safety legislation. Benzinga also pointed to a newsletter report that US officials are examining the role of large cloud providers in giving Chinese entities access to advanced AI, and to analyst concern about slower growth at OpenAI; none of these was confirmed as the cause.",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63998746/microsoft-stock-falls-wednesday-whats-going-on"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A one-day fall of about 4% with several possible causes reported, including regulatory questions and concern about OpenAI's growth, and none confirmed."
+        }
+      ]
+    },
+    {
+      "id": "e52",
+      "date": "2026-12-09",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens to buy the PSCAD grid simulation software business from Manitoba Hydro for C$665 million",
+      "where": "",
+      "summary": "Siemens announced on 9 December that it will acquire the operations and staff behind PSCAD, a power grid simulation program, from Manitoba Hydro International for 665 million Canadian dollars, with exclusive long-term rights to the technology. The software will be combined with Siemens' existing grid planning products, and Winnipeg is to become its research centre for this type of simulation. Siemens expects to complete the deal in the first half of 2027.",
+      "sources": [
+        {
+          "name": "Siemens press release",
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-manitoba-hydro-take-electrical-digital-twin-next-level"
+        },
+        {
+          "name": "Börsen-Zeitung",
+          "url": "https://boersen-zeitung.de/unternehmen-branchen/siemens-verstaerkt-software-geschaeft-mit-zukauf-in-kanada"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A small purchase for a company of Siemens' size that strengthens its grid software range."
+        }
+      ]
+    },
+    {
+      "id": "e53",
+      "date": "2026-12-09",
+      "people": [
+        "musk"
+      ],
+      "title": "German transport minister sees a good chance of EU agreement on Tesla's assisted-driving system before the 15 December vote",
+      "where": "",
+      "summary": "Germany's transport minister, Steffen Bilger, said on Wednesday 9 December that talks at technical level were under way and that he saw a good chance of a European consensus within days, Reuters reports. Germany had raised concerns about the system's name and its speed capabilities. France's transport ministry said on 4 December that it will vote in favour. EU member states are expected to vote on 15 December; a rejection would cancel the national approvals already granted.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/germany-expects-eu-agreement-on-tesla-assisted-driving-tech-in-coming-days-ce7850dbd880f626"
+        },
+        {
+          "name": "GetTesla",
+          "url": "https://gettesla.com/articles/tesla-fsd-europe-vote-france-will-back-assisted-driving-dec-15"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Support from Germany and France makes approval more likely, but the vote has not taken place and the share fell on the day."
+        }
+      ]
+    },
+    {
+      "id": "e55",
+      "date": "2026-12-09",
+      "people": [
+        "fouquet"
+      ],
+      "title": "ASML slips as the Dutch trade minister lobbies in Washington against the MATCH Act",
+      "where": "Washington, DC",
+      "summary": "Dutch trade minister Sjoerd Sjoerdsma is in Washington on 9 and 10 December in what NL Times describes as a last attempt to stop the MATCH Act, which would press the Netherlands to bar sales of older ASML machines, parts and servicing to China. Prime Minister Rob Jetten plans to raise the matter with Trump at the G20 next week, and the report cites a JPMorgan estimate that the measure would reduce ASML's 2028 revenue by about 10%. ASML's US-listed shares fell 1.9% on Wednesday on fears of tighter export limits while European indices rose, GuruFocus reports.",
+      "sources": [
+        {
+          "name": "NL Times",
+          "url": "https://nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9248278/european-stocks-rebound-as-asml-asml-slips-on-us-export-curb-fears"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share lagged the market on export-limit worries; the measure's fate depends on a defence bill that is still unsettled."
+        }
+      ]
+    },
+    {
       "id": "e46",
       "date": "2026-12-09",
       "people": [
@@ -600,33 +811,114 @@
     },
     {
       "id": "e39",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "people": [
         "huang"
       ],
-      "title": "Nvidia's extended filing deadline arrives with the quarterly report still outstanding; report says some directors want more time",
+      "title": "Nvidia files its delayed quarterly report with no restatement, confirms control weaknesses and cuts Huang's salary to $1",
       "where": "",
-      "summary": "Nvidia's five-day extension for its delayed quarterly report ends on Wednesday 9 December, and the report had not been filed when markets closed on Tuesday, according to market reports. Semafor, cited by Stocktwits, reported that some board members are wary of a rushed filing and would prefer more time to deal with questions about financial reporting and controls. Reports say a company that stays late with its filings can face limits on raising capital and on share buybacks. The share fell about 0.8% on Tuesday, a fifth straight decline, while the wider market rose.",
+      "summary": "Nvidia filed its overdue quarterly report with the SEC on Wednesday 9 December, the last day of its extension. The filing says the control weaknesses, which centre on senior managers not reporting relationships as company policy requires, did not cause a misstatement of this quarter's or earlier financial statements, though earlier conclusions about internal controls should no longer be relied on. It also discloses several securities class actions and shareholder suits and says the board's independent investigation, begun on 8 November, is continuing. A separate filing sets Huang's base salary at $1, excludes him from cash bonuses and new share awards through fiscal 2028, and grants retention awards to four senior executives. The share closed up about 2% and was little changed after hours, Yahoo Finance reports.",
       "sources": [
         {
-          "name": "SEC (Nvidia late-filing notice)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+          "name": "SEC (Nvidia quarterly report)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
         },
         {
-          "name": "Stocktwits via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html"
+          "name": "SEC (Nvidia filing on executive pay)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
         },
         {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
         }
       ],
       "impacts": [
         {
           "company": "nvda",
-          "dir": "negative",
+          "dir": "positive",
           "strength": "moderate",
-          "why": "Doubt over whether the report arrives on time adds to the pressure from the control weaknesses already disclosed; a clean filing would ease it."
+          "why": "Filing within the extension and without a restatement removes the late-filing risk, but the control weaknesses, lawsuits and the board investigation remain open."
+        }
+      ]
+    },
+    {
+      "id": "e43",
+      "date": "2026-12-09",
+      "people": [
+        "merz"
+      ],
+      "title": "AfD candidate elected premier of Saxony-Anhalt; Merz rejects claims that CDU members helped in Bundestag question time",
+      "where": "Berlin, Bundestag",
+      "summary": "The state parliament of Saxony-Anhalt elected the AfD's Ulrich Siegmund as premier on 8 December with 44 votes in a secret ballot, five more than his party's seats, creating the first state government led by the party. In question time in the Bundestag on Wednesday 9 December, Merz rejected the accusation that CDU members had supplied the extra votes, saying there was no evidence, and said his party would not follow the AfD's course. The session was interrupted by protests from Left party members; the reports seen mention no economic policy announcements.",
+      "sources": [
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e38",
+      "date": "2026-12-09",
+      "people": [
+        "trump"
+      ],
+      "title": "House passes a stopgap to March 344 to 74; Senate test vote on a larger package fails two days before the deadline",
+      "where": "Washington, DC",
+      "summary": "The House passed a stopgap on Wednesday 9 December by 344 votes to 74 that would fund most of the government into March. In the Senate, a first procedural vote on the Republican leadership's larger package, which pairs funding with other measures, failed 45 to 50 as Democrats and a few Republicans voted against, and Senate leaders have not taken up the House bill. The main dispute is over Democratic demands to restrict funding for military action against Iran; whether the defence policy bill will be attached is not settled. Funding runs out at midnight on Friday 11 December.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-odds-over-funding-deal-021311140.html"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e56",
+      "date": "2026-12-08",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "Senator Cotton asks the Treasury to review US data centres run by Alibaba and Tencent",
+      "where": "",
+      "summary": "Senator Tom Cotton wrote to Treasury Secretary Scott Bessent on 8 December asking whether existing powers stop Chinese companies with reported military links from using advanced computing in the United States, according to AI Weekly, which cites the senator's press release. He named Alibaba and Tencent, which operate cloud infrastructure in Virginia and California, and said November's rule on remote access to advanced chips does not appear to cover Chinese-controlled data centres on US soil. The letter sets no deadline and the Treasury's response is not reported.",
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/cotton-presses-treasury-on-alibaba-tencent-us-data-centers"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A request for review by one senator, with no action taken so far; it adds to pressure on its US cloud operations."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A request for review by one senator, with no action taken so far; it adds to pressure on its US cloud operations."
         }
       ]
     },
@@ -729,31 +1021,6 @@
       "impacts": []
     },
     {
-      "id": "e43",
-      "date": "2026-12-08",
-      "people": [
-        "merz"
-      ],
-      "title": "AfD candidate elected premier of Saxony-Anhalt; Merz calls it a turning point and faces Bundestag questions",
-      "where": "",
-      "summary": "The state parliament of Saxony-Anhalt elected the AfD's Ulrich Siegmund as premier with 44 votes in a secret ballot, five more than his party's seats, creating the first state government led by the party. Merz called the result a turning point for Germany while saying that democracy had not been voted out, and opposition politicians criticised his handling of the run-up to the vote. He is due to answer members' questions in the Bundestag on Wednesday 9 December at 14:00.",
-      "sources": [
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
-        },
-        {
-          "name": "Yahoo Nachrichten",
-          "url": "https://de.nachrichten.yahoo.com/regierungsbefragung-bundestag-merz-siegmund-wahl-050847124.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e45",
       "date": "2026-12-08",
       "people": [
@@ -850,26 +1117,18 @@
       ]
     },
     {
-      "id": "e38",
-      "date": "2026-12-08",
+      "id": "e57",
+      "date": "2026-12-07",
       "people": [
-        "trump"
+        "altman"
       ],
-      "title": "House leaders unveil a stopgap to 19 March and plan a Wednesday vote; Senate pursues a larger package three days before the deadline",
-      "where": "Washington, DC",
-      "summary": "House appropriators from both parties released a narrow stopgap on Tuesday that would fund most of the government to 19 March, and Speaker Mike Johnson plans a floor vote on Wednesday 9 December under a procedure that needs a two-thirds majority, The Hill reports. Senate Majority Leader John Thune is instead preparing a larger package that combines funding with the annual defence policy bill and other measures, with no vote time given; the Senate had postponed a procedural vote on Monday. Trump has not said which route he backs and wrote on Truth Social on Monday that a shutdown would lead him to withdraw troops abroad and halt foreign aid. Funding runs out on Friday 11 December.",
+      "title": "Financial Times profile describes Greg Brockman as OpenAI's leader-in-waiting ahead of a listing expected in 2027",
+      "where": "",
+      "summary": "A Financial Times profile published on 7 December, as summarised by Dealroom, says OpenAI president Greg Brockman now oversees more than half of the company, including computing infrastructure, engineering, product and revenue, and calls him Altman's de facto deputy and most plausible successor. This is the newspaper's assessment; OpenAI has announced no leadership change. The summary adds that OpenAI filed confidentially for a listing in June and that one is expected in 2027.",
       "sources": [
         {
-          "name": "The Hill via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/house-gop-seeks-jam-senate-232401961.html"
-        },
-        {
-          "name": "Global 1 News",
-          "url": "https://global1.news/senate-postpones-stopgap-vote-friday-deadline-four-days-away"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+          "name": "Dealroom (summarising the Financial Times)",
+          "url": "https://dealroom.co/news/179391-greg-brockman-now-oversees-more-than-half-of-openai-ahead-of-its-ipo-mak/"
         }
       ],
       "impacts": []
@@ -1947,59 +2206,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-09",
-      "what": "Fed rate decision, 20:00 CET; Warsh press conference 20:30 CET",
-      "people": [
-        "warsh"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "usgrowth",
-          "usbanks"
-        ],
-        "note": "Futures put about a 95% probability on a quarter-point rise to 4.00% to 4.25%; a half point or projections pointing to more rises in 2027 would make the effect strong. Trump publicly demanded lower rates the evening before."
-      },
-      "alerted": "2026-12-05"
-    },
-    {
-      "date": "2026-12-09",
-      "what": "End of the five-day extension for Nvidia's delayed quarterly report (the company has stated no filing date; a report says some directors want more time)",
-      "people": [
-        "huang"
-      ],
-      "expect": {
-        "strength": "strong",
-        "companies": [
-          "nvda"
-        ],
-        "note": "A filing with no restatement would ease pressure; a missed deadline or new findings from the internal investigation would add to it. The share has fallen for five sessions."
-      },
-      "alerted": "2026-12-05"
-    },
-    {
-      "date": "2026-12-09",
-      "what": "Merz answers questions in the Bundestag, 14:00 CET",
-      "people": [
-        "merz"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "what": "Dutch trade minister in Washington for talks on the MATCH Act, 9 and 10 December (reported)",
-      "people": [
-        "fouquet",
-        "trump"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "asml"
-        ],
-        "note": "Matters more if US lawmakers signal that the equipment measure will be narrowed or left out of the defence bill."
-      }
-    },
-    {
       "date": "2026-12-10",
       "what": "Jensen Huang at a classified House Intelligence Committee hearing (the committee says he is set to appear)",
       "people": [
@@ -2011,7 +2217,7 @@
           "nvda",
           "amd"
         ],
-        "note": "The hearing is closed, so the effect depends on what lawmakers say afterwards about chip diversion and export rules."
+        "note": "The hearing is closed, so the effect depends on what lawmakers say afterwards about chip diversion and export rules. Nvidia filed its delayed quarterly report the day before."
       },
       "alerted": "2026-12-05"
     },
@@ -2040,7 +2246,7 @@
         "companies": [
           "usgrowth"
         ],
-        "note": "Arrives a day after the Fed decision; a high reading would raise expectations of further rises in 2027."
+        "note": "Arrives a day after the Fed raised rates and projected about half a point more in 2027; a high reading would strengthen expectations of a rise in January."
       }
     },
     {
@@ -2088,7 +2294,7 @@
     },
     {
       "date": "2026-12-11",
-      "what": "US government funding deadline. The House plans a vote on 9 December on a stopgap to 19 March; the Senate is preparing a larger package that includes the defence bill, with no vote scheduled. The House defence bill text, released on 8 December, carries the MATCH Act and other chip export measures and could reach a House vote this week (reported)",
+      "what": "US government funding deadline at midnight. The House passed a stopgap to March on 9 December; a Senate test vote on a larger Republican package failed 45 to 50 the same day and the Senate has not taken up the House bill. Whether the defence bill, whose House text carries the MATCH Act and other chip export measures, will be attached is unsettled (reported)",
       "people": [
         "trump",
         "fouquet",
@@ -2101,13 +2307,13 @@
           "nvda",
           "amd"
         ],
-        "note": "Passage of the defence bill with the chip measures intact would be negative for ASML's China business and for AI chip exporters; a bare stopgap would delay that question, a senator says the MATCH Act may slip to 2027, and a shutdown would add wider market pressure."
+        "note": "A bare stopgap would postpone the chip export question; passage of the defence bill with the chip measures intact would be negative for ASML's China business and for AI chip exporters, and a shutdown would add wider market pressure."
       },
       "alerted": "2026-12-06"
     },
     {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (reported; Beijing has not confirmed)",
+      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (reported; Beijing has not confirmed). The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
       "people": [
         "trump",
         "xi"
@@ -2163,8 +2369,9 @@
         "companies": [
           "tsla"
         ],
-        "note": "Approval needs 15 member states with 65% of the EU population; a yes would be positive, while a rejection would void existing national approvals and a further delay would shrink the effect."
-      }
+        "note": "Approval needs 15 member states with 65% of the EU population. France says it will vote yes and Germany's transport minister sees a good chance of agreement, so a yes would be positive; a rejection would void existing national approvals and a further delay would shrink the effect."
+      },
+      "alerted": "2026-12-10"
     },
     {
       "date": "2026-12-17",
