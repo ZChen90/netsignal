@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "people": [
     {
       "id": "musk",
@@ -423,13 +423,13 @@
       "a": "trump",
       "b": "xi",
       "type": "contact",
-      "note": "A meeting is expected at the G20 summit in Miami on 14 and 15 December (Beijing has not confirmed attendance)"
+      "note": "A meeting is expected at the G20 summit in Miami on 14 and 15 December; Trump said on 10 December that the trade truce will be extended"
     },
     {
       "a": "trump",
       "b": "vow",
       "type": "policy",
-      "note": "Tariffs; Audi US plant plan"
+      "note": "Tariffs; Volkswagen board decision on an Audi US plant is due before Christmas"
     },
     {
       "a": "trump",
@@ -459,7 +459,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "MATCH Act on chip equipment sales to China is in the House defence bill text released on 8 December; a senator says it may slip to 2027"
+      "note": "MATCH Act on chip equipment sales to China is in the House defence bill, which stalled on 10 December when the House rejected its procedural rule"
     },
     {
       "a": "warsh",
@@ -868,21 +868,21 @@
     },
     {
       "id": "e38",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "people": [
         "trump"
       ],
-      "title": "House passes a stopgap to March 344 to 74; Senate test vote on a larger package fails two days before the deadline",
+      "title": "Senate to vote on the House stopgap to 19 March on deadline day after the larger package is dropped",
       "where": "Washington, DC",
-      "summary": "The House passed a stopgap on Wednesday 9 December by 344 votes to 74 that would fund most of the government into March. In the Senate, a first procedural vote on the Republican leadership's larger package, which pairs funding with other measures, failed 45 to 50 as Democrats and a few Republicans voted against, and Senate leaders have not taken up the House bill. The main dispute is over Democratic demands to restrict funding for military action against Iran; whether the defence policy bill will be attached is not settled. Funding runs out at midnight on Friday 11 December.",
+      "summary": "The House passed a stopgap on Wednesday 9 December by 344 votes to 74 that would fund most of the government until 19 March. After a Senate test vote on the Republican leadership's larger package failed, Majority Leader John Thune said on Thursday 10 December that he was dropping the effort to attach the defence policy bill, a farm bill and Iran war spending, and that the Senate will vote on the House bill on Friday 11 December. Senate Democrats have signalled support, according to the New York Times, so a shutdown at midnight on Friday looks less likely. The stopgap leaves the defence bill and its chip export measures unresolved.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
         },
         {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/senate-odds-over-funding-deal-021311140.html"
+          "name": "GV Wire (New York Times)",
+          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
         },
         {
           "name": "The Hill",
@@ -1352,25 +1352,25 @@
     },
     {
       "id": "e22",
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "people": [
         "leijun"
       ],
-      "title": "Xiaomi sets 10 December for the China launch of its Xiaomi 18 phone",
-      "where": "",
-      "summary": "Xiaomi president Lu Weibing announced on Weibo that the Xiaomi 18 flagship will launch in China on 10 December at 19:00 local time, after the company had earlier confirmed only a December launch. The share has traded near its lowest level since mid-October after a fall in quarterly revenue; it rose 0.75% on Monday and a further 3.2% to HK$24.98 by mid-morning on Tuesday, according to market reports that gave no specific cause.",
+      "title": "Xiaomi launches the Xiaomi 18 in China from RMB 5,499; Lei Jun misses the launch event",
+      "where": "China",
+      "summary": "Xiaomi launched its Xiaomi 18 flagship phone in China on the evening of 10 December at a starting price of RMB 5,499, or RMB 4,999 after subsidy, with a Qualcomm Snapdragon 8 Elite chip made on a 2-nanometre process. The event was hosted by president Lu Weibing; Lei Jun was absent from an in-person launch for the first time, which AAStocks reports was due to a meeting at the Xiaomi car factory. Xiaomi also launched AI glasses. The share had risen earlier in the week from its lowest level since mid-October.",
       "sources": [
+        {
+          "name": "AAStocks",
+          "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1559134/latest-news"
+        },
+        {
+          "name": "Futu News",
+          "url": "https://news.futunn.com/en/post/1007042964/xiaomi-18-officially-launches-with-a-starting-price-of-cny"
+        },
         {
           "name": "Beebom",
           "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-        },
-        {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-36-prozent-higher-as-tech-stocks-lead-gains/70655636"
-        },
-        {
-          "name": "The Library",
-          "url": "https://thelibraryestate.com/hong-kong-markets-mid-morning-update-index-flat-as-tencent-and-xiaomi-carry-tech-dec-8-2026/"
         }
       ],
       "impacts": [
@@ -1384,26 +1384,26 @@
     },
     {
       "id": "e8",
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "people": [
         "blume",
         "trump"
       ],
-      "title": "Audi board unanimously backs US plant; Volkswagen board still has to approve, union warns of up to 12,500 job cuts",
+      "title": "Volkswagen board postpones its decision on Audi's US plant and aims to decide before Christmas",
       "where": "Germany",
-      "summary": "Audi's supervisory board approved plans for a US plant unanimously on 7 December, subject to approval by the Volkswagen group board, which needs a two-thirds majority for new plants and is reported to meet on Thursday 10 December. Audi said it will give location, cost and timing only after final approval; the plan announced in October named Georgia, about $4 billion and roughly 200,000 SUVs a year. Audi and labour also agreed an outlook for the Neckarsulm plant that depends on sharply lower costs, and IG Metall says management's demands could mean up to 12,500 job cuts in Germany, which the works council rejects. Volkswagen shares were little changed, at about €63.80.",
+      "summary": "Volkswagen's supervisory board discussed Audi's planned US plant on Thursday 10 December without voting; a spokesperson said final talks should follow quickly and the board will take the decision before Christmas. Audi's own board had approved the plan unanimously on 7 December, but a new plant needs a two-thirds majority on the 20-member group board, half of which is held by employee representatives who have tied approval to secure prospects for German sites. Works council chief Daniela Cavallo says a model promised to Audi's Neckarsulm plant had already been promised to Zwickau, and dpa-AFX reports it is not known what part that dispute played in the delay. The plan announced in October named Georgia, about $4 billion and roughly 200,000 SUVs a year.",
       "sources": [
+        {
+          "name": "onvista (dpa-AFX)",
+          "url": "https://www.onvista.de/news/2026/12-10-roundup-audi-werk-in-den-usa-vw-will-vor-weihnachten-entscheiden-0-10-26590339"
+        },
+        {
+          "name": "autoevolution",
+          "url": "https://www.autoevolution.com/news/audi-s-4-billion-us-factory-is-stuck-in-the-volkswagen-group-s-boardroom-279726.html"
+        },
         {
           "name": "finanzen.net (dpa-AFX)",
           "url": "https://www.finanzen.net/nachricht/aktien/standortentscheidung-volkswagen-aktie-kaum-veraendert-audi-aufsichtsrat-billigt-neues-us-werk-00-16105824"
-        },
-        {
-          "name": "Automobil Produktion",
-          "url": "https://www.automobil-produktion.de/management/audi-aufsichtrat-segnet-plaene-fuer-werk-in-den-usa-ab/2779987"
-        },
-        {
-          "name": "Börse Express",
-          "url": "https://www.boerse-express.com/news/articles/volkswagen-aktie-betriebsrat-und-ig-metall-greifen-den-vorstand-an-969844"
         }
       ],
       "impacts": [
@@ -1411,7 +1411,7 @@
           "company": "vow",
           "dir": "negative",
           "strength": "weak",
-          "why": "The plant means heavy spending and a sharper conflict with labour over German jobs, though it would cut tariff costs later; the share barely moved."
+          "why": "The delay prolongs uncertainty over Audi's answer to US tariffs and shows the conflict with labour over German sites is unresolved, but a decision is still expected this month."
         }
       ]
     },
@@ -2202,118 +2202,361 @@
           "why": "Higher rates raise refinancing costs for property companies."
         }
       ]
+    },
+    {
+      "id": "e58",
+      "date": "2026-12-10",
+      "people": [
+        "huang"
+      ],
+      "title": "Lawmakers criticise Huang after closed House Intelligence hearing; Nvidia changes how it sells to smaller cloud firms and closes about 5% lower",
+      "where": "Washington, DC",
+      "summary": "Jensen Huang appeared at a classified House Intelligence Committee hearing on Thursday 10 December. In a published opening statement he took responsibility for a personal relationship with a former executive of Nvidia customer Megaspeed and for poor device security abroad, and acknowledged that Nvidia chips had been smuggled to China. He said Nvidia will supply smaller cloud providers with complete systems that it keeps ownership of and tracks, and has raised its security chief to executive rank. Afterwards the committee's senior Democrat, Jim Himes, called the matter a counterintelligence catastrophe and Republican Pat Fallon said he did not think Huang should remain chief executive, CNBC reported. Nvidia closed about 5% lower near $126, its lowest level of 2026, on a day when the wider market fell about 3%; its quarterly report also says fines over deliveries to a Taiwan customer are reasonably possible.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "name": "The Inference",
+          "url": "https://theinference.org/article/nvidia-sheds-150-billion-as-ceo-jensen-huang-admits-poor-judgment-about-security-to-congress"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "strong",
+          "why": "Members of both parties questioned Huang's position, oversight is set to continue, and keeping ownership of systems sold to smaller cloud firms changes how Nvidia books part of its business."
+        }
+      ]
+    },
+    {
+      "id": "e59",
+      "date": "2026-12-10",
+      "people": [
+        "warsh"
+      ],
+      "title": "Wall Street has its worst day in weeks as inflation stays at 3.7% a day after the Fed rate rise",
+      "where": "",
+      "summary": "US consumer prices fell 0.1% in November from October but were 3.7% higher than a year earlier, in line with forecasts, while core inflation rose to 2.9%. Coming a day after the Fed raised rates and projected two more rises in 2027, the data pushed the 10-year Treasury yield as high as 4.99%. The S&P 500 closed down 2.9%, the Dow 3.1% and the Nasdaq 3.0%, with about 95% of S&P 500 stocks lower and AI-related shares also weak, the Associated Press reported. An analyst quoted by CBS News said a further rise at the Fed's January meeting remains the most likely outcome.",
+      "sources": [
+        {
+          "name": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
+        {
+          "name": "BNN Bloomberg (AP)",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Inflation well above target keeps further Fed rises in view and long-term yields near 5%, which weighs most on highly valued growth shares; the Nasdaq fell 3%."
+        }
+      ]
+    },
+    {
+      "id": "e60",
+      "date": "2026-12-10",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "title": "House rejects the procedural rule for the defence bill 197 to 224, stalling the MATCH Act and AI chip export measures",
+      "where": "Washington, DC",
+      "summary": "The House voted 197 to 224 on Thursday 10 December against the rule needed to debate the annual defence bill, with 14 Republicans joining Democrats, Chip Dispatch reported. The bill carries the MATCH Act on chipmaking equipment sales to China and several AI chip export measures; the vote blocks debate rather than rejecting those measures, but they now depend on a rescue of the bill before Congress adjourns. Separately, Senate Majority Leader John Thune dropped his attempt to attach the defence bill to year-end funding legislation, and the New York Times reports the fate of major pending bills is uncertain before Democrats take control of Congress in January.",
+      "sources": [
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/197224-house-vote-leaves-chip-export-controls-in-ndaa-limbo"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        },
+        {
+          "name": "GV Wire (New York Times)",
+          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "The measure that would restrict ASML's China sales and servicing is now less likely to become law this year, though it could return in the next Congress."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "New statutory limits on AI chip exports are delayed, but existing licence rules and the investigations are unchanged."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The same AI chip export measures would apply to AMD and are delayed."
+        },
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Chinese chipmakers benefit when US restrictions tighten, and that tightening is postponed."
+        }
+      ]
+    },
+    {
+      "id": "e61",
+      "date": "2026-12-10",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "Trump says the US will extend its trade truce with China ahead of the G20",
+      "where": "Washington, DC",
+      "summary": "Asked by reporters on Thursday 10 December about the trade truce with Beijing, which expires on 10 January, President Trump said it will be extended; he gave no length, AFP reported. Trump and Xi are widely expected to meet at the G20 summit in Miami on 14 and 15 December. A Chinese embassy spokesperson said the two heads of state intend to attend each other's meetings, though Beijing has not formally announced Xi's attendance. China has warned it could take countermeasures against new US tariffs aimed at excess industrial capacity.",
+      "sources": [
+        {
+          "name": "Yahoo News (AFP)",
+          "url": "https://sg.news.yahoo.com/trump-says-extend-china-trade-153025852.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "An extended truce lowers the risk of new tariffs and countermeasures in January, but no terms or length have been set."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "An extended truce lowers the risk of new tariffs and countermeasures in January, but no terms or length have been set."
+        }
+      ]
+    },
+    {
+      "id": "e62",
+      "date": "2026-12-10",
+      "people": [
+        "xi"
+      ],
+      "title": "China's Central Economic Work Conference pledges a more proactive fiscal stance, rate cuts and higher imports for 2027",
+      "where": "Beijing",
+      "summary": "China's annual Central Economic Work Conference was held in Beijing on 9 and 10 December, and Xi Jinping gave the main speech, Xinhua reported. According to Reuters' account of the readout, leaders pledged to lift domestic consumption and imports to promote more balanced trade, take a proactive fiscal stance, cut interest rates and add liquidity, and speed up the adoption of AI across the economy. Chinese press analysis says stabilising the property market moved up the list of priorities. Reuters notes that similar pledges on domestic demand in earlier years produced limited results.",
+      "sources": [
+        {
+          "name": "Yahoo Finance (Reuters)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/chinese-leaders-pledge-maintain-proper-102935836.html"
+        },
+        {
+          "name": "Global Times (Xinhua)",
+          "url": "https://www.globaltimes.cn/page/202612/1375992.shtml"
+        },
+        {
+          "name": "Chinese government (readout, in Chinese)",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Consumption support and easier money help online retail, but the readout gave no figures and earlier pledges had limited effect."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Support for domestic demand and AI adoption is favourable, but the readout gave no figures."
+        }
+      ]
+    },
+    {
+      "id": "e63",
+      "date": "2026-12-10",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens and Siemens Healthineers sign the agreement to spin off a 34.1% stake to Siemens shareholders",
+      "where": "",
+      "summary": "Siemens and Siemens Healthineers said on 10 December that they have concluded the spin-off agreement under which Siemens will hand 34.1% of Healthineers directly to its own shareholders, at one Healthineers share for every two Siemens shares. Both companies' shareholder meetings, planned for February 2027, must approve the step, and it is due to take effect on 30 April 2027. Siemens will stop consolidating Healthineers in fiscal 2027. The joint spin-off report is due on 17 December.",
+      "sources": [
+        {
+          "name": "Siemens (press release)",
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-siemens-healthineers-conclude-spin-agreement"
+        },
+        {
+          "name": "Siemens Healthineers (press release)",
+          "url": "https://www.siemens-healthineers.com/press/releases/separation"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/siemens-and-healthineers-sign-separation-pact-ahead-of-april-2027-spinoff-5080065"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The signing fixes the terms and timetable of a separation that was already announced and that investors expected."
+        }
+      ]
+    },
+    {
+      "id": "e64",
+      "date": "2026-12-10",
+      "people": [
+        "klein"
+      ],
+      "title": "SAP falls 3.4%, the weakest share in the DAX, after Adobe's cautious outlook hits software stocks",
+      "where": "",
+      "summary": "SAP closed 3.4% lower at €186.60 on Thursday 10 December, the largest fall in the DAX, which itself lost 1.43%. German market reports named Adobe's revenue forecast for fiscal 2027, which was below analysts' expectations, as the trigger, because it revived concern that AI tools could displace established software vendors; rising interest rates were a second factor. SAP's fall accounted for roughly a third of the index's loss.",
+      "sources": [
+        {
+          "name": "AktienCheck",
+          "url": "https://aktiencheck.de/artikel/sap-aktie-dax-verlierer-des-tages-2026-12-10"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-1-43-prozent-lower-as-fed-and-ai-concerns-hit-stocks/70663981"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sap",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The fall reflects sector-wide worry about AI competition and higher rates rather than news from SAP itself, but it adds to recent pressure on the share."
+        }
+      ]
+    },
+    {
+      "id": "e65",
+      "date": "2026-12-10",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla starts public Cybercab robotaxi rides in Miami, its third city",
+      "where": "Miami, Florida",
+      "summary": "Tesla opened Cybercab rides to the public in Miami on Thursday 10 December, according to its Robotaxi account, making Miami the third Cybercab city after Austin and Dallas and the first outside Texas. Tesla enlarged its Miami service area to about 125 square miles two days earlier and has not said how many vehicles are in use or what fares apply. Miami-Dade County says it has no data-sharing agreements with autonomous vehicle operators, EVXL reported.",
+      "sources": [
+        {
+          "name": "EVXL",
+          "url": "https://evxl.co/2026/12/10/tesla-cybercab-miami-rides-start-third-city-first-outside-texas/"
+        },
+        {
+          "name": "Local 10 News",
+          "url": "https://local10.com/features/2026/12/10/teslas-driverless-cybercab-hits-miami-streets-offering-glimpse-into-future-of-transportation"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The launch took place on the announced date and widens the robotaxi service, but fleet size and revenue are undisclosed."
+        }
+      ]
+    },
+    {
+      "id": "e66",
+      "date": "2026-12-09",
+      "people": [
+        "musk"
+      ],
+      "title": "Arizona county commission votes 7 to 2 to advance SpaceX's planned $50 billion data centre",
+      "where": "Bisbee, Arizona",
+      "summary": "The Cochise County zoning commission voted 7 to 2 on 9 December to allow SpaceX to use land for Colossus 3, a planned data centre with six gigawatts of computing capacity that is described as a $50 billion project. The vote followed close to ten hours of public hearings at which many residents objected over water use, power generation and wildlife. Reports describe it as a first zoning step.",
+      "sources": [
+        {
+          "name": "Arizona's Family",
+          "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
+        },
+        {
+          "name": "Tucson Sentinel",
+          "url": "https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/spacex-zoning-vote-arizona-data-center-colossus-121026"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "An early permitting step for a very large project; further approvals and financing are still needed."
+        }
+      ]
+    },
+    {
+      "id": "e67",
+      "date": "2026-12-10",
+      "people": [
+        "merz"
+      ],
+      "title": "Merz meets state premiers on energy and bureaucracy; EU budget summit is postponed to January",
+      "where": "Berlin",
+      "summary": "Chancellor Friedrich Merz met the premiers of the German states at the Chancellery on Thursday 10 December and described the talks as constructive. He said no gas shortage is expected, asked the Bundesrat to approve a six-law energy package on 18 December, and announced a financing tool through KfW to strengthen the equity of local utilities, along with a law to cut reporting duties in the first half of 2027. Merz also said the EU summit on the next long-term budget planned for next week has been called off because Spain's caretaker government could not negotiate; Euronews reports it has moved to the second half of January.",
+      "sources": [
+        {
+          "name": "Berlin Story News (dts)",
+          "url": "https://www.berlinstory.de/news/merz-zieht-positive-bilanz-nach-bund-laender-treffen"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
+        }
+      ],
+      "impacts": []
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-10",
-      "what": "Jensen Huang at a classified House Intelligence Committee hearing (the committee says he is set to appear)",
-      "people": [
-        "huang"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "nvda",
-          "amd"
-        ],
-        "note": "The hearing is closed, so the effect depends on what lawmakers say afterwards about chip diversion and export rules. Nvidia filed its delayed quarterly report the day before."
-      },
-      "alerted": "2026-12-05"
-    },
-    {
-      "date": "2026-12-10",
-      "what": "Volkswagen group supervisory board is reported to vote on Audi's US plant, which Audi's own board approved on 7 December; a two-thirds majority is needed",
-      "people": [
-        "blume"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "vow"
-        ],
-        "note": "Approval is expected according to Reuters; a refusal would be a surprise and would revive the reported US exit scenario for Audi."
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "what": "US consumer price data for November, 14:30 CET",
-      "people": [
-        "warsh"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "usgrowth"
-        ],
-        "note": "Arrives a day after the Fed raised rates and projected about half a point more in 2027; a high reading would strengthen expectations of a rise in January."
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "what": "Tesla starts Cybercab robotaxi rides in Miami (date given by Tesla's Robotaxi account)",
-      "people": [
-        "musk"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "tsla"
-        ],
-        "note": "A third Cybercab city after Austin and Dallas; matters more if the launch is delayed or expands quickly."
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "what": "Xiaomi 18 launch event in China, 19:00 local time (12:00 CET)",
-      "people": [
-        "leijun"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "xiaomi"
-        ],
-        "note": "A regular flagship launch; pricing and early order numbers decide whether it matters more."
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "what": "TSMC November revenue expected (listed in market calendars; TSMC usually reports on the 10th)",
-      "people": [
-        "huang"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "tsmc",
-          "nvda"
-        ],
-        "note": "A monthly reading of AI chip demand; a clear drop after the recent sell-off would enlarge the effect."
-      }
-    },
-    {
       "date": "2026-12-11",
-      "what": "US government funding deadline at midnight. The House passed a stopgap to March on 9 December; a Senate test vote on a larger Republican package failed 45 to 50 the same day and the Senate has not taken up the House bill. Whether the defence bill, whose House text carries the MATCH Act and other chip export measures, will be attached is unsettled (reported)",
+      "what": "US government funding deadline at midnight. The Senate is due to vote today on the House-passed stopgap to 19 March, and Democrats have signalled support (reported). The defence bill with the MATCH Act and other chip export measures is no longer part of the package: Senate leaders dropped it and the House rejected its procedural rule on 10 December",
       "people": [
         "trump",
         "fouquet",
         "huang"
       ],
       "expect": {
-        "strength": "moderate",
+        "strength": "weak",
         "companies": [
           "asml",
           "nvda",
           "amd"
         ],
-        "note": "A bare stopgap would postpone the chip export question; passage of the defence bill with the chip measures intact would be negative for ASML's China business and for AI chip exporters, and a shutdown would add wider market pressure."
+        "note": "Passage of the stopgap would make this a non-event and leave the chip export question for later; a failed vote and shutdown would add pressure to an already weak market."
       },
       "alerted": "2026-12-06"
     },
     {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (reported; Beijing has not confirmed). The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
+      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (Reuters reports he is travelling to Florida and China's embassy says both leaders intend to attend; Beijing has made no formal announcement). Trump said on 10 December that the trade truce will be extended. The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
       "people": [
         "trump",
         "xi"
@@ -2325,7 +2568,7 @@
           "tencent",
           "nvda"
         ],
-        "note": "New US tariffs on excess capacity are expected to be announced; a Trump-Xi understanding on trade or chips would shrink the effect, a failed meeting would enlarge it."
+        "note": "An announced extension of the truce with terms on tariffs or chips would be positive for Chinese shares; a failed or cancelled Trump-Xi meeting, or new US tariffs on excess capacity, would enlarge the effect in the other direction."
       },
       "alerted": "2026-12-09"
     },
@@ -2341,21 +2584,6 @@
           "vow"
         ],
         "note": "The union says a deal this year is unrealistic; a surprise agreement would remove the January strike risk."
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "what": "China's Central Economic Work Conference expected around this date, after the Politburo met on 7 December (reported expectation; some reports say it may open this week; Beijing has published no date)",
-      "people": [
-        "xi"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "baba",
-          "tencent"
-        ],
-        "note": "Larger if the readout signals more stimulus for consumption or a higher deficit for 2027."
       }
     },
     {
@@ -2385,7 +2613,7 @@
           "dbk",
           "vna"
         ],
-        "note": "A rise to 2.75% is widely expected; the outlook for 2027 matters more than the move."
+        "note": "A quarter-point rise to 2.75% is widely expected and the chief economist has all but confirmed it, according to Reuters; whether the ECB signals this is the last rise or leaves March open matters more than the move."
       }
     },
     {
@@ -2406,17 +2634,52 @@
     },
     {
       "date": "2026-12-17",
-      "what": "EU leaders' summit in Brussels, 17 and 18 December; leaders are reported to be due to appoint Pablo Hernández de Cos as the next ECB president",
+      "what": "European Council week in Brussels: the budget summit planned for 17 and 18 December was called off on 10 December and moved to the second half of January, and the December meeting is reduced to a dinner with India's prime minister (reported). Leaders had been expected to confirm Pablo Hernández de Cos as the next ECB president at this meeting; how that step will now be taken has not been reported",
       "people": [
         "merz",
         "lagarde"
       ]
     },
     {
+      "date": "2026-12-17",
+      "what": "Siemens Healthineers due to publish the joint spin-off report on its separation from Siemens (date given in the companies' release)",
+      "people": [
+        "busch"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "what": "Bundesrat due to vote on the German government's six-law energy package; Merz has asked the states to approve it",
+      "people": [
+        "merz"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "what": "Volkswagen supervisory board decision on Audi's US plant due before Christmas (no meeting date announced; listed on the last possible day). A two-thirds majority is needed and employee representatives hold half the seats",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "Approval would settle Audi's response to US tariffs at a cost of about $4 billion; a rejection or further delay would revive the reported US exit scenario and deepen the dispute with labour."
+      }
+    },
+    {
       "date": "2026-12-29",
       "what": "China's export controls on robots take effect",
       "people": [
         "xi"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "what": "Christian Dior shareholders vote on the merger with the Arnault family holding company Agache, which would hold 49.76% of LVMH's capital and 65.55% of its votes (date reported by Reuters)",
+      "people": [
+        "arnault"
       ]
     },
     {
@@ -2486,19 +2749,35 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date)",
+      "what": "US-China trade truce expires unless extended (reported expiry date); Trump said on 10 December that it will be extended, without giving a length",
       "people": [
         "trump",
         "xi"
       ],
       "expect": {
-        "strength": "moderate",
+        "strength": "weak",
         "companies": [
           "baba",
           "tencent",
           "nvda"
         ],
-        "note": "An extension agreed at or after the G20 would make this a non-event; a lapse would bring higher tariffs and possible Chinese countermeasures."
+        "note": "A formal extension at or after the G20 would make this a non-event; if no extension is formalised, higher tariffs and Chinese countermeasures would return as a risk."
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "what": "TSMC fourth-quarter results expected around this date (estimate from its usual schedule; TSMC has not confirmed the date)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsmc",
+          "nvda",
+          "asml"
+        ],
+        "note": "TSMC's 2027 spending plan and AI demand outlook set the tone for chip and equipment shares; a cautious outlook after the recent AI sell-off would enlarge the effect."
       }
     },
     {
