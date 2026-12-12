@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "people": [
     {
       "id": "musk",
@@ -578,6 +578,284 @@
   ],
   "events": [
     {
+      "id": "e68",
+      "date": "2026-12-11",
+      "people": [
+        "huang"
+      ],
+      "title": "Nvidia rises about 2% as chip shares rebound; a second House member attacks Huang's testimony",
+      "where": "",
+      "summary": "Nvidia closed about 1.9% higher on Friday 11 December as semiconductor shares rebounded roughly 4%, but it remained one of the week's largest losers by market value and has nearly halved since its record on 6 October, according to Yahoo Finance. House Intelligence Committee member Josh Gottheimer, a Democrat, said on Friday that Huang's testimony had been unsatisfying; a spokesman for Huang declined to comment, The Next Web reported. No response from Nvidia's board to Republican Pat Fallon's statement that Huang should not be chief executive has been reported, and Senator Richard Blumenthal has said his investigations panel may subpoena the board.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Criticism from both parties keeps Huang's position in question, although the share recovered some ground with the sector on the day."
+        }
+      ]
+    },
+    {
+      "id": "e69",
+      "date": "2026-12-11",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI releases GPT-6.3 Astra and will not show its hardware device this year",
+      "where": "",
+      "summary": "OpenAI released a new flagship model, GPT-6.3 Astra, on Friday 11 December for paying ChatGPT and Codex users and through its programming interface, at the same prices as its predecessor, Fortune reported. On a press call Altman said there had clearly been things people did not like about GPT-6.2, which an earlier report had linked to revenue that did not accelerate. Fortune also reported that the consumer device OpenAI is developing with designer Jony Ive will not be unveiled in 2026 as planned and is now due to be shown in 2027; OpenAI gave no reason.",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "msft",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A better-received model would ease the revenue worries that have weighed on OpenAI's backers, but there is no evidence yet on uptake."
+        }
+      ]
+    },
+    {
+      "id": "e70",
+      "date": "2026-12-11",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China confirms Xi will attend the G20 in Florida but does not confirm a trade truce extension",
+      "where": "Beijing",
+      "summary": "China's foreign ministry said on Friday 11 December that Xi Jinping will attend the G20 summit in Florida and give a speech on global growth, travelling from Sunday 13 to Wednesday 16 December, the Associated Press reported. A meeting with President Trump on the sidelines is expected but has not been confirmed. Asked about Trump's statement that the truce expiring on 10 January will be extended, spokesperson Mao Ning did not confirm it and said the two sides should implement what the leaders had already agreed. Yahoo Finance, citing Reuters, says Washington plans to raise newer tariffs on Chinese goods to 20%.",
+      "sources": [
+        {
+          "name": "Associated Press (via KRCG)",
+          "url": "https://krcgtv.com/news/nation-world/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e71",
+      "date": "2026-12-11",
+      "people": [
+        "warsh"
+      ],
+      "title": "Wall Street ends a losing week mixed; Fed governor Waller points to a further rise in January",
+      "where": "",
+      "summary": "On Friday 11 December the S&P 500 rose 0.3% and the Nasdaq 1.1% while the Dow slipped 0.3%, leaving the S&P 500 about 3.2% and the Nasdaq 2.5% lower for the week, according to Yahoo Finance. A fall of about 6% in oil prices helped on the day, while the Fed's signals, inflation of 3.7% and doubts about AI spending weighed on the week. Fed governor Christopher Waller said he had backed Wednesday's quarter-point rise because the new projections sent a very hawkish signal, including a further rise following quickly in January, though he added that the next move depends on the data, Reuters reported.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A governor's signal that rates may rise again in January keeps pressure on highly valued shares, though the Nasdaq recovered 1.1% on the day."
+        }
+      ]
+    },
+    {
+      "id": "e72",
+      "date": "2026-12-11",
+      "people": [
+        "musk"
+      ],
+      "title": "SpaceX closes about 4% higher on heavy volume; Tesla ends a week of steep losses slightly up",
+      "where": "",
+      "summary": "SpaceX closed at $144.76 on Friday 11 December, up about 4%, with roughly twice its average trading volume. A Motley Fool market report attributed the gain to progress in the company's launch operations and to the end of merger talks with Tesla, which removed uncertainty about a combination. Tesla rose about 0.4% to $349.17 on the day; Yahoo Finance listed it among the week's largest losers by market value.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share recovered about 4% in a rebounding market; the stated causes are general rather than a new contract or result."
+        }
+      ]
+    },
+    {
+      "id": "e73",
+      "date": "2026-12-11",
+      "people": [
+        "huang",
+        "musk"
+      ],
+      "title": "A paused data centre and delayed Texas grid connections deepen doubts about how the AI build-out is financed",
+      "where": "",
+      "summary": "Data centre operator Nscale is pausing construction of a large West Virginia site built for an AI developer while it arranges project financing, Bloomberg reported on 9 December; the delay is tied to a credit backstop from Nvidia that Nscale has not yet secured, and the company expects financing to close in the first quarter of 2027. Musk wrote on X on 10 December that borrowers without an investment-grade rating or other large income have little hope of raising debt if even Meta has difficulty. On 11 December the Texas grid operator ERCOT delayed 18 proposed AI-related projects with an estimated 11 gigawatts of demand after an audit, while saying most reviewed proposals are advancing, Seeking Alpha reported.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+        },
+        {
+          "name": "Yahoo Finance (24/7 Wall St.)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-issues-grave-warning-110812873.html"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Paused and delayed projects point to slower demand for AI systems, and the reported credit backstop shows Nvidia's own exposure to customers' financing."
+        },
+        {
+          "company": "sie",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Siemens supplies electrical and building equipment for data centres and fell about 2% on 11 December on the same worry."
+        }
+      ]
+    },
+    {
+      "id": "e74",
+      "date": "2026-12-11",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens falls 2.1%, among the weakest DAX shares, as data centre worries reach electrical suppliers",
+      "where": "",
+      "summary": "Siemens closed 2.1% lower at €260.10 on Friday 11 December after being down about 4% in the morning; the DAX lost 1.1%. There was no company news: German market reports linked the fall to concern about the financing of data centre projects, for which Siemens supplies electrification, building technology and automation, after an operator halted a large project. Schneider Electric and ABB also fell about 3% in the morning, and Siemens recovered almost half of its loss as US technology shares rebounded.",
+      "sources": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/siemens-aktie-dax-verlierer-des-tages-2026-12-11"
+        },
+        {
+          "name": "NTG24",
+          "url": "https://www.ntg24.de/Boersenschluss-DAX-bremst-die-Talfahrt-Autowerte-trotzen-der-Zinsangst-11122026-MF"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A sector-wide reaction to data centre financing worries rather than news from Siemens, and part of the loss was recovered by the close."
+        }
+      ]
+    },
+    {
+      "id": "e75",
+      "date": "2026-12-11",
+      "people": [
+        "xi"
+      ],
+      "title": "Hang Seng falls 0.9% after Wall Street's sell-off; Alibaba and Tencent slip",
+      "where": "",
+      "summary": "The Hang Seng index closed 0.88% lower at 22,227 on Friday 11 December after briefly dropping below 22,000. Market reports cited Thursday's losses of about 3% on Wall Street, expectations of a further Fed rise in January, worries about the financing of AI data centres and a rise in Hong Kong banks' prime rates. Alibaba fell 1.1% to HK$84.40 and Tencent 0.6% to HK$347.20.",
+      "sources": [
+        {
+          "name": "The Library (closing report)",
+          "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-falls-0-88-as-geely-and-meituan-rise-against-the-market-dec-11-2026/"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/308454620"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A small fall in line with the wider market, driven by US rates and AI financing worries rather than company news."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A small fall in line with the wider market, driven by US rates and AI financing worries rather than company news."
+        }
+      ]
+    },
+    {
+      "id": "e76",
+      "date": "2026-12-08",
+      "people": [
+        "blume"
+      ],
+      "title": "Audi seeks up to 12,500 more job cuts in Germany, union and works council say",
+      "where": "",
+      "summary": "Audi's management presented cost demands at a works meeting in Ingolstadt that put up to 12,500 further jobs in Germany at risk, on top of up to 7,500 agreed in 2025, according to IG Metall and the works council; Audi declined to comment on the figures. The list also includes pay cuts, a hiring freeze until 2031 and a possible cut in working hours of up to 20%; nothing has been decided and the points are a starting position for negotiations. The works council rejected the plan, which coincides with the pending Volkswagen board decision on Audi's US plant.",
+      "sources": [
+        {
+          "name": "electrive",
+          "url": "https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/"
+        },
+        {
+          "name": "AutoNext",
+          "url": "https://www.autonext.co/news/audi-georgia-plant-approved-neckarsulm-12500-jobs"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e77",
+      "date": "2026-12-11",
+      "people": [
+        "merz",
+        "trump"
+      ],
+      "title": "German delegation expects a G20 summit shaped around US economic interests",
+      "where": "Berlin",
+      "summary": "Ahead of the G20 summit at Trump National Doral on 14 and 15 December, the German delegation expects a meeting tailored to the host, with three working sessions on growth, innovation and energy under a US motto that it sees as largely overlapping with an America-first agenda, dpa reported on Friday 11 December. Ukraine is expected to play only a minor role; Russia's president is not attending. Seventeen guest countries bring the number of delegations to 37, and the US has withdrawn South Africa's invitation.",
+      "sources": [
+        {
+          "name": "news.de (dpa)",
+          "url": "https://news.de/politik/860264842/merz-delegation-erwartet-america-first-agenda-bei-g20-friedrich-merz-news-der-dpa-aktuell-zu-diplomatie-gipfel-und-g20/1"
+        }
+      ],
+      "impacts": []
+    },
+    {
       "id": "e54",
       "date": "2026-12-10",
       "people": [
@@ -868,25 +1146,25 @@
     },
     {
       "id": "e38",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "people": [
         "trump"
       ],
-      "title": "Senate to vote on the House stopgap to 19 March on deadline day after the larger package is dropped",
+      "title": "Senate passes the stopgap to 19 March by 82 votes to 14, averting a shutdown; the defence bill stays unresolved",
       "where": "Washington, DC",
-      "summary": "The House passed a stopgap on Wednesday 9 December by 344 votes to 74 that would fund most of the government until 19 March. After a Senate test vote on the Republican leadership's larger package failed, Majority Leader John Thune said on Thursday 10 December that he was dropping the effort to attach the defence policy bill, a farm bill and Iran war spending, and that the Senate will vote on the House bill on Friday 11 December. Senate Democrats have signalled support, according to the New York Times, so a shutdown at midnight on Friday looks less likely. The stopgap leaves the defence bill and its chip export measures unresolved.",
+      "summary": "The Senate adopted the House-passed stopgap on Friday 11 December by 82 votes to 14, hours before the midnight deadline, funding most agencies until 19 March; the bill went to President Trump, who had indicated he would sign it. The House had passed it on 9 December by 344 to 74, and Senate leaders dropped their attempt to attach the defence policy bill after a test vote failed on 10 December. The defence bill and its chip export measures remain open: the House Rules Committee is due to take the bill up again on Monday 14 December, and the current Congress ends on 3 January.",
       "sources": [
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+        },
+        {
+          "name": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
-        },
-        {
-          "name": "GV Wire (New York Times)",
-          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
         }
       ],
       "impacts": []
@@ -2426,21 +2704,25 @@
     },
     {
       "id": "e64",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "people": [
         "klein"
       ],
-      "title": "SAP falls 3.4%, the weakest share in the DAX, after Adobe's cautious outlook hits software stocks",
+      "title": "SAP loses about 5% in two days after Adobe's cautious outlook hits software stocks",
       "where": "",
-      "summary": "SAP closed 3.4% lower at €186.60 on Thursday 10 December, the largest fall in the DAX, which itself lost 1.43%. German market reports named Adobe's revenue forecast for fiscal 2027, which was below analysts' expectations, as the trigger, because it revived concern that AI tools could displace established software vendors; rising interest rates were a second factor. SAP's fall accounted for roughly a third of the index's loss.",
+      "summary": "SAP closed 3.4% lower at €186.60 on Thursday 10 December, the largest fall in the DAX, and lost a further 1.9% on Friday 11 December to end at €183.12, about 5% below Wednesday's close. German market reports named Adobe's revenue forecast for fiscal 2027, which was below analysts' expectations, as the trigger, because it revived concern that AI tools could displace established software vendors; rising interest rates were a second factor. There was no price-relevant news from SAP itself on either day, and the DAX fell 1.1% on Friday to 25,315.60.",
       "sources": [
         {
-          "name": "AktienCheck",
+          "name": "aktiencheck.de (10 December)",
           "url": "https://aktiencheck.de/artikel/sap-aktie-dax-verlierer-des-tages-2026-12-10"
         },
         {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-1-43-prozent-lower-as-fed-and-ai-concerns-hit-stocks/70663981"
+          "name": "aktiencheck.de (11 December)",
+          "url": "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-des-tages-2026-12-11"
+        },
+        {
+          "name": "NTG24",
+          "url": "https://www.ntg24.de/Boersenschluss-DAX-bremst-die-Talfahrt-Autowerte-trotzen-der-Zinsangst-11122026-MF"
         }
       ],
       "impacts": [
@@ -2448,7 +2730,7 @@
           "company": "sap",
           "dir": "negative",
           "strength": "moderate",
-          "why": "The fall reflects sector-wide worry about AI competition and higher rates rather than news from SAP itself, but it adds to recent pressure on the share."
+          "why": "A second day of losses took the two-day fall to about 5%; it reflects sector-wide worry about AI competition and higher rates rather than news from SAP itself."
         }
       ]
     },
@@ -2536,27 +2818,8 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-11",
-      "what": "US government funding deadline at midnight. The Senate is due to vote today on the House-passed stopgap to 19 March, and Democrats have signalled support (reported). The defence bill with the MATCH Act and other chip export measures is no longer part of the package: Senate leaders dropped it and the House rejected its procedural rule on 10 December",
-      "people": [
-        "trump",
-        "fouquet",
-        "huang"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "asml",
-          "nvda",
-          "amd"
-        ],
-        "note": "Passage of the stopgap would make this a non-event and leave the chip export question for later; a failed vote and shutdown would add pressure to an already weak market."
-      },
-      "alerted": "2026-12-06"
-    },
-    {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump in Doral, Florida, 14 and 15 December; Xi is expected to attend and to meet Trump (Reuters reports he is travelling to Florida and China's embassy says both leaders intend to attend; Beijing has made no formal announcement). Trump said on 10 December that the trade truce will be extended. The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
+      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. China's foreign ministry confirmed on 11 December that Xi will attend and speak, travelling 13 to 16 December; a Trump-Xi meeting on the sidelines is expected but not confirmed. Trump said on 10 December that the trade truce will be extended; Beijing has not confirmed that. The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
       "people": [
         "trump",
         "xi"
@@ -2568,9 +2831,29 @@
           "tencent",
           "nvda"
         ],
-        "note": "An announced extension of the truce with terms on tariffs or chips would be positive for Chinese shares; a failed or cancelled Trump-Xi meeting, or new US tariffs on excess capacity, would enlarge the effect in the other direction."
+        "note": "An announced extension of the truce with terms on tariffs or chips would be positive for Chinese shares; no Trump-Xi meeting, no confirmation of the extension from Beijing, or new US tariffs would enlarge the effect in the other direction."
       },
       "alerted": "2026-12-09"
+    },
+    {
+      "date": "2026-12-14",
+      "what": "House Rules Committee meets at 16:00 Washington time on the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules; this restarts the bill after the House rejected its rule on 10 December. A floor vote could follow during the week but is not scheduled, and a senior senator has said he is hopeful the bill can be finished that week (reported)",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "asml",
+          "nvda",
+          "amd",
+          "smic"
+        ],
+        "note": "Progress towards a floor vote with the export measures intact would weigh on ASML and Nvidia; a further stall or removal of the measures would do the opposite, and the meeting alone decides little."
+      },
+      "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-15",
@@ -2613,12 +2896,13 @@
           "dbk",
           "vna"
         ],
-        "note": "A quarter-point rise to 2.75% is widely expected and the chief economist has all but confirmed it, according to Reuters; whether the ECB signals this is the last rise or leaves March open matters more than the move."
-      }
+        "note": "A quarter-point rise is widely expected and has been priced in for weeks, so the move itself should matter little; new inflation forecasts and whether the ECB leaves a further rise in March open matter more, and analysts' base case is one more rise in March."
+      },
+      "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick testifies publicly to the Senate Banking Committee on Nvidia chip exports",
+      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports",
       "people": [
         "huang",
         "trump"
@@ -2629,8 +2913,9 @@
           "nvda",
           "amd"
         ],
-        "note": "Any commitment to tighter export rules or licence reviews would enlarge the effect."
-      }
+        "note": "Any commitment to tighter export rules or licence reviews, or new detail about Huang's dealings with the administration, would enlarge the effect; an analyst quoted by 24/7 Wall St. calls it the next checkpoint for Huang's position."
+      },
+      "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-17",
@@ -2697,6 +2982,23 @@
       }
     },
     {
+      "date": "2027-01-03",
+      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December)",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "asml",
+          "nvda"
+        ],
+        "note": "By this date the outcome should be known; it matters more if a last-minute vote is still pending, because the new Congress would have to start again."
+      }
+    },
+    {
       "date": "2027-01-05",
       "what": "Siemens press conference at CES media day, Las Vegas, 20:00 CET",
       "people": [
@@ -2749,7 +3051,7 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date); Trump said on 10 December that it will be extended, without giving a length",
+      "what": "US-China trade truce expires unless extended (reported expiry date); Trump said on 10 December that it will be extended, without giving a length, and Beijing declined to confirm that on 11 December",
       "people": [
         "trump",
         "xi"
@@ -2766,7 +3068,7 @@
     },
     {
       "date": "2027-01-14",
-      "what": "TSMC fourth-quarter results expected around this date (estimate from its usual schedule; TSMC has not confirmed the date)",
+      "what": "TSMC fourth-quarter results expected in mid to late January (estimate from its usual schedule; one earnings calendar lists 21 January; TSMC has not confirmed a date)",
       "people": [
         "huang"
       ],
@@ -2802,6 +3104,21 @@
           "amd"
         ],
         "note": "A procedural step; matters more if the final rule restricts cloud access for Chinese customers."
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "what": "Federal Reserve policy meeting, 26 and 27 January, with the decision on 27 January",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "Futures put the odds of another quarter-point rise at about three in four after the December meeting (reported), and governor Waller has pointed to January; a larger move or a pause would enlarge the effect."
       }
     }
   ]
