@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "people": [
     {
       "id": "musk",
@@ -667,7 +667,7 @@
       ],
       "title": "Wall Street ends a losing week mixed; Fed governor Waller points to a further rise in January",
       "where": "",
-      "summary": "On Friday 11 December the S&P 500 rose 0.3% and the Nasdaq 1.1% while the Dow slipped 0.3%, leaving the S&P 500 about 3.2% and the Nasdaq 2.5% lower for the week, according to Yahoo Finance. A fall of about 6% in oil prices helped on the day, while the Fed's signals, inflation of 3.7% and doubts about AI spending weighed on the week. Fed governor Christopher Waller said he had backed Wednesday's quarter-point rise because the new projections sent a very hawkish signal, including a further rise following quickly in January, though he added that the next move depends on the data, Reuters reported.",
+      "summary": "On Friday 11 December the S&P 500 rose 0.3% and the Nasdaq 1.1% while the Dow slipped 0.3%, leaving the S&P 500 about 3.2% and the Nasdaq 2.5% lower for the week, according to Yahoo Finance. A fall of about 6% in oil prices helped on the day, while the Fed's signals, inflation of 3.7% and doubts about AI spending weighed on the week. Fed governor Christopher Waller said he had backed Wednesday's quarter-point rise because the new projections sent a very hawkish signal, including a further rise following quickly in January, though he added that the next move depends on the data, Reuters reported. At an Atlantic Council event the same day, Waller said he had read and deleted the email that a White House aide sent on Trump's behalf urging a rate cut, adding that it contained nothing new, Reuters reported.",
       "sources": [
         {
           "name": "Yahoo Finance",
@@ -676,6 +676,10 @@
         {
           "name": "Reuters (via Investing.com)",
           "url": "https://www.investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601"
+        },
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://sg.finance.yahoo.com/news/feds-waller-says-read-email-200054960.html"
         }
       ],
       "impacts": [
@@ -2640,7 +2644,7 @@
       ],
       "title": "China's Central Economic Work Conference pledges a more proactive fiscal stance, rate cuts and higher imports for 2027",
       "where": "Beijing",
-      "summary": "China's annual Central Economic Work Conference was held in Beijing on 9 and 10 December, and Xi Jinping gave the main speech, Xinhua reported. According to Reuters' account of the readout, leaders pledged to lift domestic consumption and imports to promote more balanced trade, take a proactive fiscal stance, cut interest rates and add liquidity, and speed up the adoption of AI across the economy. Chinese press analysis says stabilising the property market moved up the list of priorities. Reuters notes that similar pledges on domestic demand in earlier years produced limited results.",
+      "summary": "China's annual Central Economic Work Conference was held in Beijing on 9 and 10 December, and Xi Jinping gave the main speech, Xinhua reported. According to Reuters' account of the readout, leaders pledged to lift domestic consumption and imports to promote more balanced trade, take a proactive fiscal stance, cut interest rates and add liquidity, and speed up the adoption of AI across the economy. Chinese press analysis says stabilising the property market moved up the list of priorities. Reuters notes that similar pledges on domestic demand in earlier years produced limited results. Xinhua's account of the readout also calls for closer monitoring and assessment of how AI affects employment and for a system of AI governance and risk prevention.",
       "sources": [
         {
           "name": "Yahoo Finance (Reuters)",
@@ -2814,12 +2818,128 @@
         }
       ],
       "impacts": []
+    },
+    {
+      "id": "e78",
+      "date": "2026-12-12",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "White House says Trump will host Xi for dinner on Tuesday at the end of the G20; no announcements expected",
+      "where": "",
+      "summary": "The White House said on Saturday 12 December that President Trump and Xi Jinping will hold a small dinner on Tuesday night, 15 December, as the G20 summit at Trump National Doral ends, Reuters reported. Officials said the two will discuss extending the trade truce that expires on 10 January, rare earth supplies and trade more broadly, and that a detailed discussion of AI is not expected. A senior US official described the dinner as fairly unscripted and said no announcements are expected from it. Another official said the truce should be extended if China keeps raising farm purchases and keeps critical minerals flowing.",
+      "sources": [
+        {
+          "name": "Reuters (via The Korea Herald)",
+          "url": "https://www.koreaherald.com/article/10967806"
+        },
+        {
+          "name": "Reuters (via WTVB)",
+          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A confirmed leaders' meeting with the truce on the agenda lowers the risk of a lapse in January, but officials say no announcement is expected."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Same reasoning: the meeting is now confirmed, yet an extension of the truce has still not been formalised."
+        }
+      ]
+    },
+    {
+      "id": "e79",
+      "date": "2026-12-12",
+      "people": [
+        "trump"
+      ],
+      "title": "Trump to sign a trade deal with Vietnam at the G20; US official sees a good chance of an India announcement and no Mexico deal",
+      "where": "",
+      "summary": "The White House said on 12 December that President Trump will sign a trade agreement with Vietnam's President To Lam during the G20 summit; no terms were released, Reuters reported. A US official said there is a good chance of announcing the substantial completion of a deal with India's Prime Minister Modi. A senior US official was also reported as saying that no trade agreement with Mexico is expected at the summit, although talks continue. Trump is due to hold separate meetings with Xi Jinping and Turkey's President Erdogan.",
+      "sources": [
+        {
+          "name": "Reuters (via WTVB)",
+          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/mexico-no-trade-deal-expected-g20-india-close-december-12-2026"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e80",
+      "date": "2026-12-11",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "title": "Commerce Secretary Lutnick is reported to have urged senators to blame the Treasury for Nvidia chips reaching China",
+      "where": "",
+      "summary": "Punchbowl News, CNN and other outlets reported on 11 December that Commerce Secretary Howard Lutnick privately told Republican members of the Senate Banking Committee that Treasury Secretary Scott Bessent should be held responsible for gaps that let advanced chips reach China, arguing that he was carrying out policy Bessent had set. A Commerce spokesperson called the account a complete lie, according to a summary of the reports. Quartz, citing CNN, says many Republican senators still expect Lutnick to answer for the delays, and some say he should be dismissed. Lutnick testifies in public to the committee on 17 December.",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/lutnick-tells-senators-bessent-blame-chip-export-gaps-121126"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/lutnick-bessent-chip-export-oversight-dispute-december-2026"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e81",
+      "date": "2026-12-11",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman and South Africa's President Ramaphosa discuss AI infrastructure and skills in a video call",
+      "where": "",
+      "summary": "Sam Altman and President Cyril Ramaphosa held a virtual meeting on Friday 11 December, following Ramaphosa's working visit to Silicon Valley in November, MyBroadband reported. They discussed using AI in health care, education and public services, South Africa's potential as a hub for AI infrastructure on the continent, and wider skills training through OpenAI's free learning platform. No agreement was announced; the presidency said a working team will hold technical talks and that further announcements will follow.",
+      "sources": [
+        {
+          "name": "MyBroadband",
+          "url": "https://mybroadband.co.za/news/ai/683394-president-cyril-ramaphosa-meets-with-openai-ceo-sam-altman.html"
+        },
+        {
+          "name": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-12-ramaphosa-openai-ceo-sam-altman-explore-ai-co-operation-in-south-africa"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e82",
+      "date": "2026-12-09",
+      "people": [
+        "musk"
+      ],
+      "title": "SpaceX rejects AT&T's objections to its purchase of 800 MHz spectrum licences in an FCC filing",
+      "where": "",
+      "summary": "In a filing to the US Federal Communications Commission made public on 9 December, SpaceX answered AT&T's objections to its purchase of 546 paired 800 MHz licences from Grain Management, a deal reported at about $8 billion, Teslarati reported. AT&T had argued that SpaceX made no commitment to build out the spectrum and that it could go unused; SpaceX dismissed the concerns and said AT&T was protecting its own satellite investments. SpaceX cited more than 13 million broadband customers and more than 22 million Starlink Mobile customers. The FCC has not said when it will rule.",
+      "sources": [
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/"
+        }
+      ],
+      "impacts": []
     }
   ],
   "calendar": [
     {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. China's foreign ministry confirmed on 11 December that Xi will attend and speak, travelling 13 to 16 December; a Trump-Xi meeting on the sidelines is expected but not confirmed. Trump said on 10 December that the trade truce will be extended; Beijing has not confirmed that. The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
+      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. Xi attends and is due to speak; his dinner with Trump on 15 December is listed separately. The White House says Trump will sign a trade deal with Vietnam at the summit, a US official sees a good chance of announcing a nearly complete deal with India, and no agreement with Mexico is expected (reported). The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
       "people": [
         "trump",
         "xi"
@@ -2831,13 +2951,13 @@
           "tencent",
           "nvda"
         ],
-        "note": "An announced extension of the truce with terms on tariffs or chips would be positive for Chinese shares; no Trump-Xi meeting, no confirmation of the extension from Beijing, or new US tariffs would enlarge the effect in the other direction."
+        "note": "Trade deals with terms on tariffs, or any statement on chip exports, would enlarge the effect; the US-China part now rests on the Trump-Xi dinner on 15 December, and new US tariff threats during the summit would push the other way."
       },
       "alerted": "2026-12-09"
     },
     {
       "date": "2026-12-14",
-      "what": "House Rules Committee meets at 16:00 Washington time on the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules; this restarts the bill after the House rejected its rule on 10 December. A floor vote could follow during the week but is not scheduled, and a senior senator has said he is hopeful the bill can be finished that week (reported)",
+      "what": "House Rules Committee meets at 16:00 Washington time on the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules; the committee's page lists the meeting without a stated purpose, after the House rejected the bill's rule on 10 December. No floor vote is scheduled, and Stars and Stripes is reported as saying that leaders have not yet found a path forward in either chamber with few legislative days left",
       "people": [
         "trump",
         "fouquet",
@@ -2871,7 +2991,7 @@
     },
     {
       "date": "2026-12-15",
-      "what": "EU Technical Committee on Motor Vehicles due to consider EU-wide approval of Tesla's assisted-driving system (date confirmed by the European Commission, according to Reuters; a vote is possible, not certain)",
+      "what": "EU Technical Committee on Motor Vehicles due to consider EU-wide approval of Tesla's assisted-driving system; the agenda lists the item for 10:40 to 11:10 with a possible vote (reported), so a vote can still be postponed",
       "people": [
         "musk"
       ],
@@ -2883,6 +3003,24 @@
         "note": "Approval needs 15 member states with 65% of the EU population. France says it will vote yes and Germany's transport minister sees a good chance of agreement, so a yes would be positive; a rejection would void existing national approvals and a further delay would shrink the effect."
       },
       "alerted": "2026-12-10"
+    },
+    {
+      "date": "2026-12-15",
+      "what": "Trump hosts Xi for a small dinner at Trump National Doral on the evening the G20 ends (announced by the White House on 12 December). The trade truce that expires on 10 January, rare earths and trade overall are on the agenda; US officials say no announcements are expected and that a detailed AI discussion is not planned",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "baba",
+          "tencent",
+          "nvda"
+        ],
+        "note": "A stated extension of the truce or any word on chip export limits would be positive for Chinese shares and enlarge the effect; an evening with no statement, as officials predict, would leave the 10 January expiry open and keep the effect small."
+      },
+      "alerted": "2026-12-13"
     },
     {
       "date": "2026-12-17",
@@ -2902,7 +3040,7 @@
     },
     {
       "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports",
+      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported)",
       "people": [
         "huang",
         "trump"
@@ -2913,7 +3051,7 @@
           "nvda",
           "amd"
         ],
-        "note": "Any commitment to tighter export rules or licence reviews, or new detail about Huang's dealings with the administration, would enlarge the effect; an analyst quoted by 24/7 Wall St. calls it the next checkpoint for Huang's position."
+        "note": "Any commitment to tighter export rules or licence reviews, or new detail about Huang's dealings with the administration, would enlarge the effect; reports that Lutnick is seeking to shift blame to the Treasury point to a contentious session."
       },
       "alerted": "2026-12-12"
     },
@@ -3119,6 +3257,20 @@
           "usbanks"
         ],
         "note": "Futures put the odds of another quarter-point rise at about three in four after the December meeting (reported), and governor Waller has pointed to January; a larger move or a pause would enlarge the effect."
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar; not checked against ASML's own calendar this run)",
+      "people": [
+        "fouquet"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "asml"
+        ],
+        "note": "Orders and the 2027 outlook, including what ASML says about China sales under US export measures, decide the size; a cautious China view would enlarge the effect."
       }
     }
   ]
