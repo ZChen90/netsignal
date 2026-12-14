@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "people": [
     {
       "id": "musk",
@@ -2862,7 +2862,7 @@
       ],
       "title": "Trump to sign a trade deal with Vietnam at the G20; US official sees a good chance of an India announcement and no Mexico deal",
       "where": "",
-      "summary": "The White House said on 12 December that President Trump will sign a trade agreement with Vietnam's President To Lam during the G20 summit; no terms were released, Reuters reported. A US official said there is a good chance of announcing the substantial completion of a deal with India's Prime Minister Modi. A senior US official was also reported as saying that no trade agreement with Mexico is expected at the summit, although talks continue. Trump is due to hold separate meetings with Xi Jinping and Turkey's President Erdogan.",
+      "summary": "The White House said on 12 December that President Trump will sign a trade agreement with Vietnam's President To Lam during the G20 summit; no terms were released, Reuters reported. A US official said there is a good chance of announcing the substantial completion of a deal with India's Prime Minister Modi, and Trump told reporters on Saturday that he will meet Modi and that the India deal is going fine. India's foreign secretary said only a few final details remain, while Secretary of State Rubio suggested more time may be needed. A senior US official was also reported as saying that no trade agreement with Mexico is expected at the summit.",
       "sources": [
         {
           "name": "Reuters (via WTVB)",
@@ -2871,6 +2871,10 @@
         {
           "name": "The Company Chronicle",
           "url": "https://thecompanychronicle.com/story/mexico-no-trade-deal-expected-g20-india-close-december-12-2026"
+        },
+        {
+          "name": "India News Network",
+          "url": "https://www.indianewsnetwork.com/en/trump-confirms-modi-meeting-g20-summit-trade-deal-nears-completion-20261213"
         }
       ],
       "impacts": []
@@ -2934,12 +2938,105 @@
         }
       ],
       "impacts": []
+    },
+    {
+      "id": "e83",
+      "date": "2026-12-13",
+      "people": [
+        "xi",
+        "merz"
+      ],
+      "title": "Xi arrives in Miami for the G20 and meets Merz and EU leaders; Merz raises trade imbalances and Ukraine",
+      "where": "Miami, Florida",
+      "summary": "Xi Jinping arrived in Miami on Sunday 13 December for the G20 summit and is due to stay in the United States until Wednesday; the South China Morning Post noted that President Trump did not greet him on arrival. That evening Xi met Chancellor Merz, who according to German government sources, as reported by dpa, said trade imbalances must be reduced and fair competition maintained, and asked Xi to use his influence on Russia over the war in Ukraine. China's account, carried by Xinhua, says Xi hoped Germany would encourage the EU to accommodate China and that he also met Ursula von der Leyen and António Costa. Merz separately met India's Prime Minister Modi.",
+      "sources": [
+        {
+          "name": "dpa (via Handelsblatt)",
+          "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-merz-trifft-xi-und-modi-vor-g20-gipfel/100277423.html"
+        },
+        {
+          "name": "dpa (via WEB.DE)",
+          "url": "https://web.de/magazine/politik/russland-krieg-ukraine/merz-xi-ukraine-krieg-pflicht-43048366"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e84",
+      "date": "2026-12-13",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman meets Australia's prime minister in Miami; OpenAI says it found no link between its models and recent Australian hacks",
+      "where": "Miami, Florida",
+      "summary": "Australian Prime Minister Anthony Albanese met Sam Altman and the heads of two other AI developers in Miami on Sunday 13 December, beside the G20 summit, after cyberattacks on Australian companies including Woolworths and Australia Post. OpenAI said it had so far found no evidence connecting its models to the incidents it examined; the statement does not say which incidents those were. Albanese said the talks covered Australian access to the most advanced models for cyber defence, according to a report citing his press conference. Altman offered OpenAI's help and called AI security one of the company's main concerns.",
+      "sources": [
+        {
+          "name": "3News",
+          "url": "https://3news.com/tech/openai-altman-albanese-australia-hacks"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/altman-openai-no-evidence-australian-cyberattacks/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e85",
+      "date": "2026-12-11",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "title": "Senior House Democrat asks the SEC to investigate Huang's reinstatement at Nvidia and possible insider trading",
+      "where": "",
+      "summary": "Maxine Waters, the senior Democrat on the House Financial Services Committee, asked the Securities and Exchange Commission on 11 December to examine how Nvidia's board came to reinstate Jensen Huang in November. Her letter asks whether the White House gave assurances about enforcement, whether officials or others traded on advance knowledge of the decision, and whether Nvidia met its disclosure duties. She asked for a written reply by 23 December. These are a lawmaker's allegations; no SEC response has been reported.",
+      "sources": [
+        {
+          "name": "House Financial Services Committee Democrats",
+          "url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A request from a minority-party lawmaker does not bind the SEC, but it adds to the list of inquiries into Nvidia's governance and disclosures."
+        }
+      ]
+    },
+    {
+      "id": "e86",
+      "date": "2026-12-11",
+      "people": [
+        "trump"
+      ],
+      "title": "US Commerce Department issues worldwide export licence rule for four quantum and advanced chip technologies",
+      "where": "",
+      "summary": "The Bureau of Industry and Security released an interim final rule on 11 December that requires a licence to export four categories of technology to any country, with applications reviewed case by case, according to a KPMG summary. The categories are large helium cooling systems for quantum computers, design software for chips that operate at very low temperatures, ultra-stable resonator cavities, and software and technology for delivering power through the back of a chip. The rule takes effect when it is published in the Federal Register, scheduled for 15 December, and comments are due 60 days later. The summary names no companies.",
+      "sources": [
+        {
+          "name": "KPMG",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
+        }
+      ],
+      "impacts": []
     }
   ],
   "calendar": [
     {
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. Xi attends and is due to speak; his dinner with Trump on 15 December is listed separately. The White House says Trump will sign a trade deal with Vietnam at the summit, a US official sees a good chance of announcing a nearly complete deal with India, and no agreement with Mexico is expected (reported). The Dutch prime minister plans to raise the MATCH Act with Trump there, and Bloomberg reports that EU leaders plan to meet Xi",
+      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. Xi arrived on 13 December and is due to speak; his dinner with Trump on 15 December is listed separately. The White House says Trump will sign a trade deal with Vietnam at the summit, Trump has confirmed a meeting with India's Prime Minister Modi and a US official sees a good chance of announcing a nearly complete deal with India, and no agreement with Mexico is expected (reported). The Dutch prime minister plans to raise the MATCH Act with Trump there. Monday's opening session covers growth and deregulation, and Russia's president is due to join one session by video (reported)",
       "people": [
         "trump",
         "xi"
@@ -2957,7 +3054,7 @@
     },
     {
       "date": "2026-12-14",
-      "what": "House Rules Committee meets at 16:00 Washington time on the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules; the committee's page lists the meeting without a stated purpose, after the House rejected the bill's rule on 10 December. No floor vote is scheduled, and Stars and Stripes is reported as saying that leaders have not yet found a path forward in either chamber with few legislative days left",
+      "what": "House Rules Committee meets at 16:00 Washington time; its announcement lists the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules, for a rule markup, the step needed before a new floor vote after the House rejected the previous rule on 10 December. No floor vote time has been confirmed, and few legislative days remain before this Congress ends",
       "people": [
         "trump",
         "fouquet",
@@ -3000,7 +3097,7 @@
         "companies": [
           "tsla"
         ],
-        "note": "Approval needs 15 member states with 65% of the EU population. France says it will vote yes and Germany's transport minister sees a good chance of agreement, so a yes would be positive; a rejection would void existing national approvals and a further delay would shrink the effect."
+        "note": "Approval needs 15 member states with 65% of the EU population. France says it will vote yes, Germany's transport minister sees a good chance of agreement and Italy is reported to be in favour, while Spain is reported as undecided, so a yes would be positive; a rejection would void existing national approvals and a further delay would shrink the effect."
       },
       "alerted": "2026-12-10"
     },
@@ -3023,6 +3120,29 @@
       "alerted": "2026-12-13"
     },
     {
+      "date": "2026-12-15",
+      "what": "China's November activity data due: industrial output, retail sales, fixed-asset investment and home prices (date from a market calendar, not confirmed with the statistics bureau)",
+      "people": [
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "baba",
+          "tencent",
+          "xiaomi"
+        ],
+        "note": "Larger if retail sales miss badly or beat clearly, since that shifts expectations for the stimulus promised at the Central Economic Work Conference."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "what": "US export licence rule for four quantum and advanced chip technologies takes effect on publication in the Federal Register (scheduled date, reported)",
+      "people": [
+        "trump"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "what": "ECB rate decision, 14:15 CET; Lagarde press conference 14:45 CET",
       "people": [
@@ -3040,7 +3160,7 @@
     },
     {
       "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported)",
+      "what": "Commerce Secretary Howard Lutnick is due to testify publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported). One report says senators authorised a subpoena in advance after he earlier said he would not appear, so his attendance is not certain",
       "people": [
         "huang",
         "trump"
@@ -3075,6 +3195,13 @@
       "what": "Bundesrat due to vote on the German government's six-law energy package; Merz has asked the states to approve it",
       "people": [
         "merz"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "what": "Date by which Representative Maxine Waters asked the SEC to reply in writing to her request for an investigation of Huang's reinstatement at Nvidia (a request, not a binding deadline)",
+      "people": [
+        "huang"
       ]
     },
     {
@@ -3188,6 +3315,21 @@
       }
     },
     {
+      "date": "2027-01-08",
+      "what": "TSMC December and full-year 2026 revenue report (date reported from TSMC's financial calendar)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "tsmc",
+          "nvda"
+        ],
+        "note": "Monthly revenue rarely moves shares much; a sharp slowdown from November's 64% growth would matter more given doubts about AI spending."
+      }
+    },
+    {
       "date": "2027-01-10",
       "what": "US-China trade truce expires unless extended (reported expiry date); Trump said on 10 December that it will be extended, without giving a length, and Beijing declined to confirm that on 11 December",
       "people": [
@@ -3206,7 +3348,7 @@
     },
     {
       "date": "2027-01-14",
-      "what": "TSMC fourth-quarter results expected in mid to late January (estimate from its usual schedule; one earnings calendar lists 21 January; TSMC has not confirmed a date)",
+      "what": "TSMC fourth-quarter results expected in mid to late January (estimate from its usual schedule; earnings calendars point to 21 January; TSMC had not confirmed a date as of early December)",
       "people": [
         "huang"
       ],
@@ -3261,7 +3403,7 @@
     },
     {
       "date": "2027-01-27",
-      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar; not checked against ASML's own calendar this run)",
+      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 14 December; not confirmed against ASML's own calendar)",
       "people": [
         "fouquet"
       ],
