@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "people": [
     {
       "id": "musk",
@@ -387,13 +387,13 @@
       "a": "nvda",
       "b": "baba",
       "type": "customer",
-      "note": "US approved Nvidia and AMD chip shipments to Alibaba"
+      "note": "US approved Nvidia and AMD chip shipments to Alibaba; Nvidia was reported on 15 December to have halted shipments of several compliant chips to China"
     },
     {
       "a": "nvda",
       "b": "tencent",
       "type": "customer",
-      "note": "US approved Nvidia and AMD chip shipments to Tencent"
+      "note": "US approved Nvidia and AMD chip shipments to Tencent; Nvidia was reported on 15 December to have halted shipments of several compliant chips to China"
     },
     {
       "a": "nvda",
@@ -411,7 +411,7 @@
       "a": "trump",
       "b": "nvda",
       "type": "policy",
-      "note": "Sets export controls on AI chips"
+      "note": "Sets export controls on AI chips; China's account of the 15 December dinner with Xi says Trump is willing to export more chips, which the White House has not confirmed"
     },
     {
       "a": "trump",
@@ -423,7 +423,7 @@
       "a": "trump",
       "b": "xi",
       "type": "contact",
-      "note": "A meeting is expected at the G20 summit in Miami on 14 and 15 December; Trump said on 10 December that the trade truce will be extended"
+      "note": "Met four times in 2026, most recently over dinner after the G20 in Doral on 15 December; no extension of the trade truce, which expires on 10 January, was announced"
     },
     {
       "a": "trump",
@@ -459,7 +459,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "MATCH Act on chip equipment sales to China is in the House defence bill, which stalled on 10 December when the House rejected its procedural rule"
+      "note": "MATCH Act on chip equipment sales to China is in the House defence bill; the House rejected the bill's procedural rule on 10 December and again on 15 December"
     },
     {
       "a": "warsh",
@@ -1575,21 +1575,25 @@
     },
     {
       "id": "e36",
-      "date": "2026-12-07",
+      "date": "2026-12-15",
       "people": [
         "lagarde"
       ],
-      "title": "European Parliament committee backs Pablo Hernández de Cos to succeed Lagarde at the ECB",
+      "title": "European Parliament approves Pablo Hernández de Cos as the next ECB president",
       "where": "Brussels",
-      "summary": "The Parliament's economic and monetary affairs committee endorsed the Council's recommendation to appoint Pablo Hernández de Cos as ECB president by 41 votes to 1, with 4 abstentions, in a non-binding secret vote. The opinion goes to the full Parliament in December. Reports say EU leaders are expected to make the appointment at their summit on 17 December and that Christine Lagarde is due to leave on 7 February.",
+      "summary": "The European Parliament voted on 15 December by 477 to 89, with 37 abstentions, to approve Pablo Hernández de Cos as Christine Lagarde's successor at the ECB, after its economic committee backed him on 7 December. A day earlier the ECB's Governing Council said it had no objection to him or to the two nominees for its executive board, Laurence Boone and Markus Brunnermeier. Lagarde is due to step down on 7 February 2027 and Hernández de Cos to start the next day; the reports seen do not give a date for the final appointment by EU leaders.",
       "sources": [
-        {
-          "name": "LaPresse",
-          "url": "https://uk.lapresse.it/economy-en/2026/12/07/ecb-ep-committee-approves-recommendation-appointing-de-cos-as-president/"
-        },
         {
           "name": "PiQ Markets",
           "url": "https://piqmarkets.com/story/meps-back-de-cos-for-ecb-president-in-non-binding-committee-vote"
+        },
+        {
+          "name": "LB.ua, citing the European Parliament",
+          "url": "https://en.lb.ua/news/2026/12/15/54668_european_parliament_backs_pablo.html"
+        },
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/14/ecb-governing-council-raises-no-objections-regarding-the-post-lagarde-era/"
         }
       ],
       "impacts": []
@@ -2317,175 +2321,6 @@
       "impacts": []
     },
     {
-      "id": "e4",
-      "date": "2026-12-01",
-      "people": [
-        "altman"
-      ],
-      "title": "Sam Altman on stage at AWS re:Invent as OpenAI and Amazon expand their partnership",
-      "where": "Las Vegas",
-      "summary": "Altman appeared with AWS CEO Matt Garman and predicted a 'new renaissance' in AI by the end of 2027. The two companies announced a major expansion of their partnership.",
-      "sources": [
-        {
-          "name": "TechRadar",
-          "url": "https://www.techradar.com/pro/the-rate-of-change-has-really-been-astonishing-openai-ceo-sam-altman-says-the-new-renaissance-could-shake-up-everything-we-know-about-ai"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "amzn",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "More OpenAI workloads on AWS support cloud revenue."
-        },
-        {
-          "company": "msft",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "OpenAI spreading work to a rival cloud slightly weakens Microsoft's position."
-        }
-      ]
-    },
-    {
-      "id": "e6",
-      "date": "2026-12-01",
-      "people": [
-        "abel"
-      ],
-      "title": "Warren Buffett dies at 96; Greg Abel leads Berkshire alone",
-      "where": "Omaha",
-      "summary": "Buffett handed the CEO role to Abel in January. Reuters reports investors appear satisfied with Abel so far. Berkshire bought back $9.6 billion of its own stock in the third quarter and holds about $352 billion in cash.",
-      "sources": [
-        {
-          "name": "Reuters via Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/greg-abel-berkshire-warren-buffett/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crash-coming-even-133701644.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "brk",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Loss of the founder's presence, but succession was completed 11 months ago and buybacks support the share."
-        }
-      ]
-    },
-    {
-      "id": "e9",
-      "date": "2026-12-01",
-      "people": [
-        "trump"
-      ],
-      "title": "Washington proposes a further round of tariffs on the EU and Asian partners",
-      "where": "Washington, DC",
-      "summary": "A Fortune commentary describes a proposal last week covering the EU, Japan, South Korea, Taiwan and several Southeast Asian countries.",
-      "sources": [
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/01/china-syndrome-ai-lead-chip-export-controls-congress/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "German carmakers export heavily to the US."
-        },
-        {
-          "company": "bmw",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "German carmakers export heavily to the US."
-        },
-        {
-          "company": "mbg",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "German carmakers export heavily to the US."
-        }
-      ]
-    },
-    {
-      "id": "e12",
-      "date": "2026-12-01",
-      "people": [
-        "arnault"
-      ],
-      "title": "LVMH names Damien Bertrand to run Louis Vuitton",
-      "where": "Paris",
-      "summary": "The brand's current number two takes over LVMH's largest fashion house while the luxury market slows. Arnault may now lead the family holding company until age 95.",
-      "sources": [
-        {
-          "name": "AFP via Bourse Direct",
-          "url": "https://boursedirect.fr/en/news/category/economie/lvmh-remanie-la-direction-de-louis-vuitton-dans-un-marche-du-luxe-qui-ralentit-afp-5f825243891b4eb981da0812d5e19765d1c4ab26"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "lvmh",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "An orderly internal succession at the most profitable brand removes a small uncertainty."
-        }
-      ]
-    },
-    {
-      "id": "e5",
-      "date": "2026-11-30",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman and Brockman propose limits on how far AI may surpass humans",
-      "where": "",
-      "summary": "In an essay, OpenAI's leaders asked other labs to agree on an intelligence ceiling with safeguards at each level. Enforcement and cooperation with China remain open.",
-      "sources": [
-        {
-          "name": "The Rundown",
-          "url": "https://www.therundown.ai/news/openai-altman-brockman-ai-intelligence-caps"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e14",
-      "date": "2026-11-30",
-      "people": [
-        "lagarde"
-      ],
-      "title": "Lagarde tells the European Parliament the ECB will keep a measured approach",
-      "where": "Brussels",
-      "summary": "Euro-area inflation reached 4% in October. Markets price about a 93% chance of a rise in the deposit rate from 2.50% to 2.75% on 17 December. Lagarde steps down in February 2027.",
-      "sources": [
-        {
-          "name": "Roic AI",
-          "url": "https://www.roic.ai/news/lagarde-signals-ecb-ready-to-create-new-tools-if-needed-to-meet-mandate-11-30-2026"
-        },
-        {
-          "name": "Admiral Markets",
-          "url": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "dbk",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Higher rates widen lending margins; a hike is already expected."
-        },
-        {
-          "company": "vna",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Higher rates raise refinancing costs for property companies."
-        }
-      ]
-    },
-    {
       "id": "e58",
       "date": "2026-12-10",
       "people": [
@@ -3031,117 +2866,376 @@
         }
       ],
       "impacts": []
-    }
-  ],
-  "calendar": [
+    },
     {
+      "id": "e87",
       "date": "2026-12-14",
-      "what": "G20 leaders' summit hosted by Trump at Trump National Doral, Florida, 14 and 15 December. Xi arrived on 13 December and is due to speak; his dinner with Trump on 15 December is listed separately. The White House says Trump will sign a trade deal with Vietnam at the summit, Trump has confirmed a meeting with India's Prime Minister Modi and a US official sees a good chance of announcing a nearly complete deal with India, and no agreement with Mexico is expected (reported). The Dutch prime minister plans to raise the MATCH Act with Trump there. Monday's opening session covers growth and deregulation, and Russia's president is due to join one session by video (reported)",
+      "people": [
+        "trump"
+      ],
+      "title": "US signs interim trade deals with Vietnam and India on the first day of the G20",
+      "where": "Trump National Doral, Doral, Florida",
+      "summary": "Trump signed trade agreements with Vietnam and India on the sidelines of the G20 summit and described them as interim. He said Vietnam would remove tariffs on most US exports and buy US farm goods and Boeing aircraft, and the White House put the value of Vietnamese deals at $19.2 billion; the US tariff rate on Vietnamese goods was not stated at the signing. Few details of the India deal were released; the US trade representative said it aims to lift two-way trade to $500 billion a year by 2030.",
+      "sources": [
+        {
+          "name": "BBC via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/us-signs-trade-deals-vietnam-040803105.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e88",
+      "date": "2026-12-14",
+      "people": [
+        "merz",
+        "trump"
+      ],
+      "title": "Merz confronts Russia's foreign minister over Ukraine at the G20; Trump singles out his speech",
+      "where": "Trump National Doral, Doral, Florida",
+      "summary": "In the G20 working session on 14 December Merz challenged Russian foreign minister Sergei Lavrov over the war in Ukraine, rejected Moscow's stated justification for it and said the key to peace lay with Russia. At the leaders' dinner that evening Trump called the German speech the strongest of the day. The report contains nothing on trade or the economy.",
+      "sources": [
+        {
+          "name": "dpa via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-singles-merz-strong-speech-041843384.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e89",
+      "date": "2026-12-14",
+      "people": [
+        "musk"
+      ],
+      "title": "SpaceX targets 20 December for its next Starship flight and a first catch of both stages",
+      "where": "",
+      "summary": "SpaceX is aiming to launch Starship's sixteenth flight from Starbase in Texas as soon as Sunday 20 December, subject to regulatory approval, with further attempts possible on 21 and 22 December. The company plans to catch both the booster and the ship with the launch tower for the first time and to deploy 24 Starlink satellites. Separately, SpaceX president Gwynne Shotwell and her husband committed to donate shares to about two million children's Trump Accounts, alongside the gifts already announced by the company and by Musk.",
+      "sources": [
+        {
+          "name": "TipRanks, citing Space.com",
+          "url": "https://www.tipranks.com/news/spacex-targets-starship-flight-16-for-sunday-can-it-achieve-a-first-ever-double-catch"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-gwynne-shotwell-joins-elon-040858432.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e90",
+      "date": "2026-12-15",
+      "people": [
+        "huang"
+      ],
+      "title": "Nvidia is reported to have halted China shipments of several export-compliant AI chips; the share closes at its lowest since May 2025",
+      "where": "",
+      "summary": "Reuters reported, citing sources, that Nvidia told Chinese customers it is suspending shipments of four products it is allowed to sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December shipments of the RTX Pro 5500; no reason or duration was given and Nvidia did not comment. Customers in China and Hong Kong accounted for $11.05 billion of revenue in the quarter to 25 October. The share fell 3.1% on 14 December to $123.62, below its level before Huang's reinstatement, and a further 3.6% on 15 December to $119.22, its lowest close since May 2025, while AMD rose 1.8%.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "strong",
+          "why": "A halt to compliant China sales, if it lasts, removes a market that brought in about $11 billion last quarter, and the reason is unexplained."
+        },
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Alibaba was reported in October to be among the largest buyers of the chips whose shipments were cancelled."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Tencent was reported in October to be among the largest buyers of the chips whose shipments were cancelled."
+        },
+        {
+          "company": "smic",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Chinese buyers cut off from Nvidia products turn to domestically made chips."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "AMD rose while Nvidia fell, and it sells competing chips under the same export rules."
+        }
+      ]
+    },
+    {
+      "id": "e91",
+      "date": "2026-12-15",
       "people": [
         "trump",
         "xi"
       ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "baba",
-          "tencent",
-          "nvda"
-        ],
-        "note": "Trade deals with terms on tariffs, or any statement on chip exports, would enlarge the effect; the US-China part now rests on the Trump-Xi dinner on 15 December, and new US tariff threats during the summit would push the other way."
-      },
-      "alerted": "2026-12-09"
+      "title": "Trump and Xi dine for two and a half hours with no truce extension announced; China's account says Trump is willing to export more chips",
+      "where": "Trump National Doral, Doral, Florida",
+      "summary": "Trump hosted Xi for a private dinner after the G20 closed, their fourth meeting this year; the White House said the talks lasted about two and a half hours and no agreement was announced. Chinese state media reported that Trump said the US was willing to export more chips to China and that the two sides would cooperate on chips, without details; the White House had not confirmed this, and the Chinese account does not mention tariffs or the trade truce. Before the dinner US trade representative Jamieson Greer told Reuters that relations were on a path that should allow a short extension of the truce, which expires on 10 January.",
+      "sources": [
+        {
+          "name": "AP via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings"
+        },
+        {
+          "name": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/articles/us-trade-chief-eyes-short-212442786.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A US willingness to allow more chip exports would help Nvidia, but it is reported only by the Chinese side and comes as Nvidia itself is reported to be halting China shipments."
+        }
+      ]
     },
     {
-      "date": "2026-12-14",
-      "what": "House Rules Committee meets at 16:00 Washington time; its announcement lists the defence policy bill (H.R. 11244), whose text includes the MATCH Act and AI chip export rules, for a rule markup, the step needed before a new floor vote after the House rejected the previous rule on 10 December. No floor vote time has been confirmed, and few legislative days remain before this Congress ends",
+      "id": "e92",
+      "date": "2026-12-15",
       "people": [
         "trump",
         "fouquet",
         "huang"
       ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "asml",
-          "nvda",
-          "amd",
-          "smic"
-        ],
-        "note": "Progress towards a floor vote with the export measures intact would weigh on ASML and Nvidia; a further stall or removal of the measures would do the opposite, and the meeting alone decides little."
-      },
-      "alerted": "2026-12-12"
-    },
-    {
-      "date": "2026-12-15",
-      "what": "Volkswagen and IG Metall wage talks, Zwickau",
-      "people": [
-        "blume"
+      "title": "House rejects the defence bill rule a second time, 212 to 216, leaving the MATCH Act and chip export measures unlikely to pass this year",
+      "where": "",
+      "summary": "The House Rules Committee approved a new rule for the $1.15 trillion defence policy bill by 8 votes to 3 on 14 December, and US-listed ASML shares fell 3.2% that day with other chip equipment makers. On 15 December the full House rejected that rule by 212 to 216, with four Republicans joining all Democrats, the second such defeat in two weeks. The incoming Democratic chair of the Armed Services Committee called passage this year increasingly unlikely, and senators said the bill may have to be taken up again by the new Congress in January; leaders warned members they could be recalled during the holiday break.",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
+        }
       ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "vow"
-        ],
-        "note": "The union says a deal this year is unrealistic; a surprise agreement would remove the January strike risk."
-      }
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "A second failed vote makes it less likely that the MATCH Act limits on equipment sales and servicing in China become law this year."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The AI chip export rules in the same bill are stalled with it."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The AI chip export rules in the same bill are stalled with it."
+        },
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Chinese chipmakers gain less protection if tighter US limits on rivals are delayed."
+        }
+      ]
     },
     {
+      "id": "e93",
       "date": "2026-12-15",
-      "what": "EU Technical Committee on Motor Vehicles due to consider EU-wide approval of Tesla's assisted-driving system; the agenda lists the item for 10:40 to 11:10 with a possible vote (reported), so a vote can still be postponed",
       "people": [
         "musk"
       ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "tsla"
-        ],
-        "note": "Approval needs 15 member states with 65% of the EU population. France says it will vote yes, Germany's transport minister sees a good chance of agreement and Italy is reported to be in favour, while Spain is reported as undecided, so a yes would be positive; a rejection would void existing national approvals and a further delay would shrink the effect."
-      },
-      "alerted": "2026-12-10"
-    },
-    {
-      "date": "2026-12-15",
-      "what": "Trump hosts Xi for a small dinner at Trump National Doral on the evening the G20 ends (announced by the White House on 12 December). The trade truce that expires on 10 January, rare earths and trade overall are on the agenda; US officials say no announcements are expected and that a detailed AI discussion is not planned",
-      "people": [
-        "trump",
-        "xi"
+      "title": "EU member states vote to approve Tesla's assisted-driving system across the bloc",
+      "where": "",
+      "summary": "The EU's Technical Committee on Motor Vehicles backed EU-wide approval of Tesla's supervised driving system, sold in Europe as Tesla Assisted Driving, by qualified majority on 15 December; how each country voted has not been published. The system is already available in 12 member states and would reach the other 15, including Germany, France and Spain, once the European Commission publishes its decision, which one report expects in January. Tesla shares were up about 3.5% in morning trading in New York; a later quote showed a gain of about 1%.",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/tesla-assisted-driving-eu-approval-stock-rises-121526"
+        },
+        {
+          "name": "GuruFocus via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-51-182403452.html"
+        },
+        {
+          "name": "TeslAnt",
+          "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12"
+        }
       ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "baba",
-          "tencent",
-          "nvda"
-        ],
-        "note": "A stated extension of the truce or any word on chip export limits would be positive for Chinese shares and enlarge the effect; an evening with no statement, as officials predict, would leave the 10 January expiry open and keep the effect small."
-      },
-      "alerted": "2026-12-13"
-    },
-    {
-      "date": "2026-12-15",
-      "what": "China's November activity data due: industrial output, retail sales, fixed-asset investment and home prices (date from a market calendar, not confirmed with the statistics bureau)",
-      "people": [
-        "xi"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "baba",
-          "tencent",
-          "xiaomi"
-        ],
-        "note": "Larger if retail sales miss badly or beat clearly, since that shifts expectations for the stimulus promised at the Central Economic Work Conference."
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "what": "US export licence rule for four quantum and advanced chip technologies takes effect on publication in the Federal Register (scheduled date, reported)",
-      "people": [
-        "trump"
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Approval opens a paid software subscription to 15 more EU countries, though the vote was widely expected and the Commission must still publish the decision."
+        }
       ]
     },
+    {
+      "id": "e94",
+      "date": "2026-12-15",
+      "people": [
+        "blume"
+      ],
+      "title": "Second round of Volkswagen wage talks ends without result; next round set for 7 January after the strike truce expires",
+      "where": "",
+      "summary": "Talks between Volkswagen and IG Metall on the company wage agreement for about 120,000 employees ended in Zwickau after roughly three hours without a result, after about 4,000 people demonstrated beforehand. The union says the company linked the future of the Zwickau, Emden and Hanover plants to conditions it has not defined and is seeking pay freezes and changes to working time; Volkswagen says competitiveness is the precondition for investment in German sites. IG Metall's bargaining commission meets on 21 December, the strike truce ends on 31 December and talks resume in Hanover on 7 January.",
+      "sources": [
+        {
+          "name": "IG Metall",
+          "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf0"
+        },
+        {
+          "name": "Goldesel",
+          "url": "https://goldesel.de/aktien/news/vw-aktie-tarifrunde-endet-ohne-einigung-werkserhalt-bleibt-an-bedingungen-geknupft"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "No deal before the truce ends keeps warning strikes possible from early January, an outcome the union had already signalled."
+        }
+      ]
+    },
+    {
+      "id": "e95",
+      "date": "2026-12-15",
+      "people": [
+        "xi"
+      ],
+      "title": "China's November factory output, retail sales and investment all miss forecasts; Hang Seng falls 0.9%",
+      "where": "",
+      "summary": "Industrial output rose 4.6% from a year earlier in November, down from 4.8% in October and below the 5% forecast in a Reuters poll, and retail sales grew 0.5% against an expected 0.7%. Fixed-asset investment fell 8.9% in the first eleven months, a steeper drop than expected. The Hang Seng closed 0.9% lower on 15 December, with car makers weighing on the market, and was down a further 0.8% at midday on 16 December as internet and car shares fell.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly-ce7850dedc80f426"
+        },
+        {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40453817/china-hk-stocks-end-lower-on-weak-economic-data"
+        },
+        {
+          "name": "Reuters via Business Recorder (16 December)",
+          "url": "https://www.brecorder.com/news/40453885/china-stocks-edge-up-hk-dips-as-investors-focus-on-us-china-talks"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Retail sales growth of 0.5% points to weak consumer demand for online retailers."
+        },
+        {
+          "company": "tencent",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Weak domestic demand and falling internet shares weigh on the sector."
+        },
+        {
+          "company": "xiaomi",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Weak consumer spending and falling car shares weigh on a maker of phones and electric cars."
+        }
+      ]
+    },
+    {
+      "id": "e96",
+      "date": "2026-12-15",
+      "people": [
+        "warsh",
+        "trump"
+      ],
+      "title": "Wall Street falls as core producer prices raise the odds of a January Fed rise above 80%; Trump tells the Fed to \"wise up\"",
+      "where": "",
+      "summary": "Core producer prices rose 0.4% in November, twice the forecast, and futures put the chance of another quarter-point Fed rise on 27 January at about 81%, according to CME FedWatch. The Dow fell 1.6% and turned negative for the year, the S&P 500 lost 1.3% and the Nasdaq 0.9%. New York Fed president John Williams said inflation was much too high and that he expects some further tightening next year, while Trump said at his closing G20 news conference that the Fed should lower rates to cut the government's interest costs.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225"
+        },
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/15/trump-asks-fed-to-wise-up-cut-rates/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Firmer core inflation makes a further rate rise in January more likely, which weighs on growth-stock valuations."
+        }
+      ]
+    },
+    {
+      "id": "e97",
+      "date": "2026-12-15",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman and Brockman take a proposal for a federal AI agency to Washington after G20 sideline meetings",
+      "where": "Washington, DC",
+      "summary": "OpenAI's two top executives were due in Washington on 15 December to present lawmakers and administration officials with their idea for a new federal agency to regulate AI, working with a similar international body, the Associated Press reported; Axios first reported the plan. Altman spent the previous day in meetings on the sidelines of the G20 in Florida. OpenAI said it wants to work with both the incoming Democratic-led Congress and the Republican administration and will keep working with states that seek stricter rules.",
+      "sources": [
+        {
+          "name": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e98",
+      "date": "2026-12-15",
+      "people": [
+        "arnault"
+      ],
+      "title": "LVMH falls to a 12-month low as luxury shares weaken in Paris",
+      "where": "",
+      "summary": "LVMH was down about 2.5% at around €371 in afternoon trading in Paris on 15 December, its lowest level in twelve months, and was among the weakest shares in the CAC 40. Kering and Hermès also fell, and a broker lowered its valuation of LVMH while keeping a positive rating. The report gives no single cause beyond a falling market and continued concern about demand.",
+      "sources": [
+        {
+          "name": "Idéal Investisseur",
+          "url": "https://ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "lvmh",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A new 12-month low reflects continued doubts about luxury demand rather than new company news."
+        }
+      ]
+    }
+  ],
+  "calendar": [
     {
       "date": "2026-12-17",
       "what": "ECB rate decision, 14:15 CET; Lagarde press conference 14:45 CET",
@@ -3154,13 +3248,13 @@
           "dbk",
           "vna"
         ],
-        "note": "A quarter-point rise is widely expected and has been priced in for weeks, so the move itself should matter little; new inflation forecasts and whether the ECB leaves a further rise in March open matter more, and analysts' base case is one more rise in March."
+        "note": "A quarter-point rise to a 2.75% deposit rate is almost fully priced in and was expected by every economist in a Reuters poll, so the move itself should matter little; the new inflation forecasts, including the first for 2029, and any hint about March matter more, with markets putting the chance of a further rise in March at a little over half."
       },
       "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick is due to testify publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported). One report says senators authorised a subpoena in advance after he earlier said he would not appear, so his attendance is not certain",
+      "what": "Commerce Secretary Howard Lutnick is set to testify publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported). On 15 December he defended his department's enforcement in a public post and called recent media allegations false. The hearing comes two days after Nvidia was reported to have halted shipments of several compliant chips to China",
       "people": [
         "huang",
         "trump"
@@ -3171,13 +3265,13 @@
           "nvda",
           "amd"
         ],
-        "note": "Any commitment to tighter export rules or licence reviews, or new detail about Huang's dealings with the administration, would enlarge the effect; reports that Lutnick is seeking to shift blame to the Treasury point to a contentious session."
+        "note": "Any commitment to tighter export rules or licence reviews, an explanation of Nvidia's reported China shipment halt, or new detail about Huang's dealings with the administration would enlarge the effect; a session that repeats known positions would shrink it."
       },
       "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-17",
-      "what": "European Council week in Brussels: the budget summit planned for 17 and 18 December was called off on 10 December and moved to the second half of January, and the December meeting is reduced to a dinner with India's prime minister (reported). Leaders had been expected to confirm Pablo Hernández de Cos as the next ECB president at this meeting; how that step will now be taken has not been reported",
+      "what": "European Council week in Brussels: the budget summit planned for 17 and 18 December was called off on 10 December and moved to the second half of January, and the December meeting is reduced to a dinner with India's prime minister (reported). The European Parliament approved Pablo Hernández de Cos as the next ECB president on 15 December and the ECB's Governing Council raised no objection; the remaining step is the formal appointment by EU leaders, for which no date has been reported",
       "people": [
         "merz",
         "lagarde"
@@ -3192,10 +3286,38 @@
     },
     {
       "date": "2026-12-18",
-      "what": "Bundesrat due to vote on the German government's six-law energy package; Merz has asked the states to approve it",
+      "what": "Bundesrat's last sitting of the year: the agenda includes the renewable energy law reform, which the lead committees recommend letting pass with an accompanying resolution, a one-year cut in electricity tax to the EU minimum from 1 January, and a fuel price cap on which the committees are split (Bundesrat preview). Merz has asked the states to approve the government's energy laws",
       "people": [
         "merz"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time, further attempts are possible on 21 and 22 December, and the launch still needs regulatory approval (reported)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "spacex"
+        ],
+        "note": "A successful double catch would support the case for full reuse and lower launch costs; a failure or a slip into January would have a small opposite effect."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "what": "IG Metall's bargaining commission for Volkswagen meets at midday to decide next steps after the second round of wage talks ended without result",
+      "people": [
+        "blume"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "vow"
+        ],
+        "note": "A decision to prepare warning strikes for early January would raise the stakes before talks resume on 7 January."
+      }
     },
     {
       "date": "2026-12-23",
@@ -3248,7 +3370,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December)",
+      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December). The House rejected the bill's procedural rule for a second time on 15 December; leaders may recall members during the holiday break, and senior Democrats say the bill may have to restart in the new Congress, which their party will control",
       "people": [
         "trump",
         "fouquet",
@@ -3260,7 +3382,7 @@
           "asml",
           "nvda"
         ],
-        "note": "By this date the outcome should be known; it matters more if a last-minute vote is still pending, because the new Congress would have to start again."
+        "note": "After two failed House votes the measures look unlikely to pass before this date; a surprise recall vote that revives the bill with the export measures intact would matter more, as would early signs of what the new Congress keeps."
       }
     },
     {
@@ -3288,7 +3410,7 @@
     },
     {
       "date": "2027-01-06",
-      "what": "CES in Las Vegas, 6 to 9 January; Nvidia lists a showcase on its events page and has not announced a keynote",
+      "what": "CES in Las Vegas, 6 to 9 January; Huang is reported to be attending as a featured guest who will speak about Nvidia's business and technology (reported by The Information; Nvidia has not announced its schedule)",
       "people": [
         "huang"
       ],
@@ -3302,7 +3424,7 @@
     },
     {
       "date": "2027-01-07",
-      "what": "Further Volkswagen wage talks in Hanover proposed by IG Metall (not confirmed)",
+      "what": "Third round of Volkswagen wage talks in Hanover (date given by IG Metall after the second round ended without result on 15 December); warning strikes are possible from the start of January",
       "people": [
         "blume"
       ],
@@ -3311,7 +3433,7 @@
         "companies": [
           "vow"
         ],
-        "note": "Matters more if strikes have already begun."
+        "note": "Matters more if warning strikes have already begun or if Volkswagen makes commitments on the Zwickau, Emden and Hanover plants."
       }
     },
     {
@@ -3331,19 +3453,19 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date); Trump said on 10 December that it will be extended, without giving a length, and Beijing declined to confirm that on 11 December",
+      "what": "US-China trade truce expires unless extended (reported expiry date). No extension was announced at the Trump-Xi dinner on 15 December, and China's account of the dinner does not mention the truce; the US trade representative said the same day that a short extension should be possible if China keeps implementing the current arrangement, and Trump said on 10 December that it will be extended",
       "people": [
         "trump",
         "xi"
       ],
       "expect": {
-        "strength": "weak",
+        "strength": "moderate",
         "companies": [
           "baba",
           "tencent",
           "nvda"
         ],
-        "note": "A formal extension at or after the G20 would make this a non-event; if no extension is formalised, higher tariffs and Chinese countermeasures would return as a risk."
+        "note": "A formal extension before the date, which US officials still describe as likely, would make this a non-event; if none is announced, higher tariffs and Chinese limits on critical minerals would return as a risk."
       }
     },
     {
@@ -3398,7 +3520,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures put the odds of another quarter-point rise at about three in four after the December meeting (reported), and governor Waller has pointed to January; a larger move or a pause would enlarge the effect."
+        "note": "Futures put the odds of another quarter-point rise at about 81% after November's core producer prices came in above forecast (CME FedWatch, reported 16 December), and Fed officials have pointed to further tightening; a pause or a larger move would enlarge the effect."
       }
     },
     {
