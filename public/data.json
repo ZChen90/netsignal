@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "people": [
     {
       "id": "musk",
@@ -2251,76 +2251,6 @@
       "impacts": []
     },
     {
-      "id": "e3",
-      "date": "2026-12-02",
-      "people": [
-        "altman",
-        "musk"
-      ],
-      "title": "OpenAI and SpaceX agree to keep OpenAI models in Grok Build",
-      "where": "",
-      "summary": "OpenAI had planned to cut off the coding tool, which SpaceX bought under the name Cursor. The new agreement reverses that. Financial terms were not published.",
-      "sources": [
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/02/openai-and-elon-musks-spacex-strike-a-surprise-ai-coding-deal/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Keeps its coding tool competitive; the tool's revenue is not reported separately."
-        }
-      ]
-    },
-    {
-      "id": "e13",
-      "date": "2026-12-02",
-      "people": [
-        "leijun"
-      ],
-      "title": "Xiaomi falls to its lowest price since mid-October",
-      "where": "Hong Kong",
-      "summary": "The share touched HK$24.8 after revenue fell 5.2% in the September quarter. The Hang Seng closed at 22,663, with car and tech stocks down and chipmakers up.",
-      "sources": [
-        {
-          "name": "Invezz",
-          "url": "https://invezz.com/sg/news/2026/12/02/hang-seng-slides-as-xiaomi-geely-and-byd-tumble-what-comes-next/"
-        },
-        {
-          "name": "Dimsum Daily",
-          "url": "https://www.dimsumdaily.hk/hong-kong-shares-close-lower-as-carmakers-and-tech-stocks-retreat%EF%BF%BC/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "xiaomi",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Falling revenue and a weak market for Hong Kong tech."
-        }
-      ]
-    },
-    {
-      "id": "e17",
-      "date": "2026-12-02",
-      "people": [
-        "busch"
-      ],
-      "title": "Siemens CEO Roland Busch's pay rises nearly 19%",
-      "where": "Munich",
-      "summary": "The increase reflects a strong share price and bonus payouts for fiscal 2025/26.",
-      "sources": [
-        {
-          "name": "Der Spiegel via News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/siemens-ceo-roland-busch-gets-19percent-pay-raise-to-multi-million-euros-fe5ea3fb"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e58",
       "date": "2026-12-10",
       "people": [
@@ -2908,17 +2838,21 @@
       "people": [
         "musk"
       ],
-      "title": "SpaceX targets 20 December for its next Starship flight and a first catch of both stages",
+      "title": "SpaceX targets 20 December for its next Starship flight and a first catch of both stages; US regulator issues the licence",
       "where": "",
-      "summary": "SpaceX is aiming to launch Starship's sixteenth flight from Starbase in Texas as soon as Sunday 20 December, subject to regulatory approval, with further attempts possible on 21 and 22 December. The company plans to catch both the booster and the ship with the launch tower for the first time and to deploy 24 Starlink satellites. Separately, SpaceX president Gwynne Shotwell and her husband committed to donate shares to about two million children's Trump Accounts, alongside the gifts already announced by the company and by Musk.",
+      "summary": "SpaceX is aiming to launch Starship's sixteenth flight from Starbase in Texas on Sunday 20 December, with further attempts possible on 21 and 22 December, and plans to catch both the booster and the ship with the launch tower for the first time. The US aviation regulator issued an updated licence covering the launch and both catch attempts, made public on 15 December, and SpaceX closed 1.6% higher that day. SpaceX said a small fire at its Starbase test site late on 15 December was unrelated to the vehicle and caused no injuries. Separately, SpaceX president Gwynne Shotwell and her husband committed to donate shares to about two million children's Trump Accounts.",
       "sources": [
         {
           "name": "TipRanks, citing Space.com",
           "url": "https://www.tipranks.com/news/spacex-targets-starship-flight-16-for-sunday-can-it-achieve-a-first-ever-double-catch"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-gwynne-shotwell-joins-elon-040858432.html"
+          "name": "Yahoo Finance (licence)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html"
+        },
+        {
+          "name": "Yahoo Finance (test site fire)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-says-starbase-fire-unrelated-145716261.html"
         }
       ],
       "impacts": []
@@ -3122,9 +3056,9 @@
       "people": [
         "xi"
       ],
-      "title": "China's November factory output, retail sales and investment all miss forecasts; Hang Seng falls 0.9%",
+      "title": "China's November factory output, retail sales and investment all miss forecasts; Hang Seng closes below 22,000",
       "where": "",
-      "summary": "Industrial output rose 4.6% from a year earlier in November, down from 4.8% in October and below the 5% forecast in a Reuters poll, and retail sales grew 0.5% against an expected 0.7%. Fixed-asset investment fell 8.9% in the first eleven months, a steeper drop than expected. The Hang Seng closed 0.9% lower on 15 December, with car makers weighing on the market, and was down a further 0.8% at midday on 16 December as internet and car shares fell.",
+      "summary": "Industrial output rose 4.6% from a year earlier in November, down from 4.8% in October and below the 5% forecast in a Reuters poll, and retail sales grew 0.5% against an expected 0.7%. Fixed-asset investment fell 8.9% in the first eleven months, a steeper drop than expected. The Hang Seng closed 0.9% lower on 15 December and a further 0.77% lower at 21,956.81 on 16 December, with car makers and internet shares among the weakest and the technology index down 1.1%; reports also cited US rate worries after firm producer prices.",
       "sources": [
         {
           "name": "Reuters via MarketScreener",
@@ -3135,8 +3069,8 @@
           "url": "https://www.brecorder.com/news/40453817/china-hk-stocks-end-lower-on-weak-economic-data"
         },
         {
-          "name": "Reuters via Business Recorder (16 December)",
-          "url": "https://www.brecorder.com/news/40453885/china-stocks-edge-up-hk-dips-as-investors-focus-on-us-china-talks"
+          "name": "BBN Times (16 December close)",
+          "url": "https://www.bbntimes.com/companies/hong-kong-stock-exchange-today-hang-seng-falls-0-77-to-21-956-81-closing-below-22-000-on-fed-rate-fears"
         }
       ],
       "impacts": [
@@ -3201,11 +3135,15 @@
       ],
       "title": "Altman and Brockman take a proposal for a federal AI agency to Washington after G20 sideline meetings",
       "where": "Washington, DC",
-      "summary": "OpenAI's two top executives were due in Washington on 15 December to present lawmakers and administration officials with their idea for a new federal agency to regulate AI, working with a similar international body, the Associated Press reported; Axios first reported the plan. Altman spent the previous day in meetings on the sidelines of the G20 in Florida. OpenAI said it wants to work with both the incoming Democratic-led Congress and the Republican administration and will keep working with states that seek stricter rules.",
+      "summary": "OpenAI's two top executives went to Washington on 15 December to present lawmakers and administration officials with their idea for a new federal agency to regulate AI, working with a similar international body, the Associated Press reported; Axios first reported the plan. Bloomberg reported that Altman met members of both chambers, including senators Mike Rounds and Mark Warner, and described common limits and safety standards as the aim, with an agency as one possible form. Warner said he agreed on the need for more AI safety but doubted a new agency would be created under the current administration.",
       "sources": [
         {
           "name": "AP via News4JAX",
           "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+        },
+        {
+          "name": "Bloomberg via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-/"
         }
       ],
       "impacts": []
@@ -3233,6 +3171,226 @@
           "why": "A new 12-month low reflects continued doubts about luxury demand rather than new company news."
         }
       ]
+    },
+    {
+      "id": "e99",
+      "date": "2026-12-16",
+      "people": [
+        "huang"
+      ],
+      "title": "New York's attorney general is reported to be investigating what Nvidia's board knew about Huang's conduct",
+      "where": "",
+      "summary": "ABC News reported on 16 December, citing sources, that New York's attorney general is in the early stages of a civil investigation into what Nvidia's board knew about Huang's relationship with the former head of its customer Megaspeed and about his dealings with that company, and that her office sent Nvidia a subpoena in November; the Wall Street Journal reported the inquiry first and Nvidia has not commented. Separately, the New York Times reported that Huang acknowledged further relationships with foreign nationals at a closed House Intelligence hearing last week; his spokesperson said his earlier testimony remained accurate, and Al Jazeera reported that congressional officials are reviewing his statements for contradictions.",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A state civil inquiry into the board and a review of Huang's testimony add to the federal investigations and keep the leadership question open, though the share rose on the day."
+        }
+      ]
+    },
+    {
+      "id": "e100",
+      "date": "2026-12-16",
+      "people": [
+        "huang",
+        "trump",
+        "xi"
+      ],
+      "title": "Chip shares rally after China's account of the Trump-Xi dinner: AMD up 9.3%, Nvidia up 3.4%",
+      "where": "",
+      "summary": "US chip shares rose on 16 December after Chinese state media and the foreign ministry said Trump had told Xi the US was willing to export more chips to China; the White House did not immediately respond to a request for comment and no export rule has changed. AMD gained 9.3% to $454.45 and Nvidia 3.4% to $123.28 on heavy volume, after touching a new 12-month low of $118.25 during the day, while Broadcom rose 3.1% and ASML's US-listed shares about 4.5% on a day a broker lowered its valuation of ASML but kept a positive rating. The S&P 500 rose 1.17% to 6,974.08, the Nasdaq 1.48% and the Dow 0.43%.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        },
+        {
+          "name": "STL.News",
+          "url": "https://www.stl.news/stock-market-closing-report-december-16-2026/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "China and Hong Kong are estimated at about a fifth of AMD's revenue, so looser export limits would matter, but the statement comes only from the Chinese side."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share recovered part of its recent loss on hopes of wider China sales, which remain unconfirmed while its own China shipments are reported halted."
+        },
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Chip equipment shares rose with the sector on hopes of easier US-China chip trade."
+        },
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The Nasdaq rose 1.48%, led by semiconductor shares."
+        }
+      ]
+    },
+    {
+      "id": "e101",
+      "date": "2026-12-16",
+      "people": [
+        "blume"
+      ],
+      "title": "Volkswagen's supervisory board unanimously approves Audi's first US plant, in Georgia",
+      "where": "",
+      "summary": "Volkswagen's supervisory board approved Audi's plan for a plant in Georgia on 16 December, a decision it had postponed a week earlier; the vote was unanimous. The plant is expected to cost about $4 billion, employ about 4,500 people and start production in the early 2030s, letting Audi avoid US import tariffs on cars built there. Blume said North America is an integral part of the group's plan for 2030 and that German plants can keep operating only under competitive conditions, while the works council chair criticised the handling of the Zwickau plant. Volkswagen's preference shares closed 3.03% lower at €64.62 in a weak market.",
+      "sources": [
+        {
+          "name": "dpa-AFX via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/volkswagen-supervisory-board-backs-audi-143504239.html"
+        },
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/artikel/volkswagen-aktie-dax-verlierer-minus-3-prozent-trotz-audi-freigabe-was-drueckt"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The approval settles Audi's answer to US tariffs and ends the reported US exit scenario, but it was expected, costs about $4 billion and brings no output until the early 2030s."
+        }
+      ]
+    },
+    {
+      "id": "e102",
+      "date": "2026-12-16",
+      "people": [
+        "busch",
+        "klein",
+        "blume"
+      ],
+      "title": "DAX falls 1.27% to below 25,000 as euro zone business surveys weaken a day before the ECB decision",
+      "where": "",
+      "summary": "The DAX closed at 24,823.37 on 16 December, down 1.27% and below its 200-day average, with only five of its 40 members higher. The euro zone flash composite purchasing managers' index fell to 51.3 in December from 51.9, against a forecast of 52.0, and Germany's reading dropped to 53.1 from 55.9. Siemens lost 2.56% to €245.55 without company news, Volkswagen 3.03%, BMW 2.40%, Mercedes-Benz about 1.8% and SAP roughly 2.4%, while Infineon rose 1.2% as chip shares gained.",
+      "sources": [
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-adidas-hannover-rueck-vorn-rheinmetall-vw-siemens"
+        },
+        {
+          "name": "Reuters via The Eastern Herald",
+          "url": "https://easternherald.com/2026/12/16/euro-zone-pmi-december-six-month-low-ecb-hike/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Siemens fell with industrial shares on weaker business surveys and continued doubts about AI-related spending, without company news."
+        },
+        {
+          "company": "sap",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "SAP fell about 2.4% with the wider market."
+        },
+        {
+          "company": "bmw",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Car makers were among the weakest shares as business surveys missed forecasts."
+        },
+        {
+          "company": "mbg",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Car makers were among the weakest shares as business surveys missed forecasts."
+        }
+      ]
+    },
+    {
+      "id": "e103",
+      "date": "2026-12-16",
+      "people": [
+        "musk",
+        "trump"
+      ],
+      "title": "SpaceX says Goldman Sachs is waiving Musk's lock-up so he can give shares to children's Trump Accounts",
+      "where": "",
+      "summary": "SpaceX said on 16 December that Goldman Sachs is easing the lock-up restrictions on Elon Musk from Friday so that he can donate one SpaceX share for each eligible child born by the end of this year who holds a Trump Account, Reuters reported. Musk has committed to contribute a share for every eligible account claimed by the end of 2028, matching the new share the company said in November it would issue to each active account. SpaceX closed 1.37% lower at $147.21.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/spacex-says-musk-can-gift-shares-to-kids-trump-accounts-after-goldman-sach-waiver-ce7850dcde89f621"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-eases-musk-lock-restrictions-044032438.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e104",
+      "date": "2026-12-16",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI's reduced $20 billion funding round is reported to remain unfilled",
+      "where": "",
+      "summary": "Fortune reported on 16 December that OpenAI is still struggling to complete a round of up to $20 billion at a $1.25 trillion valuation, of which about $11 billion closed in early November, according to one investor; the target was earlier at least $1.4 trillion. The report follows a Wall Street Journal account that fourth-quarter enterprise revenue was 42% below the company's goal and advertising about 20% below, with revenue running at about $50 billion a year at the end of November. OpenAI has not confirmed the figures, and its president has pointed to 2027 as the most likely time for a listing.",
+      "sources": [
+        {
+          "name": "Quartz, citing The Wall Street Journal",
+          "url": "https://qz.com/openai-enterprise-revenue-target-miss-42-percent-121426"
+        },
+        {
+          "name": "The Next Web, citing the Financial Times",
+          "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles"
+        },
+        {
+          "name": "Fortune, republished",
+          "url": "https://www.petertheil.com/180248/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Difficulty raising money at a leading AI buyer adds to doubts about how its planned computing spending will be financed, a concern markets already know."
+        },
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Microsoft is a long-standing OpenAI investor and cloud partner, so a lower valuation and slower sales touch its stake and cloud demand."
+        }
+      ]
     }
   ],
   "calendar": [
@@ -3248,13 +3406,13 @@
           "dbk",
           "vna"
         ],
-        "note": "A quarter-point rise to a 2.75% deposit rate is almost fully priced in and was expected by every economist in a Reuters poll, so the move itself should matter little; the new inflation forecasts, including the first for 2029, and any hint about March matter more, with markets putting the chance of a further rise in March at a little over half."
+        "note": "A quarter-point rise to a 2.75% deposit rate is almost fully priced in and was expected by all 73 economists in a Reuters poll, so the move itself should matter little; the new inflation forecasts, including the first for 2029, and any hint about March matter more. A slim majority in the poll expect a further rise next quarter, and weaker December business surveys published on 16 December could temper that."
       },
       "alerted": "2026-12-12"
     },
     {
       "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick is set to testify publicly and under oath to the Senate Banking Committee on Nvidia chip exports; the hearing on export control oversight is listed for 9:00 Washington time (reported). On 15 December he defended his department's enforcement in a public post and called recent media allegations false. The hearing comes two days after Nvidia was reported to have halted shipments of several compliant chips to China",
+      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports, from 9:00 Washington time. He is reported to plan to point to the previous administration's handling of Megaspeed and said on 15 December that his department stepped up that investigation; Senator Warren has asked for details of approved export licences. The hearing follows the reported halt of several Nvidia shipments to China and China's statement that Trump is willing to export more chips",
       "people": [
         "huang",
         "trump"
@@ -3265,7 +3423,7 @@
           "nvda",
           "amd"
         ],
-        "note": "Any commitment to tighter export rules or licence reviews, an explanation of Nvidia's reported China shipment halt, or new detail about Huang's dealings with the administration would enlarge the effect; a session that repeats known positions would shrink it."
+        "note": "Any commitment to tighter export rules or licence reviews, an explanation of Nvidia's reported China shipment halt, confirmation or denial of China's account that the US will export more chips, or new detail about Huang's dealings with the administration would enlarge the effect; a session that repeats known positions would shrink it."
       },
       "alerted": "2026-12-12"
     },
@@ -3292,8 +3450,15 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "what": "Goldman Sachs's waiver of Musk's SpaceX lock-up takes effect, allowing him to start giving shares to children's Trump Accounts (Reuters reported the waiver starts on Friday)",
+      "people": [
+        "musk"
+      ]
+    },
+    {
       "date": "2026-12-20",
-      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time, further attempts are possible on 21 and 22 December, and the launch still needs regulatory approval (reported)",
+      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time and further attempts are possible on 21 and 22 December, after which a pause until early January is possible. The US aviation regulator's licence for the flight was made public on 15 December (reported)",
       "people": [
         "musk"
       ],
@@ -3325,20 +3490,6 @@
       "people": [
         "huang"
       ]
-    },
-    {
-      "date": "2026-12-24",
-      "what": "Volkswagen supervisory board decision on Audi's US plant due before Christmas (no meeting date announced; listed on the last possible day). A two-thirds majority is needed and employee representatives hold half the seats",
-      "people": [
-        "blume"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "vow"
-        ],
-        "note": "Approval would settle Audi's response to US tariffs at a cost of about $4 billion; a rejection or further delay would revive the reported US exit scenario and deepen the dispute with labour."
-      }
     },
     {
       "date": "2026-12-29",
@@ -3469,22 +3620,6 @@
       }
     },
     {
-      "date": "2027-01-14",
-      "what": "TSMC fourth-quarter results expected in mid to late January (estimate from its usual schedule; earnings calendars point to 21 January; TSMC had not confirmed a date as of early December)",
-      "people": [
-        "huang"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "tsmc",
-          "nvda",
-          "asml"
-        ],
-        "note": "TSMC's 2027 spending plan and AI demand outlook set the tone for chip and equipment shares; a cautious outlook after the recent AI sell-off would enlarge the effect."
-      }
-    },
-    {
       "date": "2027-01-18",
       "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde's last before she is due to leave the ECB in February, and Trump has been invited (attendance not confirmed)",
       "people": [
@@ -3506,6 +3641,22 @@
           "amd"
         ],
         "note": "A procedural step; matters more if the final rule restricts cloud access for Chinese customers."
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "what": "TSMC fourth-quarter results (date listed by earnings calendar sites; not confirmed by TSMC in the sources seen)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsmc",
+          "nvda",
+          "asml"
+        ],
+        "note": "TSMC's 2027 spending plan and AI demand outlook set the tone for chip and equipment shares; a cautious outlook after the recent AI sell-off would enlarge the effect."
       }
     },
     {
@@ -3535,6 +3686,34 @@
           "asml"
         ],
         "note": "Orders and the 2027 outlook, including what ASML says about China sales under US export measures, decide the size; a cautious China view would enlarge the effect."
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "what": "Tesla fourth-quarter results (date estimated by an earnings calendar site; not confirmed by Tesla)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsla"
+        ],
+        "note": "Margins, the outlook for robotaxi and assisted-driving revenue in Europe and any comment on SpaceX after the failed merger talks decide the size; a clear miss or cut to spending plans would enlarge it."
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "what": "SAP fourth-quarter and full-year 2026 results (date estimated by an earnings calendar site from past schedules; not confirmed by SAP)",
+      "people": [
+        "klein"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "sap"
+        ],
+        "note": "The 2027 outlook for cloud growth and detail on the reported job cuts decide the size; a cautious outlook after the recent fall in software shares would enlarge it."
       }
     }
   ]
