@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "people": [
     {
       "id": "musk",
@@ -411,7 +411,7 @@
       "a": "trump",
       "b": "nvda",
       "type": "policy",
-      "note": "Sets export controls on AI chips; China's account of the 15 December dinner with Xi says Trump is willing to export more chips, which the White House has not confirmed"
+      "note": "Sets export controls on AI chips; China's account of the 15 December dinner with Xi says Trump is willing to export more chips, which the White House has not confirmed; Commerce Secretary Lutnick told senators on 17 December that about 127,000 H200 chips were sold to Chinese entities with approval"
     },
     {
       "a": "trump",
@@ -429,7 +429,7 @@
       "a": "trump",
       "b": "vow",
       "type": "policy",
-      "note": "Tariffs; Volkswagen board decision on an Audi US plant is due before Christmas"
+      "note": "Tariffs; Volkswagen's supervisory board approved an Audi plant in Georgia on 16 December"
     },
     {
       "a": "trump",
@@ -459,7 +459,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "MATCH Act on chip equipment sales to China is in the House defence bill; the House rejected the bill's procedural rule on 10 December and again on 15 December"
+      "note": "MATCH Act on chip equipment sales to China is in the House defence bill, which the House rejected three times in December, most recently by 205 to 216 on 16 December; the Senate is the remaining route before the new Congress"
     },
     {
       "a": "warsh",
@@ -573,10 +573,423 @@
       "a": "trump",
       "b": "warsh",
       "type": "contact",
-      "note": "Trump nominated Warsh and is publicly pressing the Fed for lower rates"
+      "note": "Trump nominated Warsh and is publicly pressing the Fed for lower rates; on 17 December he said he was disappointed so far"
     }
   ],
   "events": [
+    {
+      "id": "e118",
+      "date": "2026-12-17",
+      "people": [
+        "leijun",
+        "xi"
+      ],
+      "title": "Hang Seng slips 0.4% to 21,872 on the lowest turnover in two months; Xiaomi falls 1.9%",
+      "where": "",
+      "summary": "The Hang Seng index closed 0.38% lower at 21,872.67 on 17 December and did not share in the US chip rally; main board turnover of HK$150.4 billion was the lowest since 7 October. Market reports cited weak domestic fundamentals set against hopes of easier US-China chip trade. Xiaomi fell 1.9% to HK$24.16, Alibaba and Tencent each lost 0.1% and SMIC rose 0.2%.",
+      "sources": [
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309026975"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-38-prozent-lower-at-21-872-67-on-thursday/70682366"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "xiaomi",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A fall larger than the market's on a quiet day, with no company news reported as the cause."
+        }
+      ]
+    },
+    {
+      "id": "e117",
+      "date": "2026-12-17",
+      "people": [
+        "merz",
+        "lagarde"
+      ],
+      "title": "EU leaders give final approval to Hernández de Cos as ECB president at a shortened summit; EU and India sign a trade agreement",
+      "where": "Brussels",
+      "summary": "EU leaders meeting in Brussels on 17 December gave final approval to Pablo Hernández de Cos as ECB president; he takes office on 8 February 2027 for eight years. The summit conclusions reaffirm support for Ukraine and the aim of opening the remaining accession chapters by the end of the year, while talks on the 2028 to 2034 budget and on €45 billion of loans to Ukraine for 2027 were put off to January. The evening before, leaders including Merz dined with India's prime minister after the EU and India signed a free trade agreement that is reported to liberalise more than 96% of EU exports to India; the reports seen give no start date or detail on car tariffs.",
+      "sources": [
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
+        },
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/world/eu-leaders-join-pm-modi-in-brussels-after-historic-india-eu-trade-deal/3129899/"
+        },
+        {
+          "name": "dpa-AFX via Ariva",
+          "url": "https://ariva.de/news/roundup-eu-gipfel-will-beitrittsverhandlung-mit-ukraine-12244196"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e116",
+      "date": "2026-12-16",
+      "people": [
+        "blume"
+      ],
+      "title": "Blume signals four German Volkswagen plants could stay open if costs fall; IG Metall rejects the terms",
+      "where": "",
+      "summary": "At the supervisory board meeting on 16 December Blume indicated that the Emden, Hanover, Zwickau and Neckarsulm plants could keep operating beyond their current models if they become competitive, a trade publication reported; the statement carries no binding commitment on models, volumes or investment. Volkswagen's wage proposals include a pay freeze for 2027 and 2028, a temporary cut to a 28-hour week with lower pay and removal of several supplements. IG Metall rejected the concessions and demanded binding guarantees; its bargaining commission meets on 21 December and talks resume on 7 January.",
+      "sources": [
+        {
+          "name": "Automotive Manufacturing Solutions",
+          "url": "https://www.automotivemanufacturingsolutions.com/news/vw-opens-door-to-retaining-four-german-plants/2784271"
+        },
+        {
+          "name": "Just Auto",
+          "url": "https://www.just-auto.com/news/volkswagen-labour-union-fail-reach-deal/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e115",
+      "date": "2026-12-17",
+      "people": [
+        "arnault"
+      ],
+      "title": "Bernstein cuts LVMH to market-perform a day after the share fell 3.4% to a multi-year low",
+      "where": "",
+      "summary": "Bernstein lowered its rating on LVMH from outperform to market-perform on 17 December in its 2027 luxury outlook, saying middle-class shoppers remain under pressure and that it sees no near-term trigger for a recovery; it also downgraded Hermès and Kering. LVMH had fallen 3.43% on 16 December to what a French market report called its lowest level in six years, and recovered about 1% to around €362 in afternoon trading on 17 December. The share is down about 42% over twelve months.",
+      "sources": [
+        {
+          "name": "dpa-AFX via onvista",
+          "url": "https://www.onvista.de/news/2026/12-17-analyse-flash-bernstein-senkt-lvmh-auf-market-perform-und-ziel-auf-390-euro-0-10-26593763"
+        },
+        {
+          "name": "Idéal Investisseur",
+          "url": "https://ideal-investisseur.fr/en/stock-news/lvmh-shares-recover-the-day-after-hitting-a-six-year-low-ahead-of-hermes/31977.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "lvmh",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A second broker downgrade this month reflects a luxury slowdown that is already visible in the share price."
+        }
+      ]
+    },
+    {
+      "id": "e114",
+      "date": "2026-12-17",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI's first hardware device is reported delayed to March or April at the earliest",
+      "where": "",
+      "summary": "The Information reported, as relayed by SiliconANGLE on 17 December, that OpenAI's planned smart speaker will not launch in February as hoped and is now expected in March or April at the earliest. According to the report, a component supplier that also works for Apple declined to sell to OpenAI; Apple is suing OpenAI over alleged misuse of hardware secrets. OpenAI has not confirmed the timing.",
+      "sources": [
+        {
+          "name": "SiliconANGLE, citing The Information",
+          "url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e113",
+      "date": "2026-12-17",
+      "people": [
+        "altman"
+      ],
+      "title": "Newsweek files a proposed class action against OpenAI for publishers; local newspapers sue OpenAI and Microsoft",
+      "where": "",
+      "summary": "Newsweek sued OpenAI in federal court in Manhattan on 17 December, alleging that its articles were copied without permission to train the models behind ChatGPT, and asked to represent newspaper, magazine and some academic publishers as a class. It seeks damages of up to $150,000 per work and an order barring further use; OpenAI says its training relies on public data and fair use. A day earlier a group of local publishers led by The Post and Courier filed a similar suit in the same court against both OpenAI and Microsoft.",
+      "sources": [
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/"
+        },
+        {
+          "name": "The Inference",
+          "url": "https://theinference.org/article/newsweek-sues-openai-and-its-575-million-venture-fund"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Microsoft is a defendant in the local publishers' suit and an OpenAI investor, but such copyright cases are numerous and slow."
+        }
+      ]
+    },
+    {
+      "id": "e112",
+      "date": "2026-12-17",
+      "people": [
+        "musk"
+      ],
+      "title": "Musk calls a Reuters report that SpaceX is developing an AI chip with Broadcom \"not true\"; SpaceX closes 3.5% higher",
+      "where": "",
+      "summary": "Reuters reported on 16 December, citing two people briefed on the plans, that SpaceX is developing its own AI chip with Broadcom for use in its data centres, with production possible from mid-2028 and manufacturing at TSMC. Musk replied on X within hours that the report was not true, without saying which part he disputed. SpaceX closed 3.53% higher at $152.41 on 17 December in a broad technology rally. Separately, an Evercore analyst estimated that SpaceX may need about $324 billion of new borrowing by the end of 2028 to fund its AI build-out.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/spacex-s-ai-buildout-faces-a-324-billion-question-as-musk-rejects-broadcom-chip-report/70683128"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e111",
+      "date": "2026-12-17",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China's commerce ministry says Beijing and Washington will work to extend the trade truce",
+      "where": "",
+      "summary": "China's commerce ministry said on 17 December that China and the US will work toward extending their trade truce, which expires on 10 January, Reuters reported. A spokesperson said the two presidents had reached an important consensus at their dinner in Florida and that officials would stay in contact; no terms or date were given. A separate agreement to cut tariffs on $30 billion of non-strategic imports on each side has not yet been implemented.",
+      "sources": [
+        {
+          "name": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Both governments now say they intend to extend the truce, lowering the risk of higher tariffs in January, but nothing is signed."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Both governments now say they intend to extend the truce, lowering the risk of higher tariffs in January, but nothing is signed."
+        }
+      ]
+    },
+    {
+      "id": "e110",
+      "date": "2026-12-16",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "title": "House rejects the defence bill a third time, 205 to 216; the Senate is the last route for the MATCH Act this year",
+      "where": "",
+      "summary": "On 16 December the House voted 205 to 216 against the $1.15 trillion defence policy bill itself, brought up under a fast-track procedure that needed a two-thirds majority; fifteen Republicans voted no and four Democrats yes. It was the third defeat this month for the bill, which carries the MATCH Act limits on chip equipment sales and servicing in China and AI chip export rules. Stars and Stripes reported that the Senate is now the remaining hope and that it is unclear whether the bill can pass before the new Congress, which Democrats will control. ASML shares rose about 4.6% in European trading on 17 December as chip shares rebounded.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+        },
+        {
+          "name": "The Inference",
+          "url": "https://theinference.org/article/house-rejects-defense-bill-carrying-asml-chip-curbs-for-the-third-time-this-month"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-gains-as-chip-stocks-rebound-and-washington-s-licensing-bill-stalls/70683633"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "A third failed vote makes it still less likely that limits on servicing and selling equipment in China become law this year, though the measure could return in the Senate or the next Congress."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The AI chip export rules in the same bill remain stalled with it."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The AI chip export rules in the same bill remain stalled with it."
+        }
+      ]
+    },
+    {
+      "id": "e109",
+      "date": "2026-12-17",
+      "people": [
+        "trump",
+        "warsh"
+      ],
+      "title": "Trump says he is \"disappointed so far\" with Warsh and that the Fed should lower rates",
+      "where": "American Business Forum, Florida",
+      "summary": "Speaking at the American Business Forum in Florida on 17 December, Trump said he was very disappointed in the Federal Reserve and that it should lower interest rates, Reuters reported. Asked about Warsh, whom he nominated, he said he was disappointed so far and would see what happens; he did not speak of removing him. All twelve Fed rate-setters voted last week for a quarter-point rise and have signalled that more are likely in 2027.",
+      "sources": [
+        {
+          "name": "Reuters via KRRO",
+          "url": "https://krro.com/2026/12/17/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e108",
+      "date": "2026-12-17",
+      "people": [
+        "warsh",
+        "huang"
+      ],
+      "title": "Wall Street has its best day in months: S&P 500 up 3.2% and Nasdaq up 4.1% as chip shares surge",
+      "where": "",
+      "summary": "The S&P 500 rose 3.19% to 7,196.60 on 17 December, the Nasdaq Composite 4.14% to 24,420.18 and the Dow 2.21% to 48,973.79, with all eleven S&P sectors higher and the Philadelphia semiconductor index up 8.65%. Reports cited relief that Lutnick's Senate hearing produced no new revelations about Nvidia, reported debt talks by a large AI developer to finance about $17 billion of Nvidia chips, and a fall in weekly jobless claims to 181,000. Tesla gained about 4.2% and SpaceX 3.5%. Short-dated Treasury yields rose as oil gained about 4%, and prediction-market odds of a further Fed rise in January stood at about 82%.",
+      "sources": [
+        {
+          "name": "HNGN",
+          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/fed-january-hike-odds-82-5-percent-december-17"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "A 4% one-day gain led by chipmakers recovers part of December's losses, but expectations of another Fed rise in January are unchanged."
+        },
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Tesla rose about 4% with other large technology shares rather than on company news."
+        }
+      ]
+    },
+    {
+      "id": "e107",
+      "date": "2026-12-17",
+      "people": [
+        "huang"
+      ],
+      "title": "Senate Banking Committee asks four Nvidia directors to appear and wants its general counsel to testify by 29 January",
+      "where": "",
+      "summary": "The Senate Banking Committee asked four Nvidia directors, including the board chair, to appear before it, The Next Web reported on 17 December; its chairman said the committee would compel them if they did not come voluntarily. The chairman and the senior Democrat also want Nvidia's general counsel to testify in public by 29 January. Reuters reported that the chairman additionally plans to seek testimony from the Treasury secretary and the trade representative after Lutnick's hearing.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang"
+        },
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026/12/17/nvidia-shares-jump-as-lutnick-defends-china-chip-controls/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Public questioning of the board about Huang's reinstatement keeps the governance issue alive into January, alongside the state and federal inquiries."
+        }
+      ]
+    },
+    {
+      "id": "e106",
+      "date": "2026-12-17",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "title": "Lutnick tells senators Huang did not endanger national security; Nvidia closes about 12% higher",
+      "where": "Washington",
+      "summary": "Commerce Secretary Howard Lutnick told the Senate Banking Committee under oath on 17 December that he does not believe Huang endangered national security, knew of suspected smuggling by the customer Megaspeed or should be indicted, Reuters reported. He said Nvidia has sold about 127,000 H200 chips to Chinese entities with his department's approval, that rules on chip location tracking are being drafted, and that the Treasury secretary and the trade representative had blocked efforts to blacklist two Chinese firms; he expects a former Megaspeed executive to be indicted. Senators rejected the argument that Nvidia's voluntary limits were enough. Nvidia closed 11.75% higher at $137.77 and AMD rose 11.6%, helped also by a report that a large AI developer is in talks to borrow about $17 billion to buy Nvidia chips.",
+      "sources": [
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026/12/17/nvidia-shares-jump-as-lutnick-defends-china-chip-controls/"
+        },
+        {
+          "name": "HNGN",
+          "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "The hearing brought no new revelations and the official in charge of export controls defended both Huang and approved China sales, but several investigations remain open."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Confirmation that licensed chip sales to China continue, and a Treasury remark that more advanced chips could be allowed later, support a market that is a large part of AMD's revenue."
+        }
+      ]
+    },
+    {
+      "id": "e105",
+      "date": "2026-12-17",
+      "people": [
+        "lagarde"
+      ],
+      "title": "ECB raises rates a quarter point to a 2.75% deposit rate and lifts its inflation forecasts",
+      "where": "Frankfurt",
+      "summary": "The ECB raised its three key rates by a quarter point on 17 December, taking the deposit rate to 2.75%, as expected. New staff projections put inflation at 3.1% in both 2026 and 2027, 2.3% in 2028 and 2.0% in 2029, revised up mainly because of energy prices, with growth of 1.1% this year and 1.4% in each of the next three. Lagarde said the council would decide meeting by meeting without committing to a rate path and that the February meeting will be her last as president. The DAX closed 1.42% higher at 25,175.51, a gain market reports attributed mainly to the rebound in US technology shares; Deutsche Bank rose about 2%.",
+      "sources": [
+        {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/lagarde-comments-ecb-press-conference-142405649.html"
+        },
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "dbk",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Higher rates support banks' interest income, but the rise was fully expected and no further step was promised."
+        },
+        {
+          "company": "vna",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Higher inflation forecasts and an open door to more rises keep property financing costs elevated, though the move itself was priced in."
+        }
+      ]
+    },
     {
       "id": "e68",
       "date": "2026-12-11",
@@ -1581,7 +1994,7 @@
       ],
       "title": "European Parliament approves Pablo Hernández de Cos as the next ECB president",
       "where": "Brussels",
-      "summary": "The European Parliament voted on 15 December by 477 to 89, with 37 abstentions, to approve Pablo Hernández de Cos as Christine Lagarde's successor at the ECB, after its economic committee backed him on 7 December. A day earlier the ECB's Governing Council said it had no objection to him or to the two nominees for its executive board, Laurence Boone and Markus Brunnermeier. Lagarde is due to step down on 7 February 2027 and Hernández de Cos to start the next day; the reports seen do not give a date for the final appointment by EU leaders.",
+      "summary": "The European Parliament voted on 15 December by 477 to 89, with 37 abstentions, to approve Pablo Hernández de Cos as Christine Lagarde's successor at the ECB, after its economic committee backed him on 7 December. A day earlier the ECB's Governing Council said it had no objection to him or to the two nominees for its executive board, Laurence Boone and Markus Brunnermeier. Lagarde is due to step down on 7 February 2027 and Hernández de Cos to start the next day; EU leaders gave their final approval at their summit on 17 December.",
       "sources": [
         {
           "name": "PiQ Markets",
@@ -1592,8 +2005,8 @@
           "url": "https://en.lb.ua/news/2026/12/15/54668_european_parliament_backs_pablo.html"
         },
         {
-          "name": "Eunews",
-          "url": "https://www.eunews.it/en/2026/12/14/ecb-governing-council-raises-no-objections-regarding-the-post-lagarde-era/"
+          "name": "Eunews (17 December)",
+          "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
         }
       ],
       "impacts": []
@@ -2122,133 +2535,6 @@
           "why": "Higher rates help lending margins; a quarter point is already priced in."
         }
       ]
-    },
-    {
-      "id": "e1",
-      "date": "2026-12-03",
-      "people": [
-        "huang",
-        "trump"
-      ],
-      "title": "Jensen Huang testifies in public before the Senate Banking Committee",
-      "where": "Washington, DC",
-      "summary": "In public testimony on 3 December, Huang said for the first time that he believes advanced Nvidia chips have been smuggled into China, while maintaining that Nvidia follows the law and that he shared nothing confidential with a former reseller executive whom US officials link to Chinese intelligence. Senators from both parties questioned his credibility and some want to subpoena Nvidia's board. The House Intelligence Committee has scheduled a classified hearing with him for 10 December, and Commerce Secretary Howard Lutnick is due to testify publicly on 17 December.",
-      "sources": [
-        {
-          "name": "NPR via KPBS",
-          "url": "https://www.kpbs.org/news/2026/12/04/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "strong",
-          "why": "Leadership uncertainty, a widening congressional inquiry and a real chance of tighter export rules on its best-selling chips."
-        },
-        {
-          "company": "amd",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Tighter export rules would apply to AMD's China sales too."
-        },
-        {
-          "company": "tsmc",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Makes the chips; lower China volumes would be a small part of its orders."
-        },
-        {
-          "company": "smic",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "Chinese chipmakers gain when US chips are harder to get; Hong Kong chip stocks rose this week."
-        }
-      ]
-    },
-    {
-      "id": "e7",
-      "date": "2026-12-03",
-      "people": [
-        "klein"
-      ],
-      "title": "SAP chief gives no job guarantee as reports point to at least 10,000 cuts",
-      "where": "Walldorf",
-      "summary": "Reports say SAP is weighing at least 10,000 job cuts as it reorganises around AI, following 25% cloud revenue growth in the third quarter. In an interview reported on 3 December, CEO Christian Klein neither confirmed nor denied the figure, said he could not promise that all jobs would be unchanged in a year, and described the shift as deeper than the earlier move to the cloud. He also said there was no sign that customer business data had been accessed in a recent security incident.",
-      "sources": [
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
-        },
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/sap-aktie-ceo-klein-gibt-keine-jobgarantie-im-ki-umbruch/70639451"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sap",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Lower costs help margins, set against restructuring charges and execution risk."
-        }
-      ]
-    },
-    {
-      "id": "e10",
-      "date": "2026-12-03",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "US adds trade pressure on China ahead of a reported Trump-Xi meeting",
-      "where": "",
-      "summary": "Proposed Section 301 tariffs and a business warning from Washington arrived alongside new Chinese export controls on robots.",
-      "sources": [
-        {
-          "name": "FinancialMarkets.com",
-          "url": "https://www.financialmarkets.com/article/washington-stacks-new-china-trade-pressure-ahead-of-a-reported-trump-xi-meeting"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Trade tension weighs on Hong Kong tech sentiment; Alibaba has fallen three days in a row."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Trade tension weighs on Hong Kong tech sentiment."
-        }
-      ]
-    },
-    {
-      "id": "e16",
-      "date": "2026-12-03",
-      "people": [
-        "merz"
-      ],
-      "title": "Merz and von der Leyen pitch Europe to top researchers from abroad",
-      "where": "Munich",
-      "summary": "The EU Commission wants to nearly double Horizon science funding for 2028 to 2034. Separately, the coalition is close to a pension reform deal that economists criticise as too slow.",
-      "sources": [
-        {
-          "name": "Reuters via onvista",
-          "url": "https://www.onvista.de/news/2026/12-03-merz-und-von-der-leyen-werben-um-spitzenforscher-aus-dem-ausland-0-20-26585859"
-        }
-      ],
-      "impacts": []
     },
     {
       "id": "e58",
@@ -3341,7 +3627,7 @@
       ],
       "title": "SpaceX says Goldman Sachs is waiving Musk's lock-up so he can give shares to children's Trump Accounts",
       "where": "",
-      "summary": "SpaceX said on 16 December that Goldman Sachs is easing the lock-up restrictions on Elon Musk from Friday so that he can donate one SpaceX share for each eligible child born by the end of this year who holds a Trump Account, Reuters reported. Musk has committed to contribute a share for every eligible account claimed by the end of 2028, matching the new share the company said in November it would issue to each active account. SpaceX closed 1.37% lower at $147.21.",
+      "summary": "SpaceX said on 16 December that Goldman Sachs is easing the lock-up restrictions on Elon Musk from Friday so that he can donate one SpaceX share for each eligible child born by the end of this year who holds a Trump Account, Reuters reported. Musk has committed to contribute a share for every eligible account claimed by the end of 2028, matching the new share the company said in November it would issue to each active account. SpaceX closed 1.37% lower at $147.21. Musk said on X on 17 December that the US Treasury will most likely distribute the shares on Tuesday 22 December.",
       "sources": [
         {
           "name": "Reuters via MarketScreener",
@@ -3350,6 +3636,10 @@
         {
           "name": "Reuters via Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-eases-musk-lock-restrictions-044032438.html"
+        },
+        {
+          "name": "Reuters via Yahoo Finance (17 December)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-says-musk-gift-shares-094259176.html"
         }
       ],
       "impacts": []
@@ -3395,54 +3685,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-17",
-      "what": "ECB rate decision, 14:15 CET; Lagarde press conference 14:45 CET",
-      "people": [
-        "lagarde"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "dbk",
-          "vna"
-        ],
-        "note": "A quarter-point rise to a 2.75% deposit rate is almost fully priced in and was expected by all 73 economists in a Reuters poll, so the move itself should matter little; the new inflation forecasts, including the first for 2029, and any hint about March matter more. A slim majority in the poll expect a further rise next quarter, and weaker December business surveys published on 16 December could temper that."
-      },
-      "alerted": "2026-12-12"
-    },
-    {
-      "date": "2026-12-17",
-      "what": "Commerce Secretary Howard Lutnick testifies publicly and under oath to the Senate Banking Committee on Nvidia chip exports, from 9:00 Washington time. He is reported to plan to point to the previous administration's handling of Megaspeed and said on 15 December that his department stepped up that investigation; Senator Warren has asked for details of approved export licences. The hearing follows the reported halt of several Nvidia shipments to China and China's statement that Trump is willing to export more chips",
-      "people": [
-        "huang",
-        "trump"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "nvda",
-          "amd"
-        ],
-        "note": "Any commitment to tighter export rules or licence reviews, an explanation of Nvidia's reported China shipment halt, confirmation or denial of China's account that the US will export more chips, or new detail about Huang's dealings with the administration would enlarge the effect; a session that repeats known positions would shrink it."
-      },
-      "alerted": "2026-12-12"
-    },
-    {
-      "date": "2026-12-17",
-      "what": "European Council week in Brussels: the budget summit planned for 17 and 18 December was called off on 10 December and moved to the second half of January, and the December meeting is reduced to a dinner with India's prime minister (reported). The European Parliament approved Pablo Hernández de Cos as the next ECB president on 15 December and the ECB's Governing Council raised no objection; the remaining step is the formal appointment by EU leaders, for which no date has been reported",
-      "people": [
-        "merz",
-        "lagarde"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "what": "Siemens Healthineers due to publish the joint spin-off report on its separation from Siemens (date given in the companies' release)",
-      "people": [
-        "busch"
-      ]
-    },
-    {
       "date": "2026-12-18",
       "what": "Bundesrat's last sitting of the year: the agenda includes the renewable energy law reform, which the lead committees recommend letting pass with an accompanying resolution, a one-year cut in electricity tax to the EU minimum from 1 January, and a fuel price cap on which the committees are split (Bundesrat preview). Merz has asked the states to approve the government's energy laws",
       "people": [
@@ -3485,6 +3727,14 @@
       }
     },
     {
+      "date": "2026-12-22",
+      "what": "Day on which Musk says the US Treasury will most likely distribute his donated SpaceX shares to children's Trump Accounts (his statement on X, reported by Reuters; not confirmed by the Treasury)",
+      "people": [
+        "musk",
+        "trump"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "what": "Date by which Representative Maxine Waters asked the SEC to reply in writing to her request for an investigation of Huang's reinstatement at Nvidia (a request, not a binding deadline)",
       "people": [
@@ -3521,7 +3771,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December). The House rejected the bill's procedural rule for a second time on 15 December; leaders may recall members during the holiday break, and senior Democrats say the bill may have to restart in the new Congress, which their party will control",
+      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December). The House rejected the bill for a third time on 16 December, by 205 to 216; the Senate is the remaining route, and senior Democrats say the bill may have to restart in the new Congress, which their party will control",
       "people": [
         "trump",
         "fouquet",
@@ -3533,7 +3783,7 @@
           "asml",
           "nvda"
         ],
-        "note": "After two failed House votes the measures look unlikely to pass before this date; a surprise recall vote that revives the bill with the export measures intact would matter more, as would early signs of what the new Congress keeps."
+        "note": "After three failed House votes the measures look unlikely to pass before this date; a Senate move that revives the bill with the export measures intact would matter more, as would early signs of what the new Congress keeps."
       }
     },
     {
@@ -3560,8 +3810,8 @@
       }
     },
     {
-      "date": "2027-01-06",
-      "what": "CES in Las Vegas, 6 to 9 January; Huang is reported to be attending as a featured guest who will speak about Nvidia's business and technology (reported by The Information; Nvidia has not announced its schedule)",
+      "date": "2027-01-05",
+      "what": "Huang is reported to plan an invitation-only keynote of about an hour at CES in Las Vegas at noon local time, plus an analyst briefing, covering open-source AI models and robotics (details reported, citing The Information; not confirmed by Nvidia or the organiser). CES runs 6 to 9 January",
       "people": [
         "huang"
       ],
@@ -3570,7 +3820,7 @@
         "companies": [
           "nvda"
         ],
-        "note": "Larger if Huang gives a keynote with product news, or if he is absent because of the investigations."
+        "note": "Larger if the keynote brings product news or comments on China sales and the investigations, or if Huang withdraws."
       }
     },
     {
@@ -3604,7 +3854,7 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date). No extension was announced at the Trump-Xi dinner on 15 December, and China's account of the dinner does not mention the truce; the US trade representative said the same day that a short extension should be possible if China keeps implementing the current arrangement, and Trump said on 10 December that it will be extended",
+      "what": "US-China trade truce expires unless extended (reported expiry date). No extension was announced at the Trump-Xi dinner on 15 December, but China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended; no terms or date have been given",
       "people": [
         "trump",
         "xi"
@@ -3616,7 +3866,7 @@
           "tencent",
           "nvda"
         ],
-        "note": "A formal extension before the date, which US officials still describe as likely, would make this a non-event; if none is announced, higher tariffs and Chinese limits on critical minerals would return as a risk."
+        "note": "A formal extension before the date, which both governments now describe as intended, would make this a non-event; if none is announced, higher tariffs and Chinese limits on critical minerals would return as a risk."
       }
     },
     {
@@ -3660,6 +3910,13 @@
       }
     },
     {
+      "date": "2027-01-21",
+      "what": "EU leaders' summit on the 2028 to 2034 budget, after the December talks were postponed (date reported by dpa); further loans to Ukraine for 2027 are also due to be discussed in January",
+      "people": [
+        "merz"
+      ]
+    },
+    {
       "date": "2027-01-26",
       "what": "Federal Reserve policy meeting, 26 and 27 January, with the decision on 27 January",
       "people": [
@@ -3671,12 +3928,12 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures put the odds of another quarter-point rise at about 81% after November's core producer prices came in above forecast (CME FedWatch, reported 16 December), and Fed officials have pointed to further tightening; a pause or a larger move would enlarge the effect."
+        "note": "Prediction markets put the odds of another quarter-point rise at about 82% on 17 December (Polymarket, reported), and Fed officials have pointed to further tightening while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
       }
     },
     {
       "date": "2027-01-27",
-      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 14 December; not confirmed against ASML's own calendar)",
+      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 18 December; not confirmed against ASML's own calendar)",
       "people": [
         "fouquet"
       ],
@@ -3714,6 +3971,20 @@
           "sap"
         ],
         "note": "The 2027 outlook for cloud growth and detail on the reported job cuts decide the size; a cautious outlook after the recent fall in software shares would enlarge it."
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "what": "Date by which the Senate Banking Committee's chairman and senior Democrat want Nvidia's general counsel to testify in public; the committee has also asked four Nvidia directors to appear and says it will compel them if needed (reported; no hearing date set)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "nvda"
+        ],
+        "note": "Larger if a hearing with directors is scheduled and produces new detail about Huang's reinstatement; smaller if testimony slips or is given in private."
       }
     }
   ]
