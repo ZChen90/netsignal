@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "people": [
     {
       "id": "musk",
@@ -278,6 +278,12 @@
       "name": "Hyundai Motor",
       "ticker": "005380.KS",
       "market": "Asia"
+    },
+    {
+      "id": "dal",
+      "name": "Delta Air Lines",
+      "ticker": "DAL",
+      "market": "US"
     }
   ],
   "links": [
@@ -429,7 +435,7 @@
       "a": "trump",
       "b": "vow",
       "type": "policy",
-      "note": "Tariffs; Volkswagen's supervisory board approved an Audi plant in Georgia on 16 December"
+      "note": "Tariffs; Volkswagen's supervisory board approved an Audi plant in Georgia on 16 December, and Scout is to build an Audi model in South Carolina"
     },
     {
       "a": "trump",
@@ -459,7 +465,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "MATCH Act on chip equipment sales to China is in the House defence bill, which the House rejected three times in December, most recently by 205 to 216 on 16 December; the Senate is the remaining route before the new Congress"
+      "note": "MATCH Act on chip equipment sales to China was in the defence bill the House rejected three times in December; the House has scheduled a separate two-thirds vote on it for 21 December, and the Senate would still have to act before the new Congress"
     },
     {
       "a": "warsh",
@@ -574,9 +580,510 @@
       "b": "warsh",
       "type": "contact",
       "note": "Trump nominated Warsh and is publicly pressing the Fed for lower rates; on 17 December he said he was disappointed so far"
+    },
+    {
+      "a": "brk",
+      "b": "dal",
+      "type": "investor",
+      "note": "Berkshire holds about 10.6% of Delta after a reported purchase on 18 December"
     }
   ],
   "events": [
+    {
+      "id": "e139",
+      "date": "2026-12-18",
+      "people": [
+        "abel"
+      ],
+      "title": "Berkshire Hathaway is reported to have bought about 5.2 million more Delta Air Lines shares",
+      "where": "",
+      "summary": "Berkshire Hathaway bought 5,157,000 Delta Air Lines shares on 18 December at $80.83 each, according to a filing summary published by GuruFocus. The purchase raises its holding by 8% to about 69.6 million shares, or 10.58% of Delta, and is small relative to Berkshire's portfolio.",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://gurufocus.com/news/9265140/berkshire-hathaway-adds-delta-air-lines-dal-stake"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "dal",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Continued buying by its largest reported shareholder is a small vote of confidence; the purchase is about 0.8% of Delta's shares."
+        }
+      ]
+    },
+    {
+      "id": "e138",
+      "date": "2026-12-18",
+      "people": [
+        "xi"
+      ],
+      "title": "Hang Seng rises 0.6% to 22,006 but ends the week 1% lower; mainland indexes are mixed",
+      "where": "",
+      "summary": "The Hang Seng index gained 0.61% to 22,006 on 18 December and lost 1% over the week, while the Hang Seng Tech index was almost unchanged. The Shanghai Composite rose 0.1% and the Shenzhen Component fell 0.8%. Hong Kong's public broadcaster said the US chip rally had limited effect in China and that analysts see the lift from policy pledges fading.",
+      "sources": [
+        {
+          "name": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e137",
+      "date": "2026-12-18",
+      "people": [
+        "klein"
+      ],
+      "title": "DAX closes 1.15% higher at 25,465 and ends the week up about 0.6%; SAP gains 2.1%",
+      "where": "",
+      "summary": "The DAX rose 1.15% to 25,464.88 on 18 December, with most of the gain coming in the afternoon after US consumer sentiment beat expectations; German consumer confidence fell to minus 31.2. SAP rose 2.11% to €187.20 and Infineon led the index with a gain of more than 4%. MTU Aero Engines fell 8.8% after confirming it is considering an offer for Britain's Melrose Industries, and Vonovia lost 0.6%.",
+      "sources": [
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+        },
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/handel-in-frankfurt-dax-steigt-schlussendlich-1036847848"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e136",
+      "date": "2026-12-18",
+      "people": [
+        "lagarde"
+      ],
+      "title": "ECB policymakers keep a further rate rise on the table a day after the increase to 2.75%",
+      "where": "",
+      "summary": "Austria's central bank governor Martin Kocher said on 18 December that there is room for another rate move at some point in the coming year, and Slovakia's Peter Kazimir said the latest outlook suggests more may be required, Reuters reported. Sources told Reuters that some governors questioned the staff projections as too high on future inflation. Markets put about a 60% chance on another rise by March and price it fully by June.",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/ecb-policymakers-put-further-rate-104703883.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "dbk",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The prospect of one more rate rise supports bank interest margins, an effect markets already price."
+        },
+        {
+          "company": "vna",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Higher rates for longer raise property financing costs; Vonovia fell 0.6% on the day."
+        }
+      ]
+    },
+    {
+      "id": "e135",
+      "date": "2026-12-18",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI releases a voice model that can see through a phone camera; its own tests flag safety gaps",
+      "where": "",
+      "summary": "OpenAI announced GPT-Live-1.2 on 18 December, a voice model that adds live video from a phone camera and screen sharing and becomes the default voice model for paying ChatGPT tiers. The company's safety documentation reports a statistically significant rise in one category of violent audio responses compared with the previous model and some unsafe replies in adversarial tests; OpenAI says it is investigating and plans an update in early January.",
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e134",
+      "date": "2026-12-17",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI executives are reported to have discussed making its listing filing public in February",
+      "where": "",
+      "summary": "Some OpenAI executives have discussed publishing the company's listing filing in February 2027 with a market debut in the spring, 24/7 Wall St. reported on 17 December, citing unnamed sources; the plans are not final and OpenAI declined to comment. The report says OpenAI filed confidentially in June and then delayed, that about $9 billion of its $20 billion funding round remains unfilled and that some banks are resisting a request to enlarge its credit line. Microsoft held about 24% of OpenAI on an as-converted basis at the end of September.",
+      "sources": [
+        {
+          "name": "24/7 Wall St. via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-could-ipo-filing-public-123239219.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e133",
+      "date": "2026-12-16",
+      "people": [
+        "altman",
+        "musk"
+      ],
+      "title": "Four US states sue OpenAI, SpaceX, Alibaba and other AI developers, seeking independent safety checks",
+      "where": "",
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued ten AI developers in federal court in Rhode Island, including OpenAI, Alphabet, Meta, SpaceX, Alibaba and DeepSeek, TNGlobal reported on 17 December. The suit asks the court to halt training and release of new high-risk AI until independent verification shows it is reasonably safe, to appoint monitors paid for by the companies and to require disclosure of safety incidents; it seeks no financial penalties. The states also asked for an expedited preliminary injunction against five of the US developers, including OpenAI and SpaceX.",
+      "sources": [
+        {
+          "name": "TNGlobal",
+          "url": "https://technode.global/2026/12/17/4-us-states-sue-ai-firms-including-alibaba-deepseek-openai-seeking-safety-oversight/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "SpaceX is a defendant and a target of the injunction request, which could slow releases of new AI models if granted; the case is at an early stage."
+        },
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Limits on OpenAI's new models would touch Microsoft as its investor and cloud partner, but the outcome is uncertain."
+        },
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Alibaba is named as a defendant, though the request for a fast injunction does not cover it."
+        }
+      ]
+    },
+    {
+      "id": "e132",
+      "date": "2026-12-18",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla pauses Cybercab service around Round Rock, Texas, after a crash without injuries; California reviews its driverless testing application",
+      "where": "",
+      "summary": "A Tesla Cybercab with no passengers hit a roadside barrier in Round Rock, Texas, on 15 December after taking evasive action, according to local police; nobody was hurt. Tesla paused Cybercab service in the Round Rock area, and the US road safety regulator said it is in contact with the company but has not opened a formal investigation. California's motor vehicle department confirmed it is reviewing Tesla's application for a driverless testing permit. Tesla shares were up about 3.4% in morning trading on 18 December, a market report said.",
+      "sources": [
+        {
+          "name": "JKN",
+          "url": "https://news.jkn.co.kr/editions/english/post/1177202"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/78205"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A crash and a local service pause are a small setback for the robotaxi roll-out; there were no injuries and no formal investigation."
+        }
+      ]
+    },
+    {
+      "id": "e131",
+      "date": "2026-12-17",
+      "people": [
+        "trump"
+      ],
+      "title": "US ambassador says the threatened 50% tariff on Canadian vehicles from 1 January could be delayed if talks progress",
+      "where": "",
+      "summary": "US Ambassador Pete Hoekstra said on 17 December that the administration could push back the 1 January deadline for raising tariffs on Canadian cars, trucks and parts to 50% if trade talks make enough progress, while telling Canada to take the threat very seriously. Trump announced the increase in a social media post in August and has not issued an order imposing it. Canada's prime minister said two days earlier that talks at the G20 had made no progress.",
+      "sources": [
+        {
+          "name": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e130",
+      "date": "2026-12-18",
+      "people": [
+        "trump"
+      ],
+      "title": "US government agrees to open tariff refunds to smaller importers, worth up to $30 billion",
+      "where": "",
+      "summary": "The administration agreed on 18 December to begin processing refunds for smaller importers that were left out of earlier repayments of the global tariffs the Supreme Court struck down in February, Reuters reported. The agreement was filed in a class action in the trade court in Manhattan; the government has 60 days to open its electronic refund system to more importers while it considers an appeal. Smaller importers could recover up to $30 billion, and customs had returned $138 billion of an estimated $166 billion by 24 November.",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-agrees-extend-trump-tariff-201338578.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e129",
+      "date": "2026-12-17",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "Congress sends Trump a bill barring Chinese-linked vehicles from the US market for at least 15 years",
+      "where": "Washington",
+      "summary": "The Connected Vehicle Security Act cleared the Senate late on 16 December and the House on 17 December with support from both parties. It bans the import, manufacture and sale of vehicles and certain vehicle software and hardware linked to China, Russia, Iran or North Korea for at least 15 years, writing into law and widening a rule from January 2025. A sponsor said he hopes for a signing ceremony on Monday 21 December. China's foreign ministry urged the US to stop politicising trade and said Beijing would protect its companies.",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The law would keep Chinese electric car makers out of Tesla's home market for at least 15 years, though an existing rule already largely does so."
+        }
+      ]
+    },
+    {
+      "id": "e128",
+      "date": "2026-12-18",
+      "people": [
+        "arnault"
+      ],
+      "title": "French regulator exempts the Arnault family from a mandatory bid in the Christian Dior and Agache merger",
+      "where": "",
+      "summary": "Christian Dior said on 18 December that its simplification plan is moving ahead: the French markets regulator granted the Arnault family group and Christian Dior exemptions from the mandatory tender offer that the merger with the family holding company Agache would otherwise trigger. The plan, which also turns Christian Dior into a partnership limited by shares, goes to shareholder meetings at the end of December, and a cash offer for the remaining Christian Dior shares is to be filed in early 2027. Control of Christian Dior and LVMH stays with the family.",
+      "sources": [
+        {
+          "name": "FinanzWire",
+          "url": "https://www.finanzwire.com/article/christian-dior-epa-cdi-simplification-project-christian-dior-and-the-arnault-group-are-moving-forward-kXtFvpTPXJL"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e127",
+      "date": "2026-12-16",
+      "people": [
+        "arnault"
+      ],
+      "title": "Armani sells a 15% stake to L'Oréal, EssilorLuxottica and family heirs; LVMH does not take part",
+      "where": "",
+      "summary": "The Giorgio Armani foundation said on 16 December that L'Oréal will buy 10% of the fashion house, EssilorLuxottica 2% and Armani's heirs 3%, carrying out the first sale set out in the founder's will. Sources told Reuters the buyers will pay about €800 million, valuing the business at about €5.3 billion. LVMH was one of the preferred buyers named in the will but dropped out of the process; Arnault said he was honoured to be named.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/fulfilling-founder-s-wishes-armani-agrees-to-sell-stakes-to-l-oreal-and-essilorluxottica-ce7850dcda8ff226"
+        },
+        {
+          "name": "FashionNetwork",
+          "url": "https://us.fashionnetwork.com/news/L-oreal-continues-to-bridge-luxury-and-beauty-worlds-by-taking-armani-stake,1894410.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e126",
+      "date": "2026-12-18",
+      "people": [
+        "busch"
+      ],
+      "title": "Busch urges faster German reforms and changes to the EU Data Act in a newspaper interview",
+      "where": "",
+      "summary": "In an interview with the Augsburger Allgemeine published on 18 December, Busch said the government should improve investment conditions more quickly and that cuts will be harsher the longer reforms are delayed, according to a market report. He described industrial AI as an opportunity for Germany and said the EU Data Act makes using data harder and should be amended. The same report says Siemens shareholders vote on the spin-off of the 34.1% Siemens Healthineers stake at the annual meeting on 11 February 2027.",
+      "sources": [
+        {
+          "name": "ad-hoc-news, citing Augsburger Allgemeine",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-chief-presses-brussels-on-data-rules-as-analysts-weigh-healthineers-vote/70685795"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e125",
+      "date": "2026-12-17",
+      "people": [
+        "merz"
+      ],
+      "title": "Germany plans to issue about €596 billion of federal debt in 2027, a record",
+      "where": "",
+      "summary": "The federal finance agency's issuance plan, published on 17 December, foresees about €596 billion of federal securities in 2027, after €525 billion in 2026, plus three syndicated bonds of unstated size. Net new borrowing is about €210 billion, covering the core budget and the infrastructure and defence funds, and interest costs are put at about €41 billion for 2027. Economists quoted by Berliner Zeitung said the larger borrowing room allows reforms to be postponed.",
+      "sources": [
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://berliner-zeitung.de/article/600-milliarden-euro-merz-dreht-schuldenhahn-weiter-auf-oekonom-sieht-deutschland-im-teufelskreis-10717253"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e124",
+      "date": "2026-12-18",
+      "people": [
+        "merz"
+      ],
+      "title": "Bundesrat approves the electricity tax cut, the renewable energy reform and the grid connection package",
+      "where": "Berlin",
+      "summary": "Germany's upper house approved the government's energy laws at its last sitting of the year on 18 December. Electricity tax falls from €20.50 to €1 per megawatt hour, the EU minimum, for all consumers from 1 January, initially for one year. The renewable energy reform ends guaranteed purchase of power from new solar systems above 50 kilowatts peak and lowers the feed-in rate for small systems, and still needs European Commission approval; the grid package ties new renewable plants and storage more closely to grid expansion. The chamber also passed a tax on sugary drinks from 2028.",
+      "sources": [
+        {
+          "name": "dpa-AFX via Yahoo Finanzen (electricity tax)",
+          "url": "https://de.finance.yahoo.com/nachrichten/bundesrat-beschlie%C3%9Ft-stromsteuersenkung-zuckersteuer-131238221.html"
+        },
+        {
+          "name": "dpa-AFX via Yahoo Finanzen (energy laws)",
+          "url": "https://de.finance.yahoo.com/nachrichten/eeg-netzpaket-bundesrat-beschlie%C3%9Ft-energiegesetze-102912804.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e123",
+      "date": "2026-12-17",
+      "people": [
+        "blume"
+      ],
+      "title": "Scout Motors to build an Audi model at its South Carolina plant, Reuters is reported to say",
+      "where": "",
+      "summary": "Volkswagen's Scout Motors brand will build a new Audi model for the US market at its South Carolina plant, the companies said on 17 December according to a report citing Reuters. The vehicle will use Scout's platforms, production is planned for the early 2030s and the companies expect 800 new jobs. Blume called Scout an important part of the group's North American strategy; the project is separate from the Audi plant in Georgia approved on 16 December.",
+      "sources": [
+        {
+          "name": "ad-hoc-news, citing Reuters",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-aktie-scout-baut-audi-modell-in-south-carolina/70686716"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "More US production reduces tariff exposure for Audi, but output is years away and no investment figure was given."
+        }
+      ]
+    },
+    {
+      "id": "e122",
+      "date": "2026-12-18",
+      "people": [
+        "blume"
+      ],
+      "title": "Moody's lowers Volkswagen's rating outlook to negative and affirms Baa1",
+      "where": "",
+      "summary": "Moody's changed the outlook on Volkswagen's Baa1 long-term rating from stable to negative on 18 December. The agency cited weaker operations in 2026, strong competition especially in China, US import tariffs, margin pressure from rising electric car sales and high restructuring costs, and expects the adjusted operating margin in the car business to stay below 4.5% until at least 2028. It said a downgrade could follow within 12 to 18 months if earnings and free cash flow do not recover, and pointed to the need for agreements with employee representatives.",
+      "sources": [
+        {
+          "name": "dpa-AFX via onvista",
+          "url": "https://onvista.de/news/2026/12-18-moody-s-senkt-ausblick-fuer-volkswagen-auf-negativ-0-20-26594651"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A negative outlook signals a possible downgrade in 12 to 18 months, which would raise borrowing costs; the rating itself is unchanged and the reasons are known."
+        }
+      ]
+    },
+    {
+      "id": "e121",
+      "date": "2026-12-18",
+      "people": [
+        "warsh"
+      ],
+      "title": "Wall Street rises for a third day: S&P 500 up 1.5% and 3.3% on the week; a senior Fed official favours somewhat higher rates",
+      "where": "",
+      "summary": "The S&P 500 closed 1.46% higher at 7,301.33 on 18 December and the Nasdaq Composite rose 1.92% to 24,888.18, leaving them up about 3.3% and 5.5% for the week; the Dow gained 1.23%. Nvidia rose 2.5% and AMD 1.1%, while Micron fell 6.2% after its outlook pointed to slower growth. The 10-year Treasury yield ended at 4.98%, against 4.88% a week earlier. New York Fed President John Williams said he favours somewhat higher rates because demand is strong, and futures priced about an 85% chance of a rise in January as of Thursday's close.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        },
+        {
+          "name": "TheStreet",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The rebound extended to a third day, but long-term yields rose over the week and Fed officials still point to higher rates."
+        }
+      ]
+    },
+    {
+      "id": "e120",
+      "date": "2026-12-18",
+      "people": [
+        "trump",
+        "huang",
+        "fouquet"
+      ],
+      "title": "House schedules votes for Monday on the MATCH Act and other chip export bills as stand-alone measures",
+      "where": "",
+      "summary": "The House majority leader's schedule for Monday 21 December lists the Chip Security Act, the MATCH Act, the AI OVERWATCH Act and two further export-control bills for votes under suspension of the rules, which requires two-thirds of those voting; votes are expected at about 4 p.m. The measures had been part of the defence bill that the House rejected three times this month. House passage would not make them law: the Senate would still have to pass them before this Congress ends on 3 January, and the Senate majority leader has said the defence bill would need significant changes. A prediction market put the chance of the chip security controls becoming law this year at 27% on 18 December, up from 10% a day earlier.",
+      "sources": [
+        {
+          "name": "Newsroom America, House schedule",
+          "url": "https://newsroomamerica.com/a/YcBhbzZC1lLYud58xatrBBG33h5/house_meets_monday_at_9_a_m_for_legislative_business_with_first_and_last_votes_expected_at_4_p_m_on_21_measures_including_the_death_bets_act_and_ai_overwatch_act.html"
+        },
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/house-schedules-five-chip-control-votes-monday-after-nvidia-scandal"
+        },
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/chip-export-control-bill-odds-jump-2026-12-18"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A separate vote revives the MATCH Act's limits on chip equipment sales to China after the defence bill stalled, but Senate passage before 3 January remains uncertain."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The Chip Security Act and AI OVERWATCH Act would tighten controls on AI chip exports; they still need a two-thirds House vote and Senate action."
+        }
+      ]
+    },
+    {
+      "id": "e119",
+      "date": "2026-12-18",
+      "people": [
+        "huang"
+      ],
+      "title": "Nvidia's board tells a senator it reinstated Huang because it had no obvious replacement; letter shows talks with officials began a day after he resigned",
+      "where": "",
+      "summary": "A letter from Nvidia's board to Senator Cory Booker, first reported by The New York Times and obtained by Yahoo Finance, says the board brought Huang back as chief executive because it saw no obvious replacement and feared for the company without him. The letter says the board began talking to administration officials on 12 November, the day after Huang resigned, including the Treasury secretary and the director of national intelligence, and was later told by the vice president's national security adviser that his return posed no security risk. Both reports note that the chairman told analysts on 17 November that the board had no intention of reinstating Huang. Booker said the reply left key questions open and sent further questions; Nvidia closed 2.5% higher at $141.22.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
+        },
+        {
+          "name": "Investing.com, citing The New York Times",
+          "url": "https://investing.com/news/stock-market-news/nvidia-board-says-it-had-to-bring-jensen-huang-back-nyt-reports-5095407"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The gap between the letter's timeline and the chairman's public statement on 17 November gives the shareholder suit and the congressional and state inquiries more to examine, though the share rose with the market."
+        }
+      ]
+    },
     {
       "id": "e118",
       "date": "2026-12-17",
@@ -2211,332 +2718,6 @@
       "impacts": []
     },
     {
-      "id": "e47",
-      "date": "2026-12-04",
-      "people": [
-        "lagarde"
-      ],
-      "title": "World Economic Forum board chooses Lagarde as its next chair",
-      "where": "",
-      "summary": "The board of the World Economic Forum voted unanimously on 4 December to offer its chair to Christine Lagarde, who said she intends to accept. She is due to leave the ECB in February, after the Davos meeting in January, and the forum expects her to start in the second half of March 2027. The appointment still needs clearance from the ECB's ethics committee and Governing Council.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e27",
-      "date": "2026-12-04",
-      "people": [
-        "musk"
-      ],
-      "title": "US safety regulator closes Tesla sudden-acceleration petition without a recall",
-      "where": "",
-      "summary": "The US road safety agency NHTSA closed its review of a petition that sought a recall of an estimated 2.2 million Tesla vehicles built from 2013 to 2023 over alleged sudden unintended acceleration. The agency said it found no basis to link the petitioner's theory of an electronics fault to the reported incidents, and that pressing the wrong pedal was the likely cause in the cases it reviewed. A separate review of Tesla robotaxi behaviour in school zones continues.",
-      "sources": [
-        {
-          "name": "Tesla North (citing Reuters and NHTSA)",
-          "url": "https://teslanorth.com/2026/12/05/tesla-unintended-acceleration-recall-petition-denied/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Removes the risk of a large recall, but the case was old and the agency had rejected similar claims before."
-        }
-      ]
-    },
-    {
-      "id": "e18",
-      "date": "2026-12-04",
-      "people": [
-        "huang"
-      ],
-      "title": "Nvidia delays its quarterly report and discloses weaknesses in internal controls",
-      "where": "",
-      "summary": "Nvidia told the SEC it will file its third-quarter report late, within the five-day extension, and disclosed material weaknesses in internal controls, saying senior management failed to report personal relationships as company policy requires. It said previously issued results were not misstated but that its auditor's report on internal controls should no longer be relied upon. An internal investigation covers Huang's conduct, a former sales executive and possible export-control violations. The share fell about 8% in regular trading and further after hours.",
-      "sources": [
-        {
-          "name": "The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/dec/04/nvidia-delays-quarterly-filing-admits-management-f/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-misses-sec-deadline-filing-231950246.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "strong",
-          "why": "A late filing and admitted control failures add legal and leadership risk to the export inquiry; the share fell about 8%."
-        },
-        {
-          "company": "tsmc",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Nvidia is re-checking some shipments of controlled products in Taiwan, and it is a major TSMC customer."
-        }
-      ]
-    },
-    {
-      "id": "e19",
-      "date": "2026-12-04",
-      "people": [
-        "altman"
-      ],
-      "title": "Report that OpenAI is behind its revenue targets triggers an AI stock sell-off",
-      "where": "",
-      "summary": "The Wall Street Journal reported that OpenAI ended November with annualised revenue of about $50 billion, roughly flat over two months and nearly 20% below its internal target. Bloomberg separately reported an internal memo telling staff to treat revenue as the top priority ahead of a planned listing. Chip and AI infrastructure shares fell in the US, Europe and Asia; the Nasdaq was down more than 2% at midday, and in Hong Kong SMIC lost 4.5% as the Hang Seng fell for a fourth day to 22,272.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
-        },
-        {
-          "name": "Reuters via The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
-        },
-        {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/307729422"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Slower revenue at a leading AI buyer raises doubts about how much computing spending can be sustained."
-        },
-        {
-          "company": "amd",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "AI chip makers fell together on the report."
-        },
-        {
-          "company": "msft",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Microsoft is a long-standing OpenAI investor and cloud partner."
-        },
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "The Nasdaq fell more than 2% and the US chip index more than 5% on the day."
-        },
-        {
-          "company": "asml",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "European chip-equipment shares fell with the wider AI sell-off."
-        },
-        {
-          "company": "smic",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Hong Kong chip shares reversed gains after the report; SMIC fell 4.5%."
-        },
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Alibaba fell 1.3% as Hong Kong tech shares extended their losing run."
-        }
-      ]
-    },
-    {
-      "id": "e20",
-      "date": "2026-12-04",
-      "people": [
-        "blume"
-      ],
-      "title": "IG Metall calls a Volkswagen wage deal this year unrealistic; strikes possible from January",
-      "where": "Germany",
-      "summary": "The union said Volkswagen had not answered key questions and proposed a further round of talks on 7 January, after the next scheduled round on 15 December in Zwickau. The strike truce runs out at the end of the year, and the union has threatened walkouts from early January. Volkswagen preferred shares lost 6.7% over the week, the weakest performance in the DAX, with the labour dispute among the cited reasons.",
-      "sources": [
-        {
-          "name": "Reuters via TimesLIVE",
-          "url": "https://timeslive.co.za/motoring/2026-12-04-volkswagen-deal-unrealistic-this-year-ig-metall-says-as-strikes-near"
-        },
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
-        },
-        {
-          "name": "aktiencheck.de",
-          "url": "https://aktiencheck.de/artikel/volkswagen-aktie-dax-verlierer-der-woche-minus-67-prozent-schlusslicht-im-dax"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Strikes from January would cost output while the group is already loss-making and restructuring."
-        }
-      ]
-    },
-    {
-      "id": "e21",
-      "date": "2026-12-04",
-      "people": [
-        "trump"
-      ],
-      "title": "Trump threatens tariffs of up to 300% on companies that sell in the US without building there",
-      "where": "Reagan National Defense Forum, Simi Valley, California",
-      "summary": "In a keynote speech, the president said firms selling in the US without US factories or workers would face tariffs of 100% to 300% depending on the industry, naming China, Japan, South Korea, Mexico and Canada as countries that had taken advantage of the US on trade. He announced no specific measure or date. He also stressed US leadership in chips and AI and urged Congress to approve a $1.5 trillion defence budget.",
-      "sources": [
-        {
-          "name": "SBS News",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879012"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e23",
-      "date": "2026-12-04",
-      "people": [
-        "arnault"
-      ],
-      "title": "Arnault drops behind Inditex founder on Bloomberg's wealth index as luxury slump weighs on LVMH",
-      "where": "",
-      "summary": "Bloomberg reports that Amancio Ortega has overtaken Bernard Arnault as Europe's richest person. The shift is attributed to the slump in the luxury market, which has reduced the value of Arnault's LVMH holding, while Inditex has grown strongly.",
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/zara-founder-ortega-becomes-richer-than-arnault-on-luxury-slump"
-        },
-        {
-          "name": "Inshorts",
-          "url": "https://inshorts.com/en/news/zara-founder-ortega-overtakes-lvmh-s-arnault-as-europe-s-richest-person-1796452851313"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e2",
-      "date": "2026-12-04",
-      "people": [
-        "musk"
-      ],
-      "title": "Tesla chair says no merger agreement with SpaceX yet; both shares fall",
-      "where": "Tesla annual shareholder meeting, near Austin, Texas",
-      "summary": "At Tesla's annual meeting on 3 December, chair Robyn Denholm, who leads the special committee on the talks, said the two sides are making progress but have not reached an agreement and cannot guarantee one. That followed a report hours earlier that the companies aim to announce an all-stock deal before Christmas. On Friday SpaceX fell about 5% to below its $135 IPO price and Tesla fell about 3%, according to market reports. Shareholders re-elected Musk, Denholm and JB Straubel; a merger would need a separate vote.",
-      "sources": [
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/04/teslas-chair-just-threw-cold-water-on-a-tesla-spacex-merger-by-christmas/"
-        },
-        {
-          "name": "CEO Economy",
-          "url": "https://ceoeconomy.com/article/spacex-shares-sink-below-ipo-price-as-tesla-chair-says-no-merger-deal"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Doubt about the timing of a deal that reportedly carries a premium for Tesla holders; the share fell about 3% on Friday."
-        },
-        {
-          "company": "spacex",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "The share slipped below its IPO price on Friday amid deal uncertainty and a wider tech sell-off."
-        }
-      ]
-    },
-    {
-      "id": "e11",
-      "date": "2026-12-04",
-      "people": [
-        "fouquet",
-        "trump"
-      ],
-      "title": "Dutch government rejects US concessions on ASML export bill as it moves toward the defence bill",
-      "where": "",
-      "summary": "Bloomberg reports that the Dutch trade minister rejected concessions offered by US lawmakers on the MATCH Act and wants the bill dropped, after the Dutch parliament wrote to Congress opposing it. Reports also say the Senate Banking chair has cleared the bill, with two other chip export measures, for attachment to the annual defence bill; it is not yet law. The bill would restrict sales and servicing of older ASML machines in China, and J.P. Morgan estimates it could leave 2028 revenue about 10% below earlier forecasts. ASML shares fell 3.3% on Friday in a wider tech sell-off.",
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act"
-        },
-        {
-          "name": "Techzine",
-          "url": "https://www.techzine.eu/news/privacy-compliance/146272/dutch-send-letter-to-u-s-to-keep-asmls-exports-to-china-alive/"
-        },
-        {
-          "name": "boerse-global.de",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-s-restructuring-retreat-meets-a-dutch-pushback-on-washington-s-chip-curbs/70648940"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "The bill is closer to a vote and would hit China sales and servicing, cushioned by an order book that is full through 2028."
-        }
-      ]
-    },
-    {
-      "id": "e15",
-      "date": "2026-12-04",
-      "people": [
-        "warsh"
-      ],
-      "title": "US loses 6,000 jobs in November; quarter-point Fed rise on 9 December still expected",
-      "where": "Washington, DC",
-      "summary": "Payrolls fell by 6,000 in November against forecasts of a gain, earlier months were revised down by 78,000, and the unemployment rate edged down to 4.0%. With inflation well above target, economists still expect the Fed to lift its 3.75% to 4.00% range by a quarter point on 9 December; Reuters reported on Monday that futures fully price a rise this week and imply about 89 basis points of tightening by July, with the 10-year Treasury yield near 5.04%. The Nasdaq Composite fell 1.5% on Monday ahead of the decision. Chair Kevin Warsh has given no forward guidance, and officials are in the pre-meeting blackout.",
-      "sources": [
-        {
-          "name": "Global Finance",
-          "url": "https://gfmag.com/news/weak-jobs-report-unlikely-to-derail-fed-rate-hike/"
-        },
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
-        },
-        {
-          "name": "RTÉ (Reuters)",
-          "url": "https://www.rte.ie/news/business/2026/1207/1601930-markets-asia-nvidia/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Higher rates lower the value of future profits; the weak jobs data makes a half-point move, which would be strong, less likely."
-        },
-        {
-          "company": "usbanks",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Higher rates help lending margins; a quarter point is already priced in."
-        }
-      ]
-    },
-    {
       "id": "e58",
       "date": "2026-12-10",
       "people": [
@@ -3685,22 +3866,8 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-18",
-      "what": "Bundesrat's last sitting of the year: the agenda includes the renewable energy law reform, which the lead committees recommend letting pass with an accompanying resolution, a one-year cut in electricity tax to the EU minimum from 1 January, and a fuel price cap on which the committees are split (Bundesrat preview). Merz has asked the states to approve the government's energy laws",
-      "people": [
-        "merz"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "what": "Goldman Sachs's waiver of Musk's SpaceX lock-up takes effect, allowing him to start giving shares to children's Trump Accounts (Reuters reported the waiver starts on Friday)",
-      "people": [
-        "musk"
-      ]
-    },
-    {
       "date": "2026-12-20",
-      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time and further attempts are possible on 21 and 22 December, after which a pause until early January is possible. The US aviation regulator's licence for the flight was made public on 15 December (reported)",
+      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time and further attempts are possible on 21 and 22 December, after which SpaceX plans to pause until 4 January (reported on 17 December; subject to weather, readiness and regulatory clearance)",
       "people": [
         "musk"
       ],
@@ -3727,6 +3894,40 @@
       }
     },
     {
+      "date": "2026-12-21",
+      "what": "House votes, expected at about 4 p.m. Washington time, on the MATCH Act, the Chip Security Act, the AI OVERWATCH Act and two further export-control bills under suspension of the rules, which needs two-thirds of those voting (House majority leader's schedule, reported); the Senate would still have to pass them before 3 January",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "asml",
+          "nvda",
+          "amd"
+        ],
+        "note": "Passage by two-thirds would revive limits on chip equipment and AI chip sales to China and weigh on the shares, more so if the Senate signals it will act quickly; a failed vote or no Senate path would largely end the risk for this year."
+      },
+      "alerted": "2026-12-19"
+    },
+    {
+      "date": "2026-12-21",
+      "what": "Day on which a Senate sponsor hopes Trump will sign the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for at least 15 years (a hope stated by the sponsor; not confirmed by the White House)",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "tsla"
+        ],
+        "note": "Signing is expected and largely confirms an existing rule; a Chinese countermeasure against US carmakers would matter more."
+      }
+    },
+    {
       "date": "2026-12-22",
       "what": "Day on which Musk says the US Treasury will most likely distribute his donated SpaceX shares to children's Trump Accounts (his statement on X, reported by Reuters; not confirmed by the Treasury)",
       "people": [
@@ -3750,7 +3951,7 @@
     },
     {
       "date": "2026-12-30",
-      "what": "Christian Dior shareholders vote on the merger with the Arnault family holding company Agache, which would hold 49.76% of LVMH's capital and 65.55% of its votes (date reported by Reuters)",
+      "what": "Christian Dior shareholders vote on the merger with the Arnault family holding company Agache, which would hold 49.76% of LVMH's capital and 65.55% of its votes (date reported by Reuters; the company says the meetings are at the end of December). The French regulator has exempted the family from a mandatory bid, and a cash offer for the remaining Christian Dior shares is to be filed in early 2027",
       "people": [
         "arnault"
       ]
@@ -3770,8 +3971,15 @@
       }
     },
     {
+      "date": "2027-01-01",
+      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued, and the US ambassador said on 17 December it could be delayed if trade talks progress",
+      "people": [
+        "trump"
+      ]
+    },
+    {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; the defence policy bill and its chip export measures lapse if not enacted by then (current defence authorisations expire on 31 December). The House rejected the bill for a third time on 16 December, by 205 to 216; the Senate is the remaining route, and senior Democrats say the bill may have to restart in the new Congress, which their party will control",
+      "what": "The current US Congress ends; the defence policy bill and the chip export measures lapse if not enacted by then. The House rejected the defence bill three times in December and has scheduled separate votes on the chip bills for 21 December; the Senate would still have to pass them, and senior Democrats say the defence bill may have to restart in the new Congress, which their party will control",
       "people": [
         "trump",
         "fouquet",
@@ -3783,7 +3991,7 @@
           "asml",
           "nvda"
         ],
-        "note": "After three failed House votes the measures look unlikely to pass before this date; a Senate move that revives the bill with the export measures intact would matter more, as would early signs of what the new Congress keeps."
+        "note": "Enactment before this date still looks unlikely, with a prediction market at 27% on 18 December; a two-thirds House vote on 21 December followed by quick Senate action would make this matter more."
       }
     },
     {
@@ -3895,7 +4103,7 @@
     },
     {
       "date": "2027-01-21",
-      "what": "TSMC fourth-quarter results (date listed by earnings calendar sites; not confirmed by TSMC in the sources seen)",
+      "what": "TSMC fourth-quarter results (date expected by earnings calendar sites from past practice; TSMC has not confirmed it, and one site estimates 14 January instead)",
       "people": [
         "huang"
       ],
@@ -3917,6 +4125,20 @@
       ]
     },
     {
+      "date": "2027-01-25",
+      "what": "LVMH 2026 annual results (date estimated by MarketScreener's company calendar; not confirmed by LVMH)",
+      "people": [
+        "arnault"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "lvmh"
+        ],
+        "note": "After three broker downgrades and a multi-year share price low, fourth-quarter sales in fashion and leather goods and comments on US and Chinese demand decide the size; a clear miss would enlarge it."
+      }
+    },
+    {
       "date": "2027-01-26",
       "what": "Federal Reserve policy meeting, 26 and 27 January, with the decision on 27 January",
       "people": [
@@ -3928,12 +4150,12 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Prediction markets put the odds of another quarter-point rise at about 82% on 17 December (Polymarket, reported), and Fed officials have pointed to further tightening while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
+        "note": "Futures priced about an 85% chance of another quarter-point rise as of 17 December (CME FedWatch, reported), and New York Fed President Williams said on 18 December that he favours somewhat higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
       }
     },
     {
       "date": "2027-01-27",
-      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 18 December; not confirmed against ASML's own calendar)",
+      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 19 December; not confirmed against ASML's own calendar)",
       "people": [
         "fouquet"
       ],
@@ -3957,6 +4179,20 @@
           "tsla"
         ],
         "note": "Margins, the outlook for robotaxi and assisted-driving revenue in Europe and any comment on SpaceX after the failed merger talks decide the size; a clear miss or cut to spending plans would enlarge it."
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "what": "Microsoft fiscal second-quarter results (date estimated by earnings calendar sites from past practice; not confirmed by Microsoft)",
+      "people": [
+        "altman"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "msft"
+        ],
+        "note": "Azure growth against the company's 49% to 50% target and what Microsoft says about revenue from OpenAI decide the size; signs that slower OpenAI sales are reaching Azure would enlarge it."
       }
     },
     {
