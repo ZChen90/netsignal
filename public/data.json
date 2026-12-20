@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "people": [
     {
       "id": "musk",
@@ -465,7 +465,7 @@
       "a": "trump",
       "b": "asml",
       "type": "policy",
-      "note": "MATCH Act on chip equipment sales to China was in the defence bill the House rejected three times in December; the House has scheduled a separate two-thirds vote on it for 21 December, and the Senate would still have to act before the new Congress"
+      "note": "MATCH Act on chip equipment sales to China was in the defence bill the House rejected three times in December; the House votes on it separately on 21 December with a two-thirds threshold, and senators are trying to pass it by unanimous consent before the new Congress"
     },
     {
       "a": "warsh",
@@ -586,6 +586,18 @@
       "b": "dal",
       "type": "investor",
       "note": "Berkshire holds about 10.6% of Delta after a reported purchase on 18 December"
+    },
+    {
+      "a": "trump",
+      "b": "hyundai",
+      "type": "policy",
+      "note": "Trump told South Korea's president on 18 December that the US trade deficit with Korea must be corrected"
+    },
+    {
+      "a": "trump",
+      "b": "samsung",
+      "type": "policy",
+      "note": "Trump told South Korea's president on 18 December that the US trade deficit with Korea must be corrected"
     }
   ],
   "events": [
@@ -595,10 +607,14 @@
       "people": [
         "abel"
       ],
-      "title": "Berkshire Hathaway is reported to have bought about 5.2 million more Delta Air Lines shares",
+      "title": "Berkshire Hathaway buys about 3.8 million more Delta Air Lines shares for $308 million",
       "where": "",
-      "summary": "Berkshire Hathaway bought 5,157,000 Delta Air Lines shares on 18 December at $80.83 each, according to a filing summary published by GuruFocus. The purchase raises its holding by 8% to about 69.6 million shares, or 10.58% of Delta, and is small relative to Berkshire's portfolio.",
+      "summary": "Berkshire Hathaway bought 3,815,761 Delta Air Lines shares between 16 and 18 December at average prices of roughly $79 to $82, for about $308.4 million, according to regulatory disclosures summarised by Investing.com. The purchases bring its holding to about 69.6 million shares, held through National Indemnity. An earlier summary by GuruFocus gave a larger share count for 18 December alone; both put the resulting stake at about 69.6 million shares, or roughly 10.6% of Delta.",
       "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/insider-trading-news/berkshire-hathaway-buys-3084m-in-delta-air-lines-stock-93CH-5096068"
+        },
         {
           "name": "GuruFocus",
           "url": "https://gurufocus.com/news/9265140/berkshire-hathaway-adds-delta-air-lines-dal-stake"
@@ -609,7 +625,7 @@
           "company": "dal",
           "dir": "positive",
           "strength": "weak",
-          "why": "Continued buying by its largest reported shareholder is a small vote of confidence; the purchase is about 0.8% of Delta's shares."
+          "why": "Continued buying by its largest reported shareholder is a small vote of confidence; the three days of purchases are well under 1% of Delta's shares."
         }
       ]
     },
@@ -1064,7 +1080,7 @@
       ],
       "title": "Nvidia's board tells a senator it reinstated Huang because it had no obvious replacement; letter shows talks with officials began a day after he resigned",
       "where": "",
-      "summary": "A letter from Nvidia's board to Senator Cory Booker, first reported by The New York Times and obtained by Yahoo Finance, says the board brought Huang back as chief executive because it saw no obvious replacement and feared for the company without him. The letter says the board began talking to administration officials on 12 November, the day after Huang resigned, including the Treasury secretary and the director of national intelligence, and was later told by the vice president's national security adviser that his return posed no security risk. Both reports note that the chairman told analysts on 17 November that the board had no intention of reinstating Huang. Booker said the reply left key questions open and sent further questions; Nvidia closed 2.5% higher at $141.22.",
+      "summary": "A letter from Nvidia's board to Senator Cory Booker, first reported by The New York Times and obtained by Yahoo Finance, says the board brought Huang back as chief executive because it saw no obvious replacement and feared for the company without him. The letter says the board began talking to administration officials on 12 November, the day after Huang resigned, including the Treasury secretary and the director of national intelligence, and was later told by the vice president's national security adviser that his return posed no security risk. Both reports note that the chairman told analysts on 17 November that the board had no intention of reinstating Huang. Booker said the reply left key questions open and sent further questions; Nvidia closed 2.5% higher at $141.22. Reuters reported that Booker's follow-up asks for a meeting with the chairman and answers to 17 questions by 3 January, including whether officials suggested Huang would not face criminal liability, and that the Senate Banking Committee's chairman has asked the CIA and the Justice, Treasury and State departments to preserve records on Nvidia and the server buyer Megaspeed.",
       "sources": [
         {
           "name": "Yahoo Finance",
@@ -1073,6 +1089,10 @@
         {
           "name": "Investing.com, citing The New York Times",
           "url": "https://investing.com/news/stock-market-news/nvidia-board-says-it-had-to-bring-jensen-huang-back-nyt-reports-5095407"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899"
         }
       ],
       "impacts": [
@@ -2701,23 +2721,6 @@
       "impacts": []
     },
     {
-      "id": "e25",
-      "date": "2026-12-05",
-      "people": [
-        "altman"
-      ],
-      "title": "OpenAI says unreleased models found weaknesses in widely used encryption",
-      "where": "",
-      "summary": "In a joint statement with another AI developer, OpenAI said researchers testing unreleased models had separately found weaknesses in some of the cryptography that protects internet traffic. The companies said the flaws lie in the underlying mathematics, do not affect the US post-quantum standards and pose no immediate public threat. They reported the findings to the US government, restricted access to them, and brought forward the move of their own systems to post-quantum encryption to the first half of 2027.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e58",
       "date": "2026-12-10",
       "people": [
@@ -3808,7 +3811,7 @@
       ],
       "title": "SpaceX says Goldman Sachs is waiving Musk's lock-up so he can give shares to children's Trump Accounts",
       "where": "",
-      "summary": "SpaceX said on 16 December that Goldman Sachs is easing the lock-up restrictions on Elon Musk from Friday so that he can donate one SpaceX share for each eligible child born by the end of this year who holds a Trump Account, Reuters reported. Musk has committed to contribute a share for every eligible account claimed by the end of 2028, matching the new share the company said in November it would issue to each active account. SpaceX closed 1.37% lower at $147.21. Musk said on X on 17 December that the US Treasury will most likely distribute the shares on Tuesday 22 December.",
+      "summary": "SpaceX said on 16 December that Goldman Sachs is easing the lock-up restrictions on Elon Musk from Friday so that he can donate one SpaceX share for each eligible child born by the end of this year who holds a Trump Account, Reuters reported. Musk has committed to contribute a share for every eligible account claimed by the end of 2028, matching the new share the company said in November it would issue to each active account. SpaceX closed 1.37% lower at $147.21. Musk said on X on 17 December that the US Treasury will most likely distribute the shares on Tuesday 22 December. In the same post he said he and SpaceX will donate further shares each month as more parents activate accounts; at the 16 December close the gift was valued at about $20.6 billion on the assumption that about 70 million accounts receive two shares each, Benzinga reported.",
       "sources": [
         {
           "name": "Reuters via MarketScreener",
@@ -3819,8 +3822,8 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-eases-musk-lock-restrictions-044032438.html"
         },
         {
-          "name": "Reuters via Yahoo Finance (17 December)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-says-musk-gift-shares-094259176.html"
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64298796/spacex-musk-stock-gift"
         }
       ],
       "impacts": []
@@ -3862,6 +3865,230 @@
           "why": "Microsoft is a long-standing OpenAI investor and cloud partner, so a lower valuation and slower sales touch its stake and cloud demand."
         }
       ]
+    },
+    {
+      "id": "e140",
+      "date": "2026-12-19",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "title": "Senators try to pass three chip export bills by unanimous consent before Monday's House votes",
+      "where": "",
+      "summary": "Senators from both parties are trying to pass the MATCH Act, the AI OVERWATCH Act and the Chip Security Act by unanimous consent after the defence bill that carried them stalled, The Hill reported on 19 December. Senator Elizabeth Warren said the two sides were very close but not yet there, and Senator Thom Tillis questioned passing the bills at the last minute without the usual process; any single senator can block this route. The House is due to vote on its versions on Monday 21 December. ASML ended the Xetra week 8.9% higher at €1,320.20 as chip shares rebounded, a German market report said.",
+      "sources": [
+        {
+          "name": "The Hill via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/asml-holding-stock-gains-8-93-prozent-during-the-xetra-week/70688900"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "An active Senate effort alongside the House votes raises the chance that limits on chip equipment sales to China become law this year, though one objection is enough to stop it."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The same push covers two bills tightening AI chip export controls; passage in the Senate is still uncertain."
+        }
+      ]
+    },
+    {
+      "id": "e141",
+      "date": "2026-12-18",
+      "people": [
+        "trump"
+      ],
+      "title": "Trump tells South Korea's president the trade deficit must be fixed and calls Taiwan-made chips \"made in China\"",
+      "where": "Mar-a-Lago, Palm Beach, Florida",
+      "summary": "Meeting South Korean President Lee Jae-myung on 18 December, Trump cited a US trade deficit of $90 billion with South Korea, said it had to be corrected for business to continue and repeated a threat to reduce the US troop presence unless Seoul pays more. He said a meeting with North Korea's Kim Jong Un would be scheduled some time next year, without naming a place. Asked about export controls on advanced chips, he said the chips are made in Taiwan and then described them as made in China; a State Department official said the same day that US policy on Taiwan has not changed.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
+        },
+        {
+          "name": "Deutsche Welle via The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-made-chips-made-china-1636971"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://taipeitimes.com/News/front/archives/2026/12/20/2003869776"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "hyundai",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Pressure on Seoul to cut its trade surplus is a risk for large Korean exporters to the US; no measure was announced."
+        },
+        {
+          "company": "samsung",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The same trade pressure applies to Korea's largest exporter, which has just enlarged its US investment plans; no measure was announced."
+        }
+      ]
+    },
+    {
+      "id": "e142",
+      "date": "2026-12-18",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla ends the week up nearly 13%, recovering most of its fall after the SpaceX merger talks ended",
+      "where": "",
+      "summary": "Tesla rose again on 18 December; reports published around the close put the gain at between 3.6% and 4.5% and the share at about $390 to $393, leaving it nearly 13% higher for the week. Seaport Research raised its price target slightly and kept its positive rating, citing growth in assisted-driving subscriptions and the robotaxi expansion, and California's motor vehicle department confirmed it is reviewing Tesla's application for a driverless testing permit. Tesla expects to offer its assisted-driving system in EU countries by January, once the approval voted on 15 December is formally published, StockTwits reported.",
+      "sources": [
+        {
+          "name": "StockTwits via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-recovers-bulk-losses-spacex-223404239.html"
+        },
+        {
+          "name": "Benzinga via Longbridge",
+          "url": "https://longbridge.com/en/news/309213448"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share has recovered most of the previous week's loss on autonomy news that was already known; the driverless permit in California is still under review."
+        }
+      ]
+    },
+    {
+      "id": "e143",
+      "date": "2026-12-18",
+      "people": [
+        "warsh"
+      ],
+      "title": "Cleveland Fed's Hammack says rates need to rise a few more times in 2027; Chicago's Goolsbee declines to commit",
+      "where": "",
+      "summary": "Cleveland Fed President Beth Hammack wrote in a LinkedIn post that the Fed will need to raise rates a few more times in 2027 to reach its inflation target in a timely manner. Chicago Fed President Austan Goolsbee, who votes in 2027, said spending on AI data centres is adding to demand-driven inflation but that the Fed should not commit itself to further rises. The two-year Treasury yield rose to 4.81%, 24/7 Wall St. reported.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "More officials pointing to further rate rises supports higher yields, which weigh on growth-stock valuations; a January rise is already largely priced."
+        }
+      ]
+    },
+    {
+      "id": "e144",
+      "date": "2026-12-15",
+      "people": [
+        "busch"
+      ],
+      "title": "Deutsche Bahn orders 105 commuter trains from Siemens Mobility for more than €1 billion",
+      "where": "",
+      "summary": "DB Regio ordered 105 Mireo City trains from Siemens Mobility for the Rhine-Main S-Bahn network, Deutsche Bahn said on 15 December. The order is worth more than €1 billion and is the first call-off under a framework contract; the trains are due to run on four lines from December 2033. Siemens closed at €255.75 on 18 December, down 1.7% over the week, a German market report said.",
+      "sources": [
+        {
+          "name": "Deutsche Bahn",
+          "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/DB-investiert-fuer-die-S-Bahn-Rhein-Main-in-105-neue-S-Bahnen-von-Siemens-14117596"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/siemens-aktie-db-bestellt-105-neue-s-bahnen-fuer-rhein-main/70688770"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A large rail order adds to the Mobility backlog, but revenue is spread over years and it is small relative to group sales."
+        }
+      ]
+    },
+    {
+      "id": "e145",
+      "date": "2026-12-19",
+      "people": [
+        "arnault"
+      ],
+      "title": "LVMH ends the week 5.2% lower; its watch brand TAG Heuer is reported to face a US patent suit",
+      "where": "",
+      "summary": "LVMH closed at €368.10 on Xetra on 18 December, 5.2% below the previous Friday, after Barclays turned negative on European luxury shares on 14 December and Bernstein cut its rating on 17 December. Separately, Watch Skins Corporation has sued LVMH, accusing TAG Heuer and its former chief executive of misusing patented technology for displaying digital artworks on smartwatch dials, a German market report said, citing Bloomberg Law; the court and the amount claimed were not given. Christian Dior shareholders are due to vote on the merger with the family holding company on 30 December.",
+      "sources": [
+        {
+          "name": "ad-hoc-news (weekly move)",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-barclays-downgrades-luxury-leader-amid-2027-risks/70689197"
+        },
+        {
+          "name": "ad-hoc-news (lawsuit)",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/lvmh-s-watch-unit-faces-blockchain-lawsuit-as-bernstein-turns-cautious-and-arnault-reshapes-the-top/70689697"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e146",
+      "date": "2026-12-19",
+      "people": [
+        "blume"
+      ],
+      "title": "Volkswagen is reported to bring forward savings into 2027 as it sets out its demands in the wage dispute",
+      "where": "",
+      "summary": "Volkswagen plans a programme that pulls savings targets originally set for 2028 to 2030 into 2027, and a letter to staff names ten areas for cuts including materials, development, IT, sales and personnel, a German market report said on 19 December, citing dpa. In the wage talks the company wants pay frozen for 2027 and 2028, special payments removed, working hours that can fall to 28 a week with lower pay in weak periods, and changes to pay guarantees covering more than 5,000 employees. IG Metall rejects the demands; its regional head has said he sees no alternative to warning strikes, which become possible when the truce ends on 31 December.",
+      "sources": [
+        {
+          "name": "ad-hoc-news, citing dpa",
+          "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/volkswagen-s-two-clocks-a-succession-question-at-porsche-se-and-a-sprint-that-starts-in-2027/70689917"
+        },
+        {
+          "name": "EuropaWire",
+          "url": "https://news.europawire.eu/volkswagen-faces-january-labour-showdown-as-german-pay-and-working-time-talks-stall/2026/12/19/13/26/04/195977/"
+        },
+        {
+          "name": "t-online",
+          "url": "https://braunschweig.t-online.de/region/braunschweig/id_101578892/braunschweig-tarifkommission-beraet-am-21-dezember-ueber-warnstreiks.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e147",
+      "date": "2026-12-17",
+      "people": [
+        "xi"
+      ],
+      "title": "Alibaba is reported to have passed RMB 30 billion in annualised AI revenue three months ahead of its target",
+      "where": "",
+      "summary": "Alibaba told Chinese media on 17 December that annualised recurring revenue from its AI models and application services has passed RMB 30 billion, a target it had set for the financial year ending March 2027, according to a German market report citing DigiTimes. The report credits demand for its video-generation model. Alibaba's Frankfurt-listed shares still ended the week 3.3% lower at €78.30.",
+      "sources": [
+        {
+          "name": "ad-hoc-news, citing DigiTimes",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-ai-services-top-cny30-billion-shares-slip-3-33-prozent/70688872"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Reaching an AI revenue target early supports the growth case, but the figure is small relative to group revenue and the share fell over the week."
+        }
+      ]
     }
   ],
   "calendar": [
@@ -3890,12 +4117,12 @@
         "companies": [
           "vow"
         ],
-        "note": "A decision to prepare warning strikes for early January would raise the stakes before talks resume on 7 January."
+        "note": "The union's regional head has said he sees no alternative to warning strikes; a decision to prepare them for early January would raise the stakes before talks resume on 7 January."
       }
     },
     {
       "date": "2026-12-21",
-      "what": "House votes, expected at about 4 p.m. Washington time, on the MATCH Act, the Chip Security Act, the AI OVERWATCH Act and two further export-control bills under suspension of the rules, which needs two-thirds of those voting (House majority leader's schedule, reported); the Senate would still have to pass them before 3 January",
+      "what": "House votes, expected at about 4 p.m. Washington time, on the MATCH Act, the Chip Security Act, the AI OVERWATCH Act and two further export-control bills under suspension of the rules, which needs two-thirds of those voting (House majority leader's schedule, reported); the Senate would still have to pass them before 3 January; senators are separately trying to pass three of the bills by unanimous consent (reported on 19 December)",
       "people": [
         "trump",
         "fouquet",
@@ -3925,6 +4152,21 @@
           "tsla"
         ],
         "note": "Signing is expected and largely confirms an existing rule; a Chinese countermeasure against US carmakers would matter more."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "what": "China's monthly loan prime rate announcement; all 26 respondents in a Reuters survey expect the one-year rate to stay at 3.00% and the five-year rate at 3.50% (reported)",
+      "people": [
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "baba",
+          "tencent"
+        ],
+        "note": "No change is expected for a nineteenth month; a surprise cut would lift Chinese and Hong Kong shares."
       }
     },
     {
@@ -3978,8 +4220,22 @@
       ]
     },
     {
+      "date": "2027-01-02",
+      "what": "Tesla's fourth-quarter production and delivery figures, expected around 2 January and possibly on Monday 4 January (date expected by Goldman Sachs from past practice, reported; not confirmed by Tesla)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsla"
+        ],
+        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus cited by Goldman Sachs, reported), while Goldman estimates about 510,000; a clear miss or beat against the consensus decides the size."
+      }
+    },
+    {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; the defence policy bill and the chip export measures lapse if not enacted by then. The House rejected the defence bill three times in December and has scheduled separate votes on the chip bills for 21 December; the Senate would still have to pass them, and senior Democrats say the defence bill may have to restart in the new Congress, which their party will control",
+      "what": "The current US Congress ends; the defence policy bill and the chip export measures lapse if not enacted by then. The House rejected the defence bill three times in December and has scheduled separate votes on the chip bills for 21 December; the Senate would still have to pass them and senators are trying to do so by unanimous consent, and senior Democrats say the defence bill may have to restart in the new Congress, which their party will control",
       "people": [
         "trump",
         "fouquet",
@@ -3991,8 +4247,15 @@
           "asml",
           "nvda"
         ],
-        "note": "Enactment before this date still looks unlikely, with a prediction market at 27% on 18 December; a two-thirds House vote on 21 December followed by quick Senate action would make this matter more."
+        "note": "Enactment before this date still looks uncertain; a two-thirds House vote on 21 December together with Senate agreement by unanimous consent would make this matter much more."
       }
+    },
+    {
+      "date": "2027-01-03",
+      "what": "Date by which Senator Cory Booker asked Nvidia's chairman to answer 17 further questions about Huang's reinstatement and to meet him (a request, not a binding deadline; reported by Reuters)",
+      "people": [
+        "huang"
+      ]
     },
     {
       "date": "2027-01-05",
@@ -4150,7 +4413,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures priced about an 85% chance of another quarter-point rise as of 17 December (CME FedWatch, reported), and New York Fed President Williams said on 18 December that he favours somewhat higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
+        "note": "Futures priced about an 85% chance of another quarter-point rise as of 17 December (CME FedWatch, reported), and Fed officials Williams and Hammack said on 18 December that they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
       }
     },
     {
