@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "people": [
     {
       "id": "musk",
@@ -2642,85 +2642,6 @@
       ]
     },
     {
-      "id": "e28",
-      "date": "2026-12-06",
-      "people": [
-        "huang"
-      ],
-      "title": "US attorney general says the Justice Department has no evidence Nvidia or Huang committed a crime",
-      "where": "",
-      "summary": "Attorney General Todd Blanche said in a television interview on Sunday that the Justice Department has no evidence that Nvidia or Jensen Huang broke the law, while adding that the evidence could change. He said the department has several open investigations into possible export-law violations by other companies, including the Singapore cloud firm Megaspeed, and that Nvidia is cooperating and is not a target. Lawmakers from both parties remain sceptical of Huang's Senate testimony, and Nvidia's own internal investigation continues. Market reports say an off-hours contract tracking the share rose about 5% after the remarks.",
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/doj-says-no-evidence-nvidia-235619636.html"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "Lowers the risk of criminal charges for now, but the late quarterly report, the internal investigation and the congressional inquiries are unchanged."
-        }
-      ]
-    },
-    {
-      "id": "e29",
-      "date": "2026-12-06",
-      "people": [
-        "musk",
-        "trump"
-      ],
-      "title": "Musk says first SpaceX shares could reach children's Trump Accounts within about a week",
-      "where": "",
-      "summary": "Elon Musk wrote on X on Sunday that he hopes SpaceX can distribute its first shares to Trump Accounts within a week or so and urged parents to claim their child's account. SpaceX said in November it would issue one new Class A share to each active account in December; Musk has pledged to match that from his own holding after his lock-up ends in June 2027. It is not clear how many of the nearly 70 million accounts are active; an investor involved in the programme said about three million were claimed in the past week.",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html"
-        },
-        {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/307884751"
-        },
-        {
-          "name": "TokenPost",
-          "url": "https://www.tokenpost.com/news/investing/70150"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e30",
-      "date": "2026-12-06",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman says AI is close to a turning point and that OpenAI is drafting a shared capability limit",
-      "where": "a16z podcast",
-      "summary": "In a podcast interview published on Sunday, Sam Altman said humanity is on the eve of the singularity and that advanced AI could compress centuries of scientific progress into a year, provided far more computing and data-centre capacity is built. He said OpenAI is drafting a proposal for a common cap on how far models may exceed human ability, that talks with other AI developers are under way and that he is reasonably optimistic about agreement. He did not address the reported revenue shortfall.",
-      "sources": [
-        {
-          "name": "N Globe News",
-          "url": "https://nglobenews.com/en/article/us-openai-altman-singularity-a16z-interview-2026-12-06"
-        },
-        {
-          "name": "TokenPost",
-          "url": "https://www.tokenpost.com/news/technology/70118"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e58",
       "date": "2026-12-10",
       "people": [
@@ -3868,37 +3789,47 @@
     },
     {
       "id": "e140",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "people": [
         "trump",
         "fouquet",
         "huang"
       ],
-      "title": "Senators try to pass three chip export bills by unanimous consent before Monday's House votes",
+      "title": "Senate passes a combined chip export bill unanimously and sends it to the House for a vote on Monday",
       "where": "",
-      "summary": "Senators from both parties are trying to pass the MATCH Act, the AI OVERWATCH Act and the Chip Security Act by unanimous consent after the defence bill that carried them stalled, The Hill reported on 19 December. Senator Elizabeth Warren said the two sides were very close but not yet there, and Senator Thom Tillis questioned passing the bills at the last minute without the usual process; any single senator can block this route. The House is due to vote on its versions on Monday 21 December. ASML ended the Xetra week 8.9% higher at €1,320.20 as chip shares rebounded, a German market report said.",
+      "summary": "Early on Sunday 20 December the Senate passed, without objection, a package that combines the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, after the annual defence bill that had carried them failed to advance by 56 votes to 42, short of the 60 needed. Reuters reported that the package would give Congress a say over advanced chip exports, require chips to be tracked to prevent smuggling and press allies to restrict more chipmaking equipment sales to China, including ASML's immersion DUV machines. The House is due to consider it on Monday 21 December, and the chairman of its Foreign Affairs Committee expects quick approval before it goes to Trump; the White House position was not reported. Senator Schumer said the measure was aimed at Nvidia, which did not immediately comment.",
       "sources": [
         {
-          "name": "The Hill via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
         },
         {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/asml-holding-stock-gains-8-93-prozent-during-the-xetra-week/70688900"
+          "name": "ABC News (defence bill vote)",
+          "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938"
+        },
+        {
+          "name": "Benzinga (Schumer statement)",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64327977/schumer-nvidia-china-ai-chip-export"
         }
       ],
       "impacts": [
         {
           "company": "asml",
           "dir": "negative",
-          "strength": "weak",
-          "why": "An active Senate effort alongside the House votes raises the chance that limits on chip equipment sales to China become law this year, though one objection is enough to stop it."
+          "strength": "moderate",
+          "why": "Unanimous Senate passage makes it much more likely that limits on chip equipment sales to China become law this year; the House and the president still have to act."
         },
         {
           "company": "nvda",
           "dir": "negative",
+          "strength": "moderate",
+          "why": "Two of the three measures tighten controls and tracking for AI chip exports, and the Senate hurdle that looked hardest has now been cleared."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
           "strength": "weak",
-          "why": "The same push covers two bills tightening AI chip export controls; passage in the Senate is still uncertain."
+          "why": "Tighter AI chip export rules would apply to AMD's accelerators as well, though its China exposure is smaller."
         }
       ]
     },
@@ -4089,23 +4020,108 @@
           "why": "Reaching an AI revenue target early supports the growth case, but the figure is small relative to group revenue and the share fell over the week."
         }
       ]
-    }
-  ],
-  "calendar": [
+    },
     {
+      "id": "e148",
       "date": "2026-12-20",
-      "what": "SpaceX's target date for Starship flight 16 from Starbase, Texas, with a first attempt to catch both the booster and the ship; the 75-minute window opens at 15:00 Central time and further attempts are possible on 21 and 22 December, after which SpaceX plans to pause until 4 January (reported on 17 December; subject to weather, readiness and regulatory clearance)",
+      "people": [
+        "huang"
+      ],
+      "title": "Singapore appoints an inspector with statutory powers to examine Megaspeed and connected companies",
+      "where": "",
+      "summary": "Singapore's home affairs minister said in a CBS interview broadcast on 20 December that the government is appointing an inspector with full powers to examine the records of Megaspeed, the Singapore-based cloud company that US officials accuse of diverting Nvidia chips to China, and possibly of other firms. He said Singapore would change its laws where necessary to protect US chips. The review runs alongside a criminal inquiry opened in 2025; Megaspeed denies involvement in smuggling. Nvidia's chief executive has said the company did not sell restricted chips to any customer it believed was diverting them.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/singapore-nvidia-us-chips-60-minutes"
+        },
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/singapore-opens-new-probe-into-megaspeed-with-wider-legal-powers"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A second, wider inquiry in Singapore could bring out more about how Nvidia chips reached China, adding to investigations the company has already disclosed."
+        }
+      ]
+    },
+    {
+      "id": "e149",
+      "date": "2026-12-20",
       "people": [
         "musk"
       ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "spacex"
-        ],
-        "note": "A successful double catch would support the case for full reuse and lower launch costs; a failure or a slip into January would have a small opposite effect."
-      }
+      "title": "SpaceX calls off Starship flight 16 over a ground propellant leak and targets Monday",
+      "where": "",
+      "summary": "SpaceX postponed Sunday's launch of Starship's sixteenth flight from Starbase, Texas; its webcast attributed the delay to a leak in the ground system that loads propellant. The company said it expected to finish repairs quickly and is aiming for Monday 21 December, in a 75-minute window opening at 3 p.m. Central time, with Tuesday as a backup. Musk said moving the date was prudent, citing weather, launch pad issues and ships too close to the flight path. The flight is meant to catch both the booster and the ship with the launch tower for the first time.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        }
+      ],
+      "impacts": []
     },
+    {
+      "id": "e150",
+      "date": "2026-12-20",
+      "people": [
+        "altman",
+        "huang"
+      ],
+      "title": "Lenders are reported to demand shorter and stricter loan terms from OpenAI",
+      "where": "",
+      "summary": "The Financial Times reported on 20 December, according to SiliconANGLE, that lenders financing OpenAI's computing build-out are asking for tougher terms: some want three-year loans rather than the usual five, and private capital firms want full repayment by the time equipment leases end. Lenders are also weighing how fast AI chips lose value and may ask Nvidia for additional credit backing on future loans to cloud providers that serve OpenAI, a person familiar with the matter was cited as saying. The report adds that the company's $20 billion equity round is still not finalised. OpenAI's response was not reported.",
+      "sources": [
+        {
+          "name": "SiliconANGLE, citing the Financial Times",
+          "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Stricter lending to a leading buyer could slow chip purchases, and the report says lenders may want Nvidia itself to back some loans; financing doubts are already known to markets."
+        }
+      ]
+    },
+    {
+      "id": "e151",
+      "date": "2026-12-21",
+      "people": [
+        "xi"
+      ],
+      "title": "China keeps loan prime rates unchanged for a 19th month; Hong Kong technology shares lead gains at midday",
+      "where": "",
+      "summary": "China left the one-year loan prime rate at 3.00% and the five-year rate at 3.50% on Monday, as all 26 participants in a Reuters survey had expected. By midday the Hang Seng was up 0.9% at 22,201 and its technology index up 2.9%, with Alibaba 4.2% higher and Tencent 2.4% higher; the local report attributed the rise to technology shares without giving a further cause. Elsewhere in Asia, Taiwan's main index was up about 3% and TSMC about 3.5% in morning trade, which a market summary linked to Friday's rally on Wall Street, adding that investors largely looked past the US Senate's chip export bill.",
+      "sources": [
+        {
+          "name": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/20/china-holds-lending-benchmarks-in-december-for-19th-successive-month/"
+        },
+        {
+          "name": "The Standard",
+          "url": "https://www.thestandard.com.hk/finance/article/351936/Hong-Kong-stocks-rise-by-noon-Alibaba-up-4pc"
+        },
+        {
+          "name": "MLQ.ai, citing AFP",
+          "url": "https://mlq.ai/news/taiex-rises-3-and-nikkei-13-as-malaysia-lags-on-coalition-split/"
+        }
+      ],
+      "impacts": []
+    }
+  ],
+  "calendar": [
     {
       "date": "2026-12-21",
       "what": "IG Metall's bargaining commission for Volkswagen meets at midday to decide next steps after the second round of wage talks ended without result",
@@ -4122,7 +4138,7 @@
     },
     {
       "date": "2026-12-21",
-      "what": "House votes, expected at about 4 p.m. Washington time, on the MATCH Act, the Chip Security Act, the AI OVERWATCH Act and two further export-control bills under suspension of the rules, which needs two-thirds of those voting (House majority leader's schedule, reported); the Senate would still have to pass them before 3 January; senators are separately trying to pass three of the bills by unanimous consent (reported on 19 December)",
+      "what": "House consideration of the chip export package that the Senate passed unanimously on 20 December, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act; the House schedule lists chip export bills for votes at about 4 p.m. Washington time under suspension of the rules, which needs two-thirds of those voting (reported). If the House passes the Senate text it goes to Trump for signature; if it passes different versions the two would still have to be reconciled before 3 January",
       "people": [
         "trump",
         "fouquet",
@@ -4135,13 +4151,13 @@
           "nvda",
           "amd"
         ],
-        "note": "Passage by two-thirds would revive limits on chip equipment and AI chip sales to China and weigh on the shares, more so if the Senate signals it will act quickly; a failed vote or no Senate path would largely end the risk for this year."
+        "note": "Passage of the Senate text would send limits on chip equipment and AI chip sales to China to the president and weigh on the shares; a failed vote, or passage of different wording that cannot be reconciled in time, would ease the risk for this year."
       },
       "alerted": "2026-12-19"
     },
     {
       "date": "2026-12-21",
-      "what": "Day on which a Senate sponsor hopes Trump will sign the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for at least 15 years (a hope stated by the sponsor; not confirmed by the White House)",
+      "what": "Earliest day on which a Senate sponsor expects Trump to sign the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for at least 15 years (the sponsor's expectation, reported; as of 20 December the bill had not yet been formally sent to the White House, which has not commented)",
       "people": [
         "trump",
         "xi"
@@ -4156,17 +4172,16 @@
     },
     {
       "date": "2026-12-21",
-      "what": "China's monthly loan prime rate announcement; all 26 respondents in a Reuters survey expect the one-year rate to stay at 3.00% and the five-year rate at 3.50% (reported)",
+      "what": "SpaceX's new target for Starship flight 16 from Starbase, Texas, after the 20 December attempt was called off over a ground propellant leak; the 75-minute window opens at 15:00 Central time, with 22 December as a backup (stated by SpaceX, reported; subject to repairs and weather). The flight is to attempt a first catch of both the booster and the ship",
       "people": [
-        "xi"
+        "musk"
       ],
       "expect": {
         "strength": "weak",
         "companies": [
-          "baba",
-          "tencent"
+          "spacex"
         ],
-        "note": "No change is expected for a nineteenth month; a surprise cut would lift Chinese and Hong Kong shares."
+        "note": "A successful double catch would support the case for full reuse and lower launch costs; a failure or a slip into January would have a small opposite effect."
       }
     },
     {
@@ -4183,6 +4198,22 @@
       "people": [
         "huang"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "what": "US personal consumption expenditures price index, third estimate of third-quarter GDP and durable goods orders, 14:30 CET (date from a German market calendar, reported); the last major US data before the Federal Reserve meets on 26 and 27 January. US markets close early on 24 December and are shut on 25 December",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "Inflation above forecasts would firm up expectations of a further rate rise in January and weigh on growth shares; a soft reading would ease them."
+      },
+      "alerted": "2026-12-21"
     },
     {
       "date": "2026-12-29",
@@ -4235,19 +4266,20 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; the defence policy bill and the chip export measures lapse if not enacted by then. The House rejected the defence bill three times in December and has scheduled separate votes on the chip bills for 21 December; the Senate would still have to pass them and senators are trying to do so by unanimous consent, and senior Democrats say the defence bill may have to restart in the new Congress, which their party will control",
+      "what": "The current US Congress ends; bills not enacted by then lapse. The Senate passed a combined chip export package unanimously on 20 December and the House is due to consider it on 21 December, after which it would need the president's signature. The defence policy bill failed in the Senate by 56 votes to 42 on 20 December and is expected to be rewritten in the new Congress (reported)",
       "people": [
         "trump",
         "fouquet",
         "huang"
       ],
       "expect": {
-        "strength": "weak",
+        "strength": "moderate",
         "companies": [
           "asml",
-          "nvda"
+          "nvda",
+          "amd"
         ],
-        "note": "Enactment before this date still looks uncertain; a two-thirds House vote on 21 December together with Senate agreement by unanimous consent would make this matter much more."
+        "note": "The effect is larger if the House passes the Senate text and Trump signs it before this date; it fades if the House changes the wording or the president does not sign."
       }
     },
     {
@@ -4322,6 +4354,13 @@
         ],
         "note": "Monthly revenue rarely moves shares much; a sharp slowdown from November's 64% growth would matter more given doubts about AI spending."
       }
+    },
+    {
+      "date": "2027-01-08",
+      "what": "CDU federal board retreat in Osnabrück, 8 and 9 January, where Merz has said the party will reaffirm that it does not cooperate with the AfD (reported)",
+      "people": [
+        "merz"
+      ]
     },
     {
       "date": "2027-01-10",
