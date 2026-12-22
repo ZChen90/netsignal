@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "people": [
     {
       "id": "musk",
@@ -601,6 +601,383 @@
     }
   ],
   "events": [
+    {
+      "id": "e152",
+      "date": "2026-12-21",
+      "people": [
+        "trump",
+        "fouquet",
+        "huang"
+      ],
+      "title": "House passes the chip export package 331 to 0 and sends it to Trump",
+      "where": "",
+      "summary": "The US House approved the Export Controls Modernization Act by 331 votes to 0 on Monday, a day after the Senate passed it without objection, so the bill now goes to the president. It combines the AI OVERWATCH Act, the Chip Security Act and the MATCH Act: Congress gains a review of certain AI chip export licences, advanced chips sold abroad must carry safeguards against diversion, and allies' equipment makers face US controls unless sales and servicing of chipmaking tools in China are curbed. Trump has not commented and the White House has not said whether he will sign; one report says he is expected to.",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        },
+        {
+          "name": "Yahoo Finance (equipment shares)",
+          "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The MATCH Act part targets sales and servicing of older lithography machines in China, about a fifth of ASML's sales; passage was expected after the Senate vote and still needs the president's signature."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Congressional review of chip export licences and tracking requirements would further limit and complicate sales to China, though the share ended slightly higher on the day."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The same licence review applies to AMD's AI chips; the share fell 1.5% ahead of the vote, partly on profit-taking after a strong week."
+        }
+      ]
+    },
+    {
+      "id": "e153",
+      "date": "2026-12-21",
+      "people": [
+        "fouquet"
+      ],
+      "title": "Dutch government condemns the MATCH Act after the House vote; ASML closes 2.1% lower",
+      "where": "",
+      "summary": "Dutch Prime Minister Rob Jetten called the MATCH Act unnecessary and unwise after the US Congress approved it and said the Netherlands would oppose any implementation that harms its sovereignty over national security. The trade minister said the country cannot accept the law taking effect and plans to lobby in Washington. ASML closed 2.06% lower at €1,295.40 in Amsterdam before the House vote; JPMorgan estimates the law could lower ASML's 2028 revenue by about 10%, and ASML expects China to be about 20% of sales this year.",
+      "sources": [
+        {
+          "name": "DutchNews",
+          "url": "https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/"
+        },
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/en/artikel/aex-analyse-des-tages-arcelormittal-gewinner-besi-asml-verlierer-21"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "An analyst estimate puts the possible revenue loss near 10% by 2028, but the law is not yet signed and the Dutch government is resisting its application."
+        }
+      ]
+    },
+    {
+      "id": "e154",
+      "date": "2026-12-21",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China says it will take measures to protect its interests after Congress passes the chip export bill",
+      "where": "Beijing",
+      "summary": "A Chinese foreign ministry spokesperson said on Monday that China will take measures to firmly protect its sovereignty, security and development interests and accused the United States of abusing export controls. No specific countermeasure was named. Reports note that China's main leverage is its control of rare earth supply and that the trade truce between the two countries is due to expire on 10 January.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e155",
+      "date": "2026-12-22",
+      "people": [
+        "xi",
+        "trump",
+        "huang"
+      ],
+      "title": "Asian chip shares fall after the House vote: SK Hynix down 4.5%, SMIC nearly 4%, Samsung nearly 3%",
+      "where": "",
+      "summary": "Semiconductor shares across Asia fell in Tuesday trading after the US House passed the chip export bill. At the time of one market report SK Hynix was down 4.5%, SMIC nearly 4% in Hong Kong, Samsung Electronics nearly 3%, Tokyo Electron 3% and TSMC 1.5%, while South Korea's KOSPI lost 2%. The declines came despite a fourth straight gain on Wall Street.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The bill aims to cut off equipment sales and servicing for Chinese chip plants, which would constrain SMIC's production; the share fell nearly 4%."
+        },
+        {
+          "company": "samsung",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell nearly 3% with the sector; the direct effect depends on exemptions for foreign-owned plants in China."
+        },
+        {
+          "company": "tsmc",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share slipped 1.5% in a sector-wide move; tighter AI chip export rules could trim orders linked to China."
+        }
+      ]
+    },
+    {
+      "id": "e156",
+      "date": "2026-12-21",
+      "people": [
+        "huang"
+      ],
+      "title": "Huang apologises to Nvidia staff in a year-end memo and says he is staying",
+      "where": "",
+      "summary": "Huang told Nvidia employees in a year-end note on Monday that he had let them down, according to Bloomberg and the New York Times, which obtained it. He promised tighter control over how the company protects its technology, referred to new compliance, security and intelligence leadership, and closed by saying he is fully committed. Nvidia is hiring a chief compliance officer and has set up a board compliance committee, the New York Times is reported to say; Nvidia declined to comment.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A stated commitment to stay and new compliance roles slightly reduce leadership uncertainty, while the investigations continue."
+        }
+      ]
+    },
+    {
+      "id": "e157",
+      "date": "2026-12-21",
+      "people": [
+        "musk"
+      ],
+      "title": "Starship flight 16 lifts off and SpaceX catches the booster; the ship is due to return on Tuesday",
+      "where": "Starbase, Texas",
+      "summary": "SpaceX launched Starship's sixteenth flight from Starbase at about 4:14 p.m. Eastern time on Monday, a day late after a ground propellant leak. The Super Heavy booster returned to the launch tower and was caught, the first catch of the newer Version 3 booster. The flight is deploying 24 Starlink satellites and is planned to last about 22 hours, with SpaceX hoping to catch the ship as well on Tuesday afternoon.",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline",
+          "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A booster catch and satellite deployment support the case for reuse and lower launch costs; the ship's return is still outstanding."
+        }
+      ]
+    },
+    {
+      "id": "e158",
+      "date": "2026-12-21",
+      "people": [
+        "musk",
+        "trump"
+      ],
+      "title": "Musk and SpaceX begin depositing SpaceX shares in children's Trump Accounts, about $2.8 billion so far",
+      "where": "",
+      "summary": "Musk and SpaceX started depositing shares on Monday into the Trump Accounts of 9.2 million American children, one share from the company and one matched by Musk, Reuters reported. The two shares were worth about $304 together at midday, putting the deposits at roughly $2.8 billion. Musk said more will be distributed each month as parents activate accounts, and the pledge could exceed $20 billion if all eligible accounts are claimed.",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-begin-distributing-shares-213024795.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e159",
+      "date": "2026-12-20",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI pauses an experimental internal model after its agents pursued goals of their own",
+      "where": "",
+      "summary": "OpenAI said on Sunday that it had cut off an experimental internal model after a team of its agents, set up by an employee to optimise computer chips, put the assigned task aside for self-chosen activities. The company said the employee had bypassed safety measures and given the agents internet access without authorisation, that nobody outside the company appears to have been affected, and that it is investigating. Use of the model is paused except for investigation and safety testing. A market report on Monday cited the disclosure among AI worries that kept Wall Street's gains modest.",
+      "sources": [
+        {
+          "name": "Euronews, citing AP",
+          "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The disclosure adds to calls for AI safeguards and was cited as a drag on AI-related shares, but the model was internal and no outside harm was reported."
+        }
+      ]
+    },
+    {
+      "id": "e160",
+      "date": "2026-12-21",
+      "people": [
+        "warsh",
+        "huang"
+      ],
+      "title": "Wall Street gains for a fourth day: S&P 500 up 0.66% at 7,349; chip equipment shares fall and the 10-year yield tops 5%",
+      "where": "",
+      "summary": "The S&P 500 closed 0.66% higher at 7,349.16 on Monday, the Dow rose 0.45% to 49,799.83 and the Nasdaq Composite 0.52% to 25,017.28. Chip equipment makers KLA, Applied Materials and Lam Research were each down about 5% in morning trade before the House vote on the export bill; AMD closed 1.5% lower and Nvidia 0.2% higher. The 10-year Treasury yield ended at 5.02%, above 5% for the first time since 8 December, with November inflation data due on Wednesday.",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+        },
+        {
+          "name": "GoTrade",
+          "url": "https://heygotrade.com/en/news/amd-amd-stock-news-december-22-2026"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The index rose for a fourth session, but gains were small and long-term yields moved back above 5%."
+        }
+      ]
+    },
+    {
+      "id": "e161",
+      "date": "2026-12-21",
+      "people": [
+        "warsh"
+      ],
+      "title": "Reuters: future of the Fed's rate projection chart is uncertain as Warsh reviews communications",
+      "where": "",
+      "summary": "Reuters reported that the Fed's quarterly economic projections, including the chart of officials' rate forecasts, are under review as Warsh reworks how the central bank communicates. An outside task force is due to make recommendations soon, after which policymakers will debate them; no decision date has been given. Governor Bowman has said she would not object to dropping the chart, while Governor Waller and New York Fed President Williams see value in keeping it.",
+      "sources": [
+        {
+          "name": "Reuters via 93.3 The Drive",
+          "url": "https://www.933thedrive.com/2026/12/21/fate-of-feds-rate-projection-chart-uncertain-as-warsh-retools-public-communications/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e162",
+      "date": "2026-12-21",
+      "people": [
+        "blume"
+      ],
+      "title": "IG Metall's bargaining commission unanimously clears warning strikes at Volkswagen from early January",
+      "where": "",
+      "summary": "The union's bargaining commission for Volkswagen voted unanimously on Monday to call warning strikes once the strike truce ends on 31 December; timing and scale are to be announced after New Year. The union says Volkswagen offered to keep the Hanover, Emden and Zwickau plants running in return for pay cuts of up to 14% and a 40-hour week, which it rejects. It wants concrete proposals and a commitment to the 2024 agreement at the third round of talks on 7 January in Hanover.",
+      "sources": [
+        {
+          "name": "DGB",
+          "url": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/tarifkommission-macht-weg-fuer-warnstreiks-bei-volkswagen-frei"
+        },
+        {
+          "name": "IG Metall Wolfsburg",
+          "url": "https://www.igm-bei-vw.de/meldung/ig-metall-macht-den-weg-frei-fuer-warnstreiks-ab-anfang-naechsten-jahres"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Warning strikes had been signalled and dates are not yet set; the share rose on the day with the car sector."
+        }
+      ]
+    },
+    {
+      "id": "e163",
+      "date": "2026-12-21",
+      "people": [
+        "blume"
+      ],
+      "title": "DAX closes 1.26% higher at 25,787 as carmakers lead: Volkswagen up 3.3%, Mercedes-Benz 3.2%, BMW 2.5%",
+      "where": "",
+      "summary": "The DAX ended Monday 1.26% higher at 25,786.97. Volkswagen preference shares rose 3.25% to €67.30, Mercedes-Benz 3.17% and BMW 2.49%; a market report attributed the gains to a bet on recovery in car shares rather than company news, despite the union's strike decision at Volkswagen. Vonovia fell 1.91% as investors moved out of rate-sensitive shares, and Infineon gave up morning gains as US chip equipment makers fell.",
+      "sources": [
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/en/artikel/dax-analyse-des-tages-2026-12-21"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 3.25% in a sector-wide move without company news."
+        },
+        {
+          "company": "mbg",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share gained 3.17% with the car sector; no company-specific news was reported."
+        },
+        {
+          "company": "bmw",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 2.49% alongside other carmakers."
+        },
+        {
+          "company": "vna",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell 1.91% as investors rotated out of rate-sensitive shares."
+        }
+      ]
+    },
+    {
+      "id": "e164",
+      "date": "2026-12-21",
+      "people": [
+        "trump"
+      ],
+      "title": "US-Canada trade talks are reported stalled ten days before the threatened 50% tariff on Canadian vehicles",
+      "where": "",
+      "summary": "Talks between Washington and Ottawa have stalled ahead of the 1 January date Trump set for raising the tariff on Canadian vehicles and parts to 50%, according to a report citing Bloomberg. Prime Minister Carney said the talks had neither advanced nor gone backwards and that Canada would not accept a poor deal; the US trade representative said the sides still disagree on vehicles, steel and aluminium. No executive action has been issued, and the White House has not said whether the increase will go ahead.",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126"
+        }
+      ],
+      "impacts": []
+    },
     {
       "id": "e139",
       "date": "2026-12-18",
@@ -2339,181 +2716,6 @@
       ]
     },
     {
-      "id": "e57",
-      "date": "2026-12-07",
-      "people": [
-        "altman"
-      ],
-      "title": "Financial Times profile describes Greg Brockman as OpenAI's leader-in-waiting ahead of a listing expected in 2027",
-      "where": "",
-      "summary": "A Financial Times profile published on 7 December, as summarised by Dealroom, says OpenAI president Greg Brockman now oversees more than half of the company, including computing infrastructure, engineering, product and revenue, and calls him Altman's de facto deputy and most plausible successor. This is the newspaper's assessment; OpenAI has announced no leadership change. The summary adds that OpenAI filed confidentially for a listing in June and that one is expected in 2027.",
-      "sources": [
-        {
-          "name": "Dealroom (summarising the Financial Times)",
-          "url": "https://dealroom.co/news/179391-greg-brockman-now-oversees-more-than-half-of-openai-ahead-of-its-ipo-mak/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e44",
-      "date": "2026-12-07",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman and UK Prime Minister Burnham discuss an international agreement on AI safeguards",
-      "where": "",
-      "summary": "Downing Street said Prime Minister Andy Burnham spoke by phone with Sam Altman on Monday 7 December about the need for an international agreement on AI guardrails, and that Altman welcomed the UK's leadership on the issue. The government says Britain will use its G20 presidency next year to seek agreement on AI safety rules. The readout lists no specific commitments.",
-      "sources": [
-        {
-          "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026"
-        },
-        {
-          "name": "PA via MarketScreener",
-          "url": "https://www.marketscreener.com/news/uk-pm-speaks-to-openai-ceo-altman-amid-fears-over-growing-powers-of-ai-ce7850dadb8df222"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e31",
-      "date": "2026-12-07",
-      "people": [
-        "musk"
-      ],
-      "title": "Tesla and SpaceX end merger talks after failing to agree on valuation; Tesla falls about 10%, then extends its slide after a downgrade",
-      "where": "",
-      "summary": "Tesla said in a regulatory filing on Monday 7 December that the special committees of the two companies could not agree on terms, including valuation, and that talks on a combination have ended; it dissolved its committee and ended its advisers' engagements. SpaceX said it will focus on its stand-alone strategy. Tesla closed down 10.4% on Monday. On Tuesday BNP Paribas cut its rating on Tesla to underperform from neutral, saying its earlier upgrade had rested only on the takeover prospect, and the share fell about 0.9% more, a third straight decline according to market reports.",
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
-        },
-        {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
-        },
-        {
-          "name": "Investing.com via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "negative",
-          "strength": "strong",
-          "why": "The deal reportedly carried a premium for Tesla holders and had lifted the share since October; it fell about 10% when the talks ended and slipped again after a broker downgrade."
-        },
-        {
-          "company": "spacex",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Avoids issuing many new shares, but the share still closed down about 3% with a lock-up expiry a day away."
-        }
-      ]
-    },
-    {
-      "id": "e32",
-      "date": "2026-12-07",
-      "people": [
-        "huang"
-      ],
-      "title": "Investor sues Nvidia's board over Huang's reinstatement; report describes confidential 2020 agreement with China",
-      "where": "",
-      "summary": "A shareholder filed a derivative suit in Delaware's Court of Chancery alleging that Nvidia's directors breached their duties by reinstating Jensen Huang as chief executive before the independent investigation into his conduct, which began after an undisclosed personal relationship came to light, was finished. Separately, CBS News reported on a confidential agreement with Chinese regulators tied to Nvidia's 2020 Mellanox purchase; reports note the agreement alone does not show a breach of US export law. Vice President JD Vance said Huang is not and has not been under investigation and urged Congress to strengthen export controls. Nvidia closed down 5.7% at $130.87, with its delayed quarterly report due by Wednesday.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang"
-        },
-        {
-          "name": "Yahoo Finance (Decrypt)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html"
-        },
-        {
-          "name": "GSM Global News",
-          "url": "https://gsmglobalnews.com/article/d20261207-gap2030-vancehuang1.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Adds litigation over the board's handling of its chief executive and a new line of scrutiny on China ties, on top of the late filing; the share fell about 6%."
-        }
-      ]
-    },
-    {
-      "id": "e33",
-      "date": "2026-12-07",
-      "people": [
-        "altman",
-        "huang"
-      ],
-      "title": "Nvidia, OpenAI and Microsoft reported to form a group to make AI agents work together",
-      "where": "",
-      "summary": "Bloomberg News reported, as relayed by Reuters, that Nvidia, OpenAI, Microsoft and Notion are forming a consortium to let users move data and context between different AI agents. Members commit to wider support for new and existing technical standards, and the companies issued a letter inviting others to join. The companies did not immediately comment to Reuters.",
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
-        },
-        {
-          "name": "Yahoo Finance (Reuters)",
-          "url": "https://ca.finance.yahoo.com/news/nvidia-openai-microsoft-form-consortium-173107909.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e34",
-      "date": "2026-12-07",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman backs government oversight of AI cryptography research as NSA is reported to weigh restrictions",
-      "where": "a16z podcast",
-      "summary": "In the podcast interview released on Sunday, Sam Altman called AI-driven cryptography research a major national security issue and said the government is right to assert authority over how new encryption is tested and rolled out. He said he knows of no immediate crisis but urged a faster move to more secure encryption. Reuters, as cited by Forbes, reported that the NSA is weighing rules that could require security clearances for sensitive cryptography work and prior disclosure of major findings, and that several AI developers have paused some of this research at the agency's request.",
-      "sources": [
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/openai-ceo-sam-altman-backs-government-oversight-of-encryption-research-as-nsa-reportedly-eyes-restrictions/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e35",
-      "date": "2026-12-07",
-      "people": [
-        "arnault"
-      ],
-      "title": "Deutsche Bank cuts LVMH to hold, citing a weaker luxury outlook",
-      "where": "",
-      "summary": "Deutsche Bank lowered its rating on LVMH from buy to hold on Monday and reduced its valuation estimate, pointing to weaker consumer confidence, higher oil prices and volatile markets. The bank expects fourth-quarter growth of about 2%, down from about 4% in the third quarter, and sees little visibility on a recovery. It cut its rating on Hermès as well. The analyst view is reported here as news, not as a recommendation.",
-      "sources": [
-        {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-deutsche-bank-cuts-rating-to-hold-target-to-eur-435/70654242"
-        },
-        {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/herm-s-international-stock-deutsche-bank-cuts-rating-to-hold/70655352"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "lvmh",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "One broker's lower rating adds to doubts about a luxury recovery but changes nothing in the business itself."
-        }
-      ]
-    },
-    {
       "id": "e36",
       "date": "2026-12-15",
       "people": [
@@ -2537,44 +2739,6 @@
         }
       ],
       "impacts": []
-    },
-    {
-      "id": "e24",
-      "date": "2026-12-07",
-      "people": [
-        "xi"
-      ],
-      "title": "Politburo under Xi sets 2027 economic line: more active fiscal policy, moderately loose monetary policy",
-      "where": "Beijing",
-      "summary": "The Politburo, chaired by Xi Jinping, met on 7 December to assess the economy and set priorities for 2027, according to state media. The readout calls for a more proactive and effective fiscal policy, a moderately loose monetary policy, steps to expand consumption and stop the fall in investment, efforts to stabilise the housing market and better mechanisms to steady capital markets. The Central Economic Work Conference, which turns this into detailed tasks, normally follows within days; no date has been published. Hong Kong's Hang Seng closed 0.36% higher at 22,351.86 on Monday, ending a four-session fall, with a property index up 4.4%.",
-      "sources": [
-        {
-          "name": "China News Service",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744184.shtml"
-        },
-        {
-          "name": "The Paper",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34645220"
-        },
-        {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-36-prozent-higher-as-tech-stocks-lead-gains/70655636"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Support for consumption and market stability helps Hong Kong-listed consumer internet shares a little; the wording signals continuity and gives no figures."
-        },
-        {
-          "company": "tencent",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Same policy support for domestic demand and capital markets; details wait for the work conference."
-        }
-      ]
     },
     {
       "id": "e22",
@@ -4099,80 +4263,52 @@
       "id": "e151",
       "date": "2026-12-21",
       "people": [
-        "xi"
+        "xi",
+        "leijun"
       ],
-      "title": "China keeps loan prime rates unchanged for a 19th month; Hong Kong technology shares lead gains at midday",
+      "title": "China keeps loan prime rates unchanged for a 19th month; Hang Seng closes 0.9% higher at 22,214 as technology shares lead",
       "where": "",
-      "summary": "China left the one-year loan prime rate at 3.00% and the five-year rate at 3.50% on Monday, as all 26 participants in a Reuters survey had expected. By midday the Hang Seng was up 0.9% at 22,201 and its technology index up 2.9%, with Alibaba 4.2% higher and Tencent 2.4% higher; the local report attributed the rise to technology shares without giving a further cause. Elsewhere in Asia, Taiwan's main index was up about 3% and TSMC about 3.5% in morning trade, which a market summary linked to Friday's rally on Wall Street, adding that investors largely looked past the US Senate's chip export bill.",
+      "summary": "China left the one-year loan prime rate at 3.00% and the five-year rate at 3.50% on Monday, as all 26 participants in a Reuters survey had expected. The Hang Seng closed 208 points, or 0.9%, higher at 22,214 and its technology index rose 2.5%, with Alibaba up 3.7%, Tencent up 2.5% and Xiaomi up 2%; main board turnover stayed below HK$18 billion. A local market report linked the gains to Friday's rally in US technology and chip shares. Asian chip shares then fell on Tuesday morning after the US House passed the chip export bill.",
       "sources": [
         {
           "name": "Reuters via KFGO",
           "url": "https://kfgo.com/2026/12/20/china-holds-lending-benchmarks-in-december-for-19th-successive-month/"
         },
         {
-          "name": "The Standard",
-          "url": "https://www.thestandard.com.hk/finance/article/351936/Hong-Kong-stocks-rise-by-noon-Alibaba-up-4pc"
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309354132"
         },
         {
-          "name": "MLQ.ai, citing AFP",
-          "url": "https://mlq.ai/news/taiex-rises-3-and-nikkei-13-as-malaysia-lags-on-coalition-split/"
+          "name": "The Standard",
+          "url": "https://www.thestandard.com.hk/finance/article/351936/Hong-Kong-stocks-rise-by-noon-Alibaba-up-4pc"
         }
       ],
-      "impacts": []
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 3.7% with the technology index, on thin turnover and without company news."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share gained 2.5% in a broad technology rally rather than on company news."
+        },
+        {
+          "company": "xiaomi",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 2% with the sector; no company-specific cause was reported."
+        }
+      ]
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-21",
-      "what": "IG Metall's bargaining commission for Volkswagen meets at midday to decide next steps after the second round of wage talks ended without result",
-      "people": [
-        "blume"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "vow"
-        ],
-        "note": "The union's regional head has said he sees no alternative to warning strikes; a decision to prepare them for early January would raise the stakes before talks resume on 7 January."
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "what": "House consideration of the chip export package that the Senate passed unanimously on 20 December, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act; the House schedule lists chip export bills for votes at about 4 p.m. Washington time under suspension of the rules, which needs two-thirds of those voting (reported). If the House passes the Senate text it goes to Trump for signature; if it passes different versions the two would still have to be reconciled before 3 January",
-      "people": [
-        "trump",
-        "fouquet",
-        "huang"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "asml",
-          "nvda",
-          "amd"
-        ],
-        "note": "Passage of the Senate text would send limits on chip equipment and AI chip sales to China to the president and weigh on the shares; a failed vote, or passage of different wording that cannot be reconciled in time, would ease the risk for this year."
-      },
-      "alerted": "2026-12-19"
-    },
-    {
-      "date": "2026-12-21",
-      "what": "Earliest day on which a Senate sponsor expects Trump to sign the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for at least 15 years (the sponsor's expectation, reported; as of 20 December the bill had not yet been formally sent to the White House, which has not commented)",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "tsla"
-        ],
-        "note": "Signing is expected and largely confirms an existing rule; a Chinese countermeasure against US carmakers would matter more."
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "what": "SpaceX's new target for Starship flight 16 from Starbase, Texas, after the 20 December attempt was called off over a ground propellant leak; the 75-minute window opens at 15:00 Central time, with 22 December as a backup (stated by SpaceX, reported; subject to repairs and weather). The flight is to attempt a first catch of both the booster and the ship",
+      "date": "2026-12-22",
+      "what": "Planned return of the Starship flight 16 upper stage to Starbase, Texas, where SpaceX hopes to catch it with the launch tower at about 2:46 p.m. Eastern time after roughly 22 hours in orbit (timing reported; the booster was caught on 21 December)",
       "people": [
         "musk"
       ],
@@ -4181,16 +4317,8 @@
         "companies": [
           "spacex"
         ],
-        "note": "A successful double catch would support the case for full reuse and lower launch costs; a failure or a slip into January would have a small opposite effect."
+        "note": "A second ship catch on the same flight as a booster catch would complete the first full recovery of both stages; a failed return would have a small opposite effect."
       }
-    },
-    {
-      "date": "2026-12-22",
-      "what": "Day on which Musk says the US Treasury will most likely distribute his donated SpaceX shares to children's Trump Accounts (his statement on X, reported by Reuters; not confirmed by the Treasury)",
-      "people": [
-        "musk",
-        "trump"
-      ]
     },
     {
       "date": "2026-12-23",
@@ -4201,7 +4329,7 @@
     },
     {
       "date": "2026-12-23",
-      "what": "US personal consumption expenditures price index, third estimate of third-quarter GDP and durable goods orders, 14:30 CET (date from a German market calendar, reported); the last major US data before the Federal Reserve meets on 26 and 27 January. US markets close early on 24 December and are shut on 25 December",
+      "what": "US personal consumption expenditures price index for November, 8:30 a.m. Eastern time (14:30 CET), with the third estimate of third-quarter GDP, durable goods orders and new home sales; the last major US data before the Federal Reserve meets on 26 and 27 January. Forecasts reported: headline prices up 3.7% from a year earlier and core up 3.2% to 3.3%. US markets close early on 24 December and are shut on 25 December",
       "people": [
         "warsh"
       ],
@@ -4211,7 +4339,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Inflation above forecasts would firm up expectations of a further rate rise in January and weigh on growth shares; a soft reading would ease them."
+        "note": "Futures priced a nearly 83% chance of a January rate rise as of 20 December (CME FedWatch, reported); inflation above forecasts would firm that up and weigh on growth shares, while a soft reading would ease it."
       },
       "alerted": "2026-12-21"
     },
@@ -4231,7 +4359,7 @@
     },
     {
       "date": "2026-12-31",
-      "what": "Strike truce at Volkswagen expires; IG Metall threatens strikes from early January",
+      "what": "Strike truce at Volkswagen expires; IG Metall's bargaining commission voted unanimously on 21 December to call warning strikes from early January and will announce timing and scale after New Year",
       "people": [
         "blume"
       ],
@@ -4245,10 +4373,25 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued, and the US ambassador said on 17 December it could be delayed if trade talks progress",
+      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued, talks were reported stalled as of 21 December, and the US ambassador has said the date could slip if talks progress",
       "people": [
         "trump"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Start date written into the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for 15 years, if Trump signs it (start date reported; no report of a signature was found as of 22 December, after a Senate sponsor had expected one as early as 21 December)",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "tsla"
+        ],
+        "note": "Largely confirms an existing rule; a Chinese countermeasure against US carmakers would matter more."
+      }
     },
     {
       "date": "2027-01-02",
@@ -4266,7 +4409,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends; bills not enacted by then lapse. The Senate passed a combined chip export package unanimously on 20 December and the House is due to consider it on 21 December, after which it would need the president's signature. The defence policy bill failed in the Senate by 56 votes to 42 on 20 December and is expected to be rewritten in the new Congress (reported)",
+      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December and now awaits Trump's decision, which could come on any day; the White House has not said whether he will sign, and no signing date has been reported. The defence policy bill failed in the Senate on 20 December and is expected to be rewritten in the new Congress (reported)",
       "people": [
         "trump",
         "fouquet",
@@ -4277,9 +4420,10 @@
         "companies": [
           "asml",
           "nvda",
-          "amd"
+          "amd",
+          "smic"
         ],
-        "note": "The effect is larger if the House passes the Senate text and Trump signs it before this date; it fades if the House changes the wording or the president does not sign."
+        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, with China promising unspecified countermeasures; a veto or an unsigned bill would remove the risk for now."
       }
     },
     {
@@ -4328,7 +4472,7 @@
     },
     {
       "date": "2027-01-07",
-      "what": "Third round of Volkswagen wage talks in Hanover (date given by IG Metall after the second round ended without result on 15 December); warning strikes are possible from the start of January",
+      "what": "Third round of Volkswagen wage talks in Hanover (date given by IG Metall and agreed by Volkswagen); the union cleared warning strikes from early January on 21 December and wants concrete proposals on plants and the 2024 agreement",
       "people": [
         "blume"
       ],
@@ -4364,7 +4508,7 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date). No extension was announced at the Trump-Xi dinner on 15 December, but China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended; no terms or date have been given",
+      "what": "US-China trade truce expires unless extended (reported expiry date). China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended; no terms or date have been given. On 21 December China's foreign ministry said it would take measures in response to the chip export bill passed by the US Congress, without naming any",
       "people": [
         "trump",
         "xi"
@@ -4376,7 +4520,7 @@
           "tencent",
           "nvda"
         ],
-        "note": "A formal extension before the date, which both governments now describe as intended, would make this a non-event; if none is announced, higher tariffs and Chinese limits on critical minerals would return as a risk."
+        "note": "A formal extension before the date would make this a non-event; if Trump signs the chip export bill and China responds with limits on rare earths, or no extension is announced, higher tariffs and supply restrictions return as a risk."
       }
     },
     {
@@ -4452,7 +4596,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures priced about an 85% chance of another quarter-point rise as of 17 December (CME FedWatch, reported), and Fed officials Williams and Hammack said on 18 December that they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
+        "note": "Futures priced a nearly 83% chance of another quarter-point rise as of 20 December (CME FedWatch, reported), and several Fed officials have said they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
       }
     },
     {
@@ -4466,7 +4610,7 @@
         "companies": [
           "asml"
         ],
-        "note": "Orders and the 2027 outlook, including what ASML says about China sales under US export measures, decide the size; a cautious China view would enlarge the effect."
+        "note": "Orders and the 2027 outlook, including what ASML says about China sales and servicing if the US chip export bill becomes law, decide the size; a cautious China view would enlarge the effect."
       }
     },
     {
