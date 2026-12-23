@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "people": [
     {
       "id": "musk",
@@ -598,6 +598,30 @@
       "b": "samsung",
       "type": "policy",
       "note": "Trump told South Korea's president on 18 December that the US trade deficit with Korea must be corrected"
+    },
+    {
+      "a": "intc",
+      "b": "baba",
+      "type": "customer",
+      "note": "Alibaba is reported (Reuters, 22 December) to have committed to buy Intel's upcoming Crescent Island AI chips; no firm order placed"
+    },
+    {
+      "a": "intc",
+      "b": "tencent",
+      "type": "customer",
+      "note": "Tencent is reported (Reuters, 22 December) to have committed to buy Intel's upcoming Crescent Island AI chips; no firm order placed"
+    },
+    {
+      "a": "openai",
+      "b": "amd",
+      "type": "customer",
+      "note": "AMD is among the first participants in OpenAI's Voyager programme, with early access to the GPT-Ada model (December 2026)"
+    },
+    {
+      "a": "intc",
+      "b": "nvda",
+      "type": "rival",
+      "note": "Intel is reported to be pitching its Crescent Island AI chip to Chinese customers as an alternative to Nvidia's"
     }
   ],
   "events": [
@@ -765,21 +789,25 @@
     },
     {
       "id": "e157",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "people": [
         "musk"
       ],
-      "title": "Starship flight 16 lifts off and SpaceX catches the booster; the ship is due to return on Tuesday",
+      "title": "SpaceX catches both Starship stages on flight 16, which it calls the first full recovery of an orbital rocket",
       "where": "Starbase, Texas",
-      "summary": "SpaceX launched Starship's sixteenth flight from Starbase at about 4:14 p.m. Eastern time on Monday, a day late after a ground propellant leak. The Super Heavy booster returned to the launch tower and was caught, the first catch of the newer Version 3 booster. The flight is deploying 24 Starlink satellites and is planned to last about 22 hours, with SpaceX hoping to catch the ship as well on Tuesday afternoon.",
+      "summary": "SpaceX launched Starship's sixteenth flight from Starbase on Monday afternoon and caught the Super Heavy booster with the launch tower about six minutes later. The upper stage, which deployed 24 Starlink satellites, returned after roughly 22 hours in orbit and was caught at the tower at about 2:45 p.m. Eastern time on Tuesday. SpaceX said this was the first full recovery of an orbital launch system, and the next flight is reported to be expected in about a month, possibly from Florida. The share was down about 1.4% in afternoon trading on Tuesday as technology stocks fell.",
       "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html"
+        },
         {
           "name": "SpacePolicyOnline",
           "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-        },
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
         }
       ],
       "impacts": [
@@ -787,7 +815,7 @@
           "company": "spacex",
           "dir": "positive",
           "strength": "weak",
-          "why": "A booster catch and satellite deployment support the case for reuse and lower launch costs; the ship's return is still outstanding."
+          "why": "Recovering both stages supports the case for full reuse and lower launch costs, though commercial benefits depend on reflying them and the share did not rise on the day."
         }
       ]
     },
@@ -2138,27 +2166,6 @@
       ]
     },
     {
-      "id": "e76",
-      "date": "2026-12-08",
-      "people": [
-        "blume"
-      ],
-      "title": "Audi seeks up to 12,500 more job cuts in Germany, union and works council say",
-      "where": "",
-      "summary": "Audi's management presented cost demands at a works meeting in Ingolstadt that put up to 12,500 further jobs in Germany at risk, on top of up to 7,500 agreed in 2025, according to IG Metall and the works council; Audi declined to comment on the figures. The list also includes pay cuts, a hiring freeze until 2031 and a possible cut in working hours of up to 20%; nothing has been decided and the points are a starting position for negotiations. The works council rejected the plan, which coincides with the pending Volkswagen board decision on Audi's US plant.",
-      "sources": [
-        {
-          "name": "electrive",
-          "url": "https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/"
-        },
-        {
-          "name": "AutoNext",
-          "url": "https://www.autonext.co/news/audi-georgia-plant-approved-neckarsulm-12500-jobs"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e77",
       "date": "2026-12-11",
       "people": [
@@ -2489,231 +2496,6 @@
         }
       ],
       "impacts": []
-    },
-    {
-      "id": "e56",
-      "date": "2026-12-08",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "Senator Cotton asks the Treasury to review US data centres run by Alibaba and Tencent",
-      "where": "",
-      "summary": "Senator Tom Cotton wrote to Treasury Secretary Scott Bessent on 8 December asking whether existing powers stop Chinese companies with reported military links from using advanced computing in the United States, according to AI Weekly, which cites the senator's press release. He named Alibaba and Tencent, which operate cloud infrastructure in Virginia and California, and said November's rule on remote access to advanced chips does not appear to cover Chinese-controlled data centres on US soil. The letter sets no deadline and the Treasury's response is not reported.",
-      "sources": [
-        {
-          "name": "AI Weekly",
-          "url": "https://aiweekly.co/alerts/cotton-presses-treasury-on-alibaba-tencent-us-data-centers"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A request for review by one senator, with no action taken so far; it adds to pressure on its US cloud operations."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A request for review by one senator, with no action taken so far; it adds to pressure on its US cloud operations."
-        }
-      ]
-    },
-    {
-      "id": "e40",
-      "date": "2026-12-08",
-      "people": [
-        "huang"
-      ],
-      "title": "US charges three men over alleged diversion of servers with Nvidia chips to China, naming Megaspeed",
-      "where": "",
-      "summary": "The Justice Department unsealed a superseding indictment in federal court in New York charging three men with conspiring to break export control law, smuggle goods and defraud the United States. Prosecutors allege that servers containing Nvidia graphics processors, worth about $2.5 billion according to the earlier charges, were diverted to China through a pass-through company and brokers, and that one defendant financed purchases for the Singapore company Megaspeed and its customers in China. Two defendants are former executives of a US server maker that the department did not name; two of the three are fugitives. Nvidia and Huang are not charged.",
-      "sources": [
-        {
-          "name": "US Department of Justice",
-          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Nvidia is not accused, but the case keeps chip diversion to China in view two days before Huang's closed hearing and during the export debate in Congress."
-        }
-      ]
-    },
-    {
-      "id": "e41",
-      "date": "2026-12-08",
-      "people": [
-        "trump",
-        "fouquet",
-        "huang"
-      ],
-      "title": "House defence bill text includes the MATCH Act and new AI chip export rules; a senator says the equipment measure may slip to 2027",
-      "where": "Washington, DC",
-      "summary": "The text of the annual defence bill released in the House on Tuesday would give Congress a say over advanced chip exports, require chip tracking against smuggling, require a licence for remote access to AI chips and include the MATCH Act, which presses allied countries to restrict more chipmaking equipment sales to China, Reuters reports. A former US official quoted by Reuters said the act was softened from its first version and that the bill would bar exports of Nvidia's Blackwell chips to China for 18 months. The House could vote as soon as this week. Separately, the Dutch outlet IO+ reports that Democratic Senator Ruben Gallego said the MATCH Act may be left out of the final bill and pushed into 2027, and that the Dutch trade minister is due in Washington on 9 and 10 December to argue against it.",
-      "sources": [
-        {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/articles/us-house-set-consider-defense-032538327.html"
-        },
-        {
-          "name": "IO+",
-          "url": "https://ioplus.nl/en/posts/us-law-affecting-asml-may-be-postponed-until-2027"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "The measure targeting equipment sales and servicing in China is now in the House bill text, though a senator says it may be dropped or delayed."
-        },
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "The bill would add congressional control over chip exports and, on one expert reading, an 18-month bar on Blackwell sales to China."
-        },
-        {
-          "company": "amd",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "The same export and tracking rules would apply to its AI chips."
-        },
-        {
-          "company": "smic",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Tighter limits on US chips tend to shift Chinese demand to domestic makers, although equipment limits would also weigh on them."
-        }
-      ]
-    },
-    {
-      "id": "e42",
-      "date": "2026-12-08",
-      "people": [
-        "trump",
-        "warsh"
-      ],
-      "title": "Trump presses the Fed for lower rates on the eve of an expected rise; an aide is reported to have emailed board members",
-      "where": "",
-      "summary": "Trump wrote on Truth Social on Tuesday evening, addressing members of the Federal Reserve Board, that the United States should pay the lowest interest rate of any country and that there is no inflation. The Associated Press, citing CNBC and the New York Times, reports that an aide emailed Fed board members at the weekend arguing that rates are too high; the Fed declined to comment. The central bank, led by Kevin Warsh since May, is expected to raise its rate by a quarter point on Wednesday, with futures putting the probability at about 95%.",
-      "sources": [
-        {
-          "name": "Associated Press via Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-reportedly-emails-federal-governors-052937161.html"
-        },
-        {
-          "name": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e45",
-      "date": "2026-12-08",
-      "people": [
-        "xi",
-        "trump"
-      ],
-      "title": "China is reported to have approved its first gallium shipment to the US since 2023",
-      "where": "",
-      "summary": "Reuters, citing three people familiar with the matter, reports that Chinese authorities approved a shipment of under one tonne of gallium to the United States, the first since Beijing introduced export controls on the metal in 2023. The approval is said to have come around the time Trump and Xi met in Shenzhen last month. Neither government has confirmed it, and it is unclear whether further shipments have been cleared. China's suspension of its ban on such exports to the US runs to 27 January 2027, according to the report.",
-      "sources": [
-        {
-          "name": "Reuters via ThePrint",
-          "url": "https://theprint.in/world/exclusive-china-approves-first-us-gallium-shipment-since-2023-sources-say/3120657/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e48",
-      "date": "2026-12-08",
-      "people": [
-        "musk"
-      ],
-      "title": "Musk says Starship will make its first launch from Florida in January",
-      "where": "",
-      "summary": "Musk wrote on social media that SpaceX's Starship rocket will launch from Cape Canaveral for the first time next month, local broadcaster WKMG reports; the flight would use Launch Complex 39A. The report gives no launch date and does not address regulatory approvals.",
-      "sources": [
-        {
-          "name": "WKMG ClickOrlando",
-          "url": "https://www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-launch-from-florida-in-january-2027-elon-musk-says/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A second launch site would support a higher flight rate, but the timing is Musk's own statement and no date is set."
-        }
-      ]
-    },
-    {
-      "id": "e37",
-      "date": "2026-12-08",
-      "people": [
-        "xi",
-        "trump"
-      ],
-      "title": "China's November exports rise 30% and the 11-month trade surplus reaches a record $1.16 trillion",
-      "where": "",
-      "summary": "Customs data show exports rose 30.2% from a year earlier in November and imports 41.8%, leaving a monthly surplus of $117.5 billion, slightly below forecasts. Exports to the US rose 40.2% to $47.4 billion. Reports attribute the growth to global demand for AI infrastructure such as chips, servers and network equipment. The figures arrive before the G20 summit in Miami, where Xi is expected to meet Trump, and before the US-China tariff truce expires in January.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
-        },
-        {
-          "name": "MarketScreener (Reuters)",
-          "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e26",
-      "date": "2026-12-08",
-      "people": [
-        "musk"
-      ],
-      "title": "Last standard SpaceX lock-up ends; the share rises about 5% on the final day before the shares become eligible",
-      "where": "",
-      "summary": "Market reports citing the June prospectus say the final standard 180-day lock-up on SpaceX shares ended after the close on Tuesday 8 December, making up to about 797.6 million shares eligible for sale from Wednesday 9 December. Musk's own holding stays locked until June 2027, and reports note that most of the lock-up pool was released in earlier stages and that eligible shares are not necessarily sold. SpaceX rose about 5% on Tuesday, according to market reports, a day after the company and Tesla said their merger talks had ended. How holders act from Wednesday was not yet known at the time of this update.",
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/why-spacex-stock-spcx-is-rising-ahead-of-final-180-day-lockup-expiration-today"
-        },
-        {
-          "name": "Invezz",
-          "url": "https://invezz.com/pk/news/2026/12/08/spacex-stock-gains-5percent-ahead-of-next-share-lockup-expiry/"
-        },
-        {
-          "name": "Startup Fortune",
-          "url": "https://startupfortune.com/spacex-lockup-ends-tonight-with-7976-million-shares-free-to-sell-after-tesla-talks-collapse/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "A large block of shares can now be sold with the merger prospect gone, though the date was long known and the share rose into the expiry."
-        }
-      ]
     },
     {
       "id": "e36",
@@ -4303,23 +4085,492 @@
           "why": "The share rose 2% with the sector; no company-specific cause was reported."
         }
       ]
-    }
-  ],
-  "calendar": [
+    },
     {
+      "id": "e165",
       "date": "2026-12-22",
-      "what": "Planned return of the Starship flight 16 upper stage to Starbase, Texas, where SpaceX hopes to catch it with the launch tower at about 2:46 p.m. Eastern time after roughly 22 hours in orbit (timing reported; the booster was caught on 21 December)",
+      "people": [
+        "trump",
+        "huang",
+        "fouquet"
+      ],
+      "title": "Trump says \"we'll see\" on signing the chip export bill and warns it could push chip shares down",
+      "where": "Mar-a-Lago, Palm Beach, Florida",
+      "summary": "Asked at Mar-a-Lago on Tuesday whether he would sign the Export Controls Modernization Act, Trump said he had just received it and was looking at it. In a Wall Street Journal interview he said the bill could drive chip company shares down very substantially. Bloomberg reported that he has 10 days to decide; both chambers passed the bill without a dissenting vote.",
+      "sources": [
+        {
+          "name": "Bloomberg via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Trump's hesitation raises the chance the limits on AI chip sales to China do not become law soon, but the unanimous votes mean Congress could override a veto."
+        },
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A delayed or blocked bill would postpone limits on servicing chip equipment in China, though the outcome is still open."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The same uncertainty applies to AMD's AI chip sales to China, which the company describes as not material at present."
+        }
+      ]
+    },
+    {
+      "id": "e166",
+      "date": "2026-12-22",
+      "people": [
+        "huang"
+      ],
+      "title": "S&P cuts Nvidia's credit rating one notch to AA- with a negative outlook; the share falls 4.6%",
+      "where": "",
+      "summary": "S&P Global Ratings lowered Nvidia's long-term issuer rating to AA- from AA on Tuesday and kept a negative outlook, Reuters reported. The agency cited failures of management oversight, weaknesses in internal controls and investigations into possible export control breaches, none of which has established a violation, while describing the company's market position and finances as strong. Nvidia shares closed 4.6% lower at $134.93 on a day when chip stocks fell broadly.",
+      "sources": [
+        {
+          "name": "Reuters via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A downgrade with a negative outlook formalises governance and legal risk and could raise borrowing costs if repeated, although the rating remains high and the business is described as strong."
+        }
+      ]
+    },
+    {
+      "id": "e167",
+      "date": "2026-12-22",
+      "people": [
+        "huang"
+      ],
+      "title": "Huang says Nvidia may lease rather than sell chips to less trusted buyers and has written an emergency succession plan",
+      "where": "",
+      "summary": "In a podcast released on Tuesday, Huang said Nvidia would sell to highly trusted partners and keep ownership of its hardware through the supply chain where there are doubts about a customer, in effect renting it out. He said some data centres outside the US must now use a tool that verifies where chips are. He also said he had written up succession planning and that the board had set up an interim operating team to run the company in his absence, without naming a successor.",
+      "sources": [
+        {
+          "name": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e168",
+      "date": "2026-12-22",
+      "people": [
+        "trump",
+        "warsh",
+        "huang"
+      ],
+      "title": "Wall Street's four-day rally ends: S&P 500 down 0.42% at 7,318 and Nasdaq down 1.08% as chip shares slide",
+      "where": "",
+      "summary": "US shares fell on Tuesday, with the S&P 500 down 0.42% at 7,318.07, the Nasdaq Composite down 1.08% at 24,745.98 and the Dow almost flat. The Philadelphia semiconductor index lost about 4.6% after Congress sent the chip export bill to Trump; AMD was down about 7% and Intel about 6% during the session. The 10-year Treasury yield stood near 5.01% ahead of Wednesday's November inflation data.",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A 1% fall led by chip stocks after four days of gains; yields near 5% and Wednesday's inflation data matter more for the next move."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The share fell about 7% in the session as the export bill threatens future AI chip sales to China, though AMD says that revenue is not material now."
+        },
+        {
+          "company": "intc",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The share fell about 6% in the session because the bill could complicate reported Chinese commitments for its new AI chip."
+        }
+      ]
+    },
+    {
+      "id": "e169",
+      "date": "2026-12-22",
+      "people": [
+        "huang"
+      ],
+      "title": "ByteDance, Alibaba and Tencent are reported to have committed to buy more than 2 million Intel AI chips",
+      "where": "",
+      "summary": "Reuters reported, citing three people familiar with the matter, that Chinese customers including ByteDance, Alibaba and Tencent have committed to buy more than 2 million of Intel's upcoming Crescent Island AI chips, which one source valued at possibly more than $20 billion. No firm orders have been placed, and volume production is reported to start in the second quarter of 2027. Intel is said to be offering the chip as an alternative to an Nvidia product as Nvidia's China business comes under pressure; the chip export bill awaiting Trump's decision could complicate the sales.",
+      "sources": [
+        {
+          "name": "Reuters via South China Morning Post",
+          "url": "https://scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "intc",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Commitments of this size would be a large new revenue source, but they are reported rather than confirmed, not firm orders, and exposed to new US export limits."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Chinese buyers lining up an alternative supplier points to lost share in China, where Nvidia's sales are already restricted."
+        }
+      ]
+    },
+    {
+      "id": "e170",
+      "date": "2026-12-22",
+      "people": [
+        "fouquet",
+        "trump"
+      ],
+      "title": "ASML says the US chip bill could weaken its China servicing and disrupt supply chains; the share falls about 3%",
+      "where": "",
+      "summary": "ASML said the House vote does not immediately change its operations but that the legislation could weaken its ability to service customers in China, speed up the development of alternatives and further disrupt chip supply chains. The share fell about 3% in Amsterdam trading on Tuesday and its US-listed shares lost more than 4%. China is expected to account for around 20% of ASML's 2026 sales, and UBS estimated that 30% to 50% of that revenue is at risk.",
+      "sources": [
+        {
+          "name": "MLQ",
+          "url": "https://mlq.ai/news/asml-falls-25-in-amsterdam-warns-match-act-could-worsen-chip-shortages/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/en-ae/news/2026/12/22/asml-stock-falls-nearly-3percent-as-us-chip-export-curbs-threaten-china-sales/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Around a fifth of sales come from China and servicing limits would cut into that if the bill becomes law, but Trump has not yet decided whether to sign."
+        }
+      ]
+    },
+    {
+      "id": "e171",
+      "date": "2026-12-22",
+      "people": [
+        "klein"
+      ],
+      "title": "SAP enters exclusive talks to buy French planning software company Pigment, reported at about €3 billion",
+      "where": "",
+      "summary": "SAP said on Tuesday it is in exclusive negotiations to acquire Pigment, a Paris company whose software uses AI for budgeting and business planning, and expects to close in the first half of 2027 after consultation with Pigment's works council and regulatory approval. SAP gave no price; the Financial Times reported about €3 billion, which Bloomberg described as the largest deal under Klein. SAP shares closed 1.4% lower as technology stocks weakened.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+        },
+        {
+          "name": "Dow Jones via MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-autowerte-hieven-dax-nach-oben-ce7959dad98cf320"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sap",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The purchase adds an AI planning product at a reported price that is small relative to SAP's size; the deal is not yet signed."
+        }
+      ]
+    },
+    {
+      "id": "e172",
+      "date": "2026-12-22",
+      "people": [
+        "blume",
+        "musk"
+      ],
+      "title": "EU car registrations rise 7.8% in November; Tesla's more than double while Volkswagen Group's fall 3.7%",
+      "where": "",
+      "summary": "Figures from the carmakers' association ACEA showed EU new car registrations up 7.8% in November to about 957,000, with battery-electric cars up about 62%. Tesla's EU registrations rose about 141% to 29,183, and by about 71% including the UK and EFTA countries. Volkswagen Group's fell 3.7% and BMW Group's 4.2%, while Mercedes-Benz's rose 9.5%. Market reports linked the shift to electric cars to high fuel prices.",
+      "sources": [
+        {
+          "name": "ACEA",
+          "url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/"
+        },
+        {
+          "name": "AktienCheck",
+          "url": "https://aktiencheck.de/en/artikel/eu-neuzulassungen-november-2026"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64396370/elon-musk-celebrates-tesla-model-ys-status-as-worlds-best-selling-car-despite-costing-more-than-its-closest-rivals-as-european-sales-surge-132"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "European registrations more than doubled from a low base a year earlier, which supports fourth-quarter deliveries due in early January."
+        },
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The group lost about three points of EU market share in a growing market, although one month's figures are volatile."
+        },
+        {
+          "company": "bmw",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Registrations fell 4.2% while the market grew."
+        },
+        {
+          "company": "mbg",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Registrations rose 9.5%, ahead of the market."
+        }
+      ]
+    },
+    {
+      "id": "e173",
+      "date": "2026-12-22",
+      "people": [
+        "blume",
+        "klein"
+      ],
+      "title": "DAX closes about 0.6% higher near 25,940 as carmakers gain again; SAP falls 1.4%",
+      "where": "",
+      "summary": "The DAX ended Tuesday about 0.6% higher at roughly 25,940 points after briefly passing 26,000. Mercedes-Benz rose 2.6%, BMW 2.2% and Volkswagen 1.8% as investors bought a sector that has lost about a fifth this year and as registration data showed stronger electric car sales. Technology shares lagged after the US chip export vote, with Infineon down 2.3% and SAP down 1.4%.",
+      "sources": [
+        {
+          "name": "Dow Jones via MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/xetra-schluss-autowerte-hieven-dax-nach-oben-ce7959dad98cf320"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "mbg",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 2.6% in a second day of sector buying rather than on company news."
+        },
+        {
+          "company": "bmw",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 2.2% with the sector."
+        },
+        {
+          "company": "vow",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose 1.8% with the sector, with the wage dispute still unresolved."
+        }
+      ]
+    },
+    {
+      "id": "e174",
+      "date": "2026-12-22",
+      "people": [
+        "xi",
+        "leijun"
+      ],
+      "title": "Hang Seng ends almost flat at 22,231 while Hong Kong technology shares fall 2.7%; Alibaba loses more than 3%",
+      "where": "",
+      "summary": "The Hang Seng index closed 0.07% higher at 22,230.68 on Tuesday after giving up early gains, on turnover of about HK$170 billion. The Hang Seng Tech index fell 2.66% and Alibaba dropped more than 3%, with AI hardware and optical networking shares leading losses. A Hong Kong market report linked the selling to renewed doubts about AI data centre spending after developments in the US, while banks, utilities and shipping shares rose.",
+      "sources": [
+        {
+          "name": "BBN Times",
+          "url": "https://www.bbntimes.com/financial/hang-seng-index-edges-up-to-22-230-as-ai-hardware-stocks-plunge"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell more than 3% in a sector-wide move tied to AI spending doubts rather than company news."
+        }
+      ]
+    },
+    {
+      "id": "e175",
+      "date": "2026-12-22",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China's commerce ministry threatens countermeasures over the US chip bill; Bloomberg reports retaliation would wait and a truce extension is expected",
+      "where": "",
+      "summary": "China's commerce ministry said on Tuesday that the US chip export legislation stretches the concept of national security and that China would resolutely take countermeasures if Washington goes ahead. Bloomberg reported that Beijing is deferring retaliation until the law is implemented, which could take months, and that US and Chinese officials are expected to agree on a call to extend the trade truce, which expires on 10 January, by two months. Neither government has confirmed an extension.",
+      "sources": [
+        {
+          "name": "AFP via The Jakarta Post",
+          "url": "https://www.thejakartapost.com/business/2026/12/22/china-threatens-countermeasures-over-us-chip-restrictions"
+        },
+        {
+          "name": "Bloomberg via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A reported two-month truce extension would lower the near-term risk of higher tariffs, but it is unconfirmed and the chip bill remains a source of friction."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The same reported extension would ease near-term trade risk for Chinese technology shares; it is not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "e176",
+      "date": "2026-12-21",
+      "people": [
+        "altman"
+      ],
+      "title": "OpenAI opens its unreleased GPT-Ada model to selected partners including AMD and widens access to models for security work",
+      "where": "",
+      "summary": "OpenAI announced Voyager, a paid programme that gives selected companies access to models it has not released publicly, starting with GPT-Ada; AMD, Shopify and Epic Games are among the first participants. OpenAI said the model reaches its highest internal risk threshold for cybersecurity and that the US government was given a preview, according to Bloomberg. Separately, the company widened access to its most capable models for defensive security tasks, and Altman said AI could make the internet much more secure.",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126"
+        },
+        {
+          "name": "TheStreet via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/sam-altman-wants-cryptographers-ai-111539772.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Early access to a model tested on chip design could help AMD's engineering, but no financial terms or results were given."
+        }
+      ]
+    },
+    {
+      "id": "e177",
+      "date": "2026-12-23",
       "people": [
         "musk"
       ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "spacex"
-        ],
-        "note": "A second ship catch on the same flight as a booster catch would complete the first full recovery of both stages; a failed return would have a small opposite effect."
-      }
+      "title": "Tesla is reported to begin delivering Cybercabs to private buyers in Austin",
+      "where": "Austin, Texas",
+      "summary": "Tesla-focused news sites reported that the first deliveries of privately owned Cybercabs are due on Wednesday in Austin, with at least two buyers saying they had delivery appointments. The car is priced at $29,990 plus a monthly autonomy subscription, and Musk said at the shareholder meeting on 3 December that only a handful would be sold before the end of the year. Tesla has not issued a statement.",
+      "sources": [
+        {
+          "name": "Drive Tesla Canada",
+          "url": "https://driveteslacanada.ca/news/cybercab-customer-deliveries-austin/"
+        },
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A first handful of private sales is a symbolic step for the product and does not change volumes this year."
+        }
+      ]
     },
+    {
+      "id": "e178",
+      "date": "2026-12-22",
+      "people": [
+        "merz"
+      ],
+      "title": "Merz does not rule out a higher value-added tax and says he will stay on with the SPD coalition",
+      "where": "",
+      "summary": "In a political podcast published on Tuesday, Merz declined to rule out raising value-added tax without announcing any increase, and said the state's share of economic output, at about 52%, is too high. He said he wants to continue governing with the SPD and would not walk away from the job, and left open whether he will run again in 2029. He rejected a joint federal and state working group on banning the AfD for now.",
+      "sources": [
+        {
+          "name": "Münster Aktuell",
+          "url": "https://ms-aktuell.de/welt/merz-machtwechsel-interview-22-12-2026/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e179",
+      "date": "2026-12-22",
+      "people": [
+        "xi"
+      ],
+      "title": "Xi chairs a top leadership meeting on relief after the Gansu earthquake",
+      "where": "Beijing",
+      "summary": "Xi chaired a meeting of the Communist Party's Politburo Standing Committee on Tuesday to plan relief and reconstruction after the magnitude 5.8 earthquake that struck Huining County in Gansu province on 14 December. State media put the toll at 62 dead across Gansu and neighbouring Ningxia. The meeting called for treatment of the injured, winter shelter and supplies, and faster damage assessment.",
+      "sources": [
+        {
+          "name": "Xinhua via gov.cn",
+          "url": "https://english.www.gov.cn/news/202612/22/content_WS6b2a813ac6d00ca5f9a0f144.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e180",
+      "date": "2026-12-22",
+      "people": [
+        "leijun"
+      ],
+      "title": "Lei Jun is reported to be seeking about RMB 50 billion from investors for Xiaomi's AI model unit",
+      "where": "",
+      "summary": "Chinese technology media reported on 21 December, citing an unnamed investor, that Lei Jun is personally approaching fund managers to raise about RMB 50 billion (roughly $7.5 billion) for MiMo, Xiaomi's AI model unit, after an earlier round fell short. The reports said Lei and other founders might contribute RMB 20 billion to 30 billion first. Xiaomi has not confirmed the figures and no valuation was reported.",
+      "sources": [
+        {
+          "name": "Billionaires.Africa",
+          "url": "https://billionaires.africa/2026/12/22/chinese-billionaire-lei-jun-reportedly-seeks-7-5-billion-for-xiaomis-ai-unit"
+        }
+      ],
+      "impacts": []
+    }
+  ],
+  "calendar": [
     {
       "date": "2026-12-23",
       "what": "Date by which Representative Maxine Waters asked the SEC to reply in writing to her request for an investigation of Huang's reinstatement at Nvidia (a request, not a binding deadline)",
@@ -4329,7 +4580,7 @@
     },
     {
       "date": "2026-12-23",
-      "what": "US personal consumption expenditures price index for November, 8:30 a.m. Eastern time (14:30 CET), with the third estimate of third-quarter GDP, durable goods orders and new home sales; the last major US data before the Federal Reserve meets on 26 and 27 January. Forecasts reported: headline prices up 3.7% from a year earlier and core up 3.2% to 3.3%. US markets close early on 24 December and are shut on 25 December",
+      "what": "US personal consumption expenditures price index for November, 8:30 a.m. Eastern time (14:30 CET), with the third estimate of third-quarter GDP, durable goods orders and new home sales; the last major US data before the Federal Reserve meets on 26 and 27 January. Forecasts reported: headline prices up 3.7% from a year earlier and core up 3.2% to 3.4%. US markets close early on 24 December and are shut on 25 December",
       "people": [
         "warsh"
       ],
@@ -4409,7 +4660,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December and now awaits Trump's decision, which could come on any day; the White House has not said whether he will sign, and no signing date has been reported. The defence policy bill failed in the Senate on 20 December and is expected to be rewritten in the new Congress (reported)",
+      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 22 December that he had just received it and \"we'll see\", and told the Wall Street Journal it could push chip shares down substantially; he is reported to have 10 days to decide (Bloomberg), so a decision could come on any day. The defence policy bill failed in the Senate on 20 December and is expected to be rewritten in the new Congress (reported)",
       "people": [
         "trump",
         "fouquet",
@@ -4423,7 +4674,7 @@
           "amd",
           "smic"
         ],
-        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, with China promising unspecified countermeasures; a veto or an unsigned bill would remove the risk for now."
+        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, with China promising countermeasures; a veto or an unsigned bill would remove the risk for now, though the unanimous votes suggest Congress could override."
       }
     },
     {
@@ -4508,7 +4759,7 @@
     },
     {
       "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date). China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended; no terms or date have been given. On 21 December China's foreign ministry said it would take measures in response to the chip export bill passed by the US Congress, without naming any",
+      "what": "US-China trade truce expires unless extended (reported expiry date). China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended. Bloomberg reported on 22 December that officials are expected to agree on a call to extend it by two months; neither government has confirmed this or given a date. On 22 December China's commerce ministry said it would take countermeasures if the US chip export bill goes ahead, and Beijing is reported to be holding back until the law is implemented",
       "people": [
         "trump",
         "xi"
