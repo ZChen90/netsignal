@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "people": [
     {
       "id": "musk",
@@ -429,7 +429,7 @@
       "a": "trump",
       "b": "xi",
       "type": "contact",
-      "note": "Met four times in 2026, most recently over dinner after the G20 in Doral on 15 December; no extension of the trade truce, which expires on 10 January, was announced"
+      "note": "Met four times in 2026, most recently over dinner after the G20 in Doral on 15 December; the US announced on 23 December that the trade truce is extended by six months to 10 July 2027"
     },
     {
       "a": "trump",
@@ -622,6 +622,12 @@
       "b": "nvda",
       "type": "rival",
       "note": "Intel is reported to be pitching its Crescent Island AI chip to Chinese customers as an alternative to Nvidia's"
+    },
+    {
+      "a": "spacex",
+      "b": "nvda",
+      "type": "customer",
+      "note": "Reported by the New York Times on 23 December to be Nvidia's largest customer, on course to spend about $250 billion on its chips in 2027 with the largest rebates; Nvidia held SpaceX shares worth about $21 billion at the end of June (reported)"
     }
   ],
   "events": [
@@ -2218,261 +2224,6 @@
       ]
     },
     {
-      "id": "e49",
-      "date": "2026-12-09",
-      "people": [
-        "warsh",
-        "trump"
-      ],
-      "title": "Fed raises rates a quarter point to 4.00% to 4.25% and signals further rises in 2027",
-      "where": "Washington, DC",
-      "summary": "The Federal Reserve raised its target range by a quarter point on Wednesday 9 December in a unanimous 12 to 0 vote, its second rise this year. Warsh said the median policymaker expects the rate at 4.6% at the end of 2027, which points to about half a point more. He said he had not received the email urging lower rates that a Trump aide was reported to have sent, and Trump repeated his demand for cuts on Truth Social. US indices fell nearly 1% after the decision and ended roughly flat; Hong Kong's monetary authority matched the rise and the Hang Seng slipped on Thursday morning.",
-      "sources": [
-        {
-          "name": "Yahoo Finance (Fed live coverage)",
-          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
-        },
-        {
-          "name": "Yahoo Finance (markets)",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-        },
-        {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/308276702"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "The rise itself was expected, but projections of roughly two more rises in 2027 keep pressure on highly valued shares; indices recovered their losses by the close."
-        }
-      ]
-    },
-    {
-      "id": "e50",
-      "date": "2026-12-09",
-      "people": [
-        "blume"
-      ],
-      "title": "Volkswagen books €3.5 billion for job cuts and lowers its 2026 revenue and margin outlook",
-      "where": "",
-      "summary": "Volkswagen said late on Tuesday 8 December that it will book €3.5 billion this year for severance and early retirement covering about 15,000 jobs at Volkswagen and Audi in Germany, Reuters reports. It lowered its 2026 outlook to revenue of about €310 billion, from €315 billion, and an operating margin before special items of 3.5%, from 4%. On Wednesday it added a bonus of up to €50,000 for non-production staff who accept voluntary redundancy by the end of February. The share fell 1.8% in evening trade and rose 1.5% on Wednesday, when Deutsche Bank analysts said the costliest part of the restructuring appeared to be done.",
-      "sources": [
-        {
-          "name": "Reuters via RTÉ",
-          "url": "https://www.rte.ie/news/business/2026/1209/1602244-volkswagen-flags-3-5-billion-in-job-cut-costs/"
-        },
-        {
-          "name": "Reuters via WKZO",
-          "url": "https://wkzo.com/2026/12/09/volkswagen-shares-rise-after-reaching-restructuring-milestone-in-job-cuts-drive/"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/vw-to-take-3-5-billion-hit-on-job-cuts-as-turnaround-speeds-up"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "The 2026 outlook was cut, but the share recovered the next day as analysts saw the charge as progress in the restructuring."
-        }
-      ]
-    },
-    {
-      "id": "e51",
-      "date": "2026-12-09",
-      "people": [
-        "altman"
-      ],
-      "title": "Microsoft falls about 4% as software shares slide",
-      "where": "",
-      "summary": "Microsoft fell about 4% in Wednesday trading, removing roughly $135 billion of market value, as software shares declined broadly, Forbes reports. The drop came a day after the company's president, Brad Smith, published a warning about loss of control over AI and called for safety legislation. Benzinga also pointed to a newsletter report that US officials are examining the role of large cloud providers in giving Chinese entities access to advanced AI, and to analyst concern about slower growth at OpenAI; none of these was confirmed as the cause.",
-      "sources": [
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
-        },
-        {
-          "name": "Benzinga",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63998746/microsoft-stock-falls-wednesday-whats-going-on"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "msft",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "A one-day fall of about 4% with several possible causes reported, including regulatory questions and concern about OpenAI's growth, and none confirmed."
-        }
-      ]
-    },
-    {
-      "id": "e52",
-      "date": "2026-12-09",
-      "people": [
-        "busch"
-      ],
-      "title": "Siemens to buy the PSCAD grid simulation software business from Manitoba Hydro for C$665 million",
-      "where": "",
-      "summary": "Siemens announced on 9 December that it will acquire the operations and staff behind PSCAD, a power grid simulation program, from Manitoba Hydro International for 665 million Canadian dollars, with exclusive long-term rights to the technology. The software will be combined with Siemens' existing grid planning products, and Winnipeg is to become its research centre for this type of simulation. Siemens expects to complete the deal in the first half of 2027.",
-      "sources": [
-        {
-          "name": "Siemens press release",
-          "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-manitoba-hydro-take-electrical-digital-twin-next-level"
-        },
-        {
-          "name": "Börsen-Zeitung",
-          "url": "https://boersen-zeitung.de/unternehmen-branchen/siemens-verstaerkt-software-geschaeft-mit-zukauf-in-kanada"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sie",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A small purchase for a company of Siemens' size that strengthens its grid software range."
-        }
-      ]
-    },
-    {
-      "id": "e53",
-      "date": "2026-12-09",
-      "people": [
-        "musk"
-      ],
-      "title": "German transport minister sees a good chance of EU agreement on Tesla's assisted-driving system before the 15 December vote",
-      "where": "",
-      "summary": "Germany's transport minister, Steffen Bilger, said on Wednesday 9 December that talks at technical level were under way and that he saw a good chance of a European consensus within days, Reuters reports. Germany had raised concerns about the system's name and its speed capabilities. France's transport ministry said on 4 December that it will vote in favour. EU member states are expected to vote on 15 December; a rejection would cancel the national approvals already granted.",
-      "sources": [
-        {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/germany-expects-eu-agreement-on-tesla-assisted-driving-tech-in-coming-days-ce7850dbd880f626"
-        },
-        {
-          "name": "GetTesla",
-          "url": "https://gettesla.com/articles/tesla-fsd-europe-vote-france-will-back-assisted-driving-dec-15"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Support from Germany and France makes approval more likely, but the vote has not taken place and the share fell on the day."
-        }
-      ]
-    },
-    {
-      "id": "e55",
-      "date": "2026-12-09",
-      "people": [
-        "fouquet"
-      ],
-      "title": "ASML slips as the Dutch trade minister lobbies in Washington against the MATCH Act",
-      "where": "Washington, DC",
-      "summary": "Dutch trade minister Sjoerd Sjoerdsma is in Washington on 9 and 10 December in what NL Times describes as a last attempt to stop the MATCH Act, which would press the Netherlands to bar sales of older ASML machines, parts and servicing to China. Prime Minister Rob Jetten plans to raise the matter with Trump at the G20 next week, and the report cites a JPMorgan estimate that the measure would reduce ASML's 2028 revenue by about 10%. ASML's US-listed shares fell 1.9% on Wednesday on fears of tighter export limits while European indices rose, GuruFocus reports.",
-      "sources": [
-        {
-          "name": "NL Times",
-          "url": "https://nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://www.gurufocus.com/news/9248278/european-stocks-rebound-as-asml-asml-slips-on-us-export-curb-fears"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "The share lagged the market on export-limit worries; the measure's fate depends on a defence bill that is still unsettled."
-        }
-      ]
-    },
-    {
-      "id": "e46",
-      "date": "2026-12-09",
-      "people": [
-        "xi"
-      ],
-      "title": "Chinese and Hong Kong shares fall as November inflation eases and stimulus hopes fade",
-      "where": "",
-      "summary": "Mainland and Hong Kong indices fell on Wednesday morning, with the CSI 300 down 0.7% and the Hang Seng down about 1% at the midday break, Reuters reports. Consumer and producer price inflation both slowed in November, and investors scaled back hopes of large new support after Monday's Politburo meeting. Property shares led the declines after a developer announced a rights issue; the reports name no specific cause for individual technology shares.",
-      "sources": [
-        {
-          "name": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40452778/china-hong-kong-stocks-fall-as-policy-cheer-fades-inflation-data-drops"
-        },
-        {
-          "name": "Kotak Neo",
-          "url": "https://www.kotakneo.com/news/global-markets/hang-seng-index-falls-over-220-points-as-us-fed-rate-hike-concerns-weigh-on-hong-kong-stocks/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e39",
-      "date": "2026-12-09",
-      "people": [
-        "huang"
-      ],
-      "title": "Nvidia files its delayed quarterly report with no restatement, confirms control weaknesses and cuts Huang's salary to $1",
-      "where": "",
-      "summary": "Nvidia filed its overdue quarterly report with the SEC on Wednesday 9 December, the last day of its extension. The filing says the control weaknesses, which centre on senior managers not reporting relationships as company policy requires, did not cause a misstatement of this quarter's or earlier financial statements, though earlier conclusions about internal controls should no longer be relied on. It also discloses several securities class actions and shareholder suits and says the board's independent investigation, begun on 8 November, is continuing. A separate filing sets Huang's base salary at $1, excludes him from cash bonuses and new share awards through fiscal 2028, and grants retention awards to four senior executives. The share closed up about 2% and was little changed after hours, Yahoo Finance reports.",
-      "sources": [
-        {
-          "name": "SEC (Nvidia quarterly report)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
-        },
-        {
-          "name": "SEC (Nvidia filing on executive pay)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "Filing within the extension and without a restatement removes the late-filing risk, but the control weaknesses, lawsuits and the board investigation remain open."
-        }
-      ]
-    },
-    {
-      "id": "e43",
-      "date": "2026-12-09",
-      "people": [
-        "merz"
-      ],
-      "title": "AfD candidate elected premier of Saxony-Anhalt; Merz rejects claims that CDU members helped in Bundestag question time",
-      "where": "Berlin, Bundestag",
-      "summary": "The state parliament of Saxony-Anhalt elected the AfD's Ulrich Siegmund as premier on 8 December with 44 votes in a secret ballot, five more than his party's seats, creating the first state government led by the party. In question time in the Bundestag on Wednesday 9 December, Merz rejected the accusation that CDU members had supplied the extra votes, saying there was no evidence, and said his party would not follow the AfD's course. The session was interrupted by protests from Left party members; the reports seen mention no economic policy announcements.",
-      "sources": [
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
-        },
-        {
-          "name": "ZDFheute",
-          "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e38",
       "date": "2026-12-11",
       "people": [
@@ -2869,38 +2620,6 @@
       ]
     },
     {
-      "id": "e66",
-      "date": "2026-12-09",
-      "people": [
-        "musk"
-      ],
-      "title": "Arizona county commission votes 7 to 2 to advance SpaceX's planned $50 billion data centre",
-      "where": "Bisbee, Arizona",
-      "summary": "The Cochise County zoning commission voted 7 to 2 on 9 December to allow SpaceX to use land for Colossus 3, a planned data centre with six gigawatts of computing capacity that is described as a $50 billion project. The vote followed close to ten hours of public hearings at which many residents objected over water use, power generation and wildlife. Reports describe it as a first zoning step.",
-      "sources": [
-        {
-          "name": "Arizona's Family",
-          "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"
-        },
-        {
-          "name": "Tucson Sentinel",
-          "url": "https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote"
-        },
-        {
-          "name": "Quartz",
-          "url": "https://qz.com/spacex-zoning-vote-arizona-data-center-colossus-121026"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "An early permitting step for a very large project; further approvals and financing are still needed."
-        }
-      ]
-    },
-    {
       "id": "e67",
       "date": "2026-12-10",
       "people": [
@@ -3020,23 +2739,6 @@
         {
           "name": "IOL",
           "url": "https://iol.co.za/news/south-africa/2026-12-12-ramaphosa-openai-ceo-sam-altman-explore-ai-co-operation-in-south-africa"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e82",
-      "date": "2026-12-09",
-      "people": [
-        "musk"
-      ],
-      "title": "SpaceX rejects AT&T's objections to its purchase of 800 MHz spectrum licences in an FCC filing",
-      "where": "",
-      "summary": "In a filing to the US Federal Communications Commission made public on 9 December, SpaceX answered AT&T's objections to its purchase of 546 paired 800 MHz licences from Grain Management, a deal reported at about $8 billion, Teslarati reported. AT&T had argued that SpaceX made no commitment to build out the spectrum and that it could go unused; SpaceX dismissed the concerns and said AT&T was protecting its own satellite investments. SpaceX cited more than 13 million broadband customers and more than 22 million Starlink Mobile customers. The FCC has not said when it will rule.",
-      "sources": [
-        {
-          "name": "Teslarati",
-          "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/"
         }
       ],
       "impacts": []
@@ -4096,7 +3798,7 @@
       ],
       "title": "Trump says \"we'll see\" on signing the chip export bill and warns it could push chip shares down",
       "where": "Mar-a-Lago, Palm Beach, Florida",
-      "summary": "Asked at Mar-a-Lago on Tuesday whether he would sign the Export Controls Modernization Act, Trump said he had just received it and was looking at it. In a Wall Street Journal interview he said the bill could drive chip company shares down very substantially. Bloomberg reported that he has 10 days to decide; both chambers passed the bill without a dissenting vote.",
+      "summary": "Asked at Mar-a-Lago on Tuesday whether he would sign the Export Controls Modernization Act, Trump said he had just received it and was looking at it. In a Wall Street Journal interview he said the bill could drive chip company shares down very substantially. Bloomberg reported that he has 10 days to decide; both chambers passed the bill without a dissenting vote. Newsweek reported on Wednesday that Trump said he was studying the bill in great detail and did not rule out a veto, while House Democratic leaders urged him to sign and the Dutch prime minister and senior EU figures criticised the bill. Speaking the same day, Trump said the US would keep selling chips abroad \"at a little bit lower level\" (AP).",
       "sources": [
         {
           "name": "Bloomberg via Business Standard",
@@ -4105,6 +3807,10 @@
         {
           "name": "ABC News",
           "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "name": "Newsweek via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
         }
       ],
       "impacts": [
@@ -4496,17 +4202,17 @@
       "people": [
         "musk"
       ],
-      "title": "Tesla is reported to begin delivering Cybercabs to private buyers in Austin",
+      "title": "Tesla delivers its first Cybercab to a private customer in Austin",
       "where": "Austin, Texas",
-      "summary": "Tesla-focused news sites reported that the first deliveries of privately owned Cybercabs are due on Wednesday in Austin, with at least two buyers saying they had delivery appointments. The car is priced at $29,990 plus a monthly autonomy subscription, and Musk said at the shareholder meeting on 3 December that only a handful would be sold before the end of the year. Tesla has not issued a statement.",
+      "summary": "Musk said on X on Wednesday that Tesla had made its first Cybercab delivery to an external customer, reposting a video of the car from a Tesla owners' club in Austin; Reuters described it as the first sale of the robotaxi to a private buyer. The two-seater, which has no steering wheel or pedals, costs $29,990 plus $299 a month for autonomous driving and can be used only in areas approved for Tesla's robotaxi service. The US road safety regulator has been examining since September how Tesla certified the vehicle as meeting federal standards. Musk said on 3 December that only a handful would be sold before the end of the year.",
       "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723"
+        },
         {
           "name": "Drive Tesla Canada",
           "url": "https://driveteslacanada.ca/news/cybercab-customer-deliveries-austin/"
-        },
-        {
-          "name": "Teslarati",
-          "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/"
         }
       ],
       "impacts": [
@@ -4568,32 +4274,313 @@
         }
       ],
       "impacts": []
-    }
-  ],
-  "calendar": [
+    },
     {
+      "id": "e181",
       "date": "2026-12-23",
-      "what": "Date by which Representative Maxine Waters asked the SEC to reply in writing to her request for an investigation of Huang's reinstatement at Nvidia (a request, not a binding deadline)",
       "people": [
-        "huang"
+        "trump",
+        "xi"
+      ],
+      "title": "US says it has agreed with China to extend the trade truce by six months to 10 July 2027",
+      "where": "",
+      "summary": "Treasury Secretary Bessent and Trade Representative Greer announced on Wednesday that the US and China will extend their trade truce, due to expire on 10 January, until 10 July 2027. Under it both sides keep tariffs at reduced levels and ease export restrictions, including China's on rare earths. Trump said both sides would avoid further escalation; the Associated Press reported that China's embassy did not immediately comment. The extension is longer than the two months Bloomberg had reported was under discussion, and Trump has still not decided on the chip export bill.",
+      "sources": [
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "Removes the January risk of higher US tariffs on Chinese goods for six months; an extension was expected, though not one this long."
+        },
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "The same reduction in trade risk applies, and the share rose 4.6% in Hong Kong on the day."
+        },
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Keeps rare earth supplies and tariffs stable for now, but the chip export bill and China's threatened response are still open."
+        }
       ]
     },
     {
+      "id": "e182",
       "date": "2026-12-23",
-      "what": "US personal consumption expenditures price index for November, 8:30 a.m. Eastern time (14:30 CET), with the third estimate of third-quarter GDP, durable goods orders and new home sales; the last major US data before the Federal Reserve meets on 26 and 27 January. Forecasts reported: headline prices up 3.7% from a year earlier and core up 3.2% to 3.4%. US markets close early on 24 December and are shut on 25 December",
       "people": [
+        "xi",
+        "trump",
+        "fouquet"
+      ],
+      "title": "Reuters: China weighs broad rare earth export curbs, including a possible ban, if the US chip bill becomes law",
+      "where": "",
+      "summary": "Reuters reported on Wednesday, citing people familiar with the matter, that Beijing is considering sweeping new limits on rare earth exports in response to the US chip export bill, possibly including an outright ban and controls on foreign-made chipmaking equipment that contains Chinese rare earths. Reuters said it could not confirm that any decision had been taken, and a US official expects Beijing to wait and see how the law is implemented. ASML, which has said it has prepared for rare earth restrictions since 2024, declined to comment. US rare earth miners' shares rose after the report, which appeared before Washington announced the truce extension.",
+      "sources": [
+        {
+          "name": "Reuters via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs-5102747"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Controls reaching equipment that contains Chinese rare earths would hit its machines directly, on top of the US limits on servicing in China; nothing has been decided."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A rare earth cut-off would disrupt chip supply chains broadly, but it is a reported option that depends on Trump signing the bill."
+        }
+      ]
+    },
+    {
+      "id": "e183",
+      "date": "2026-12-23",
+      "people": [
+        "musk",
+        "huang"
+      ],
+      "title": "New York Times: SpaceX is set to spend about $250 billion on Nvidia chips in 2027 and gets the largest rebates; Nvidia rises 4.4%",
+      "where": "",
+      "summary": "The New York Times reported that SpaceX is on course to spend about $250 billion on Nvidia chips next year, roughly a third of Nvidia's projected sales, making it Nvidia's largest customer. The report said SpaceX has in some quarters received bigger rebates than all other customers combined, along with faster deliveries, and that Musk has at times paused purchases over price. An Nvidia spokesman disputed one detail of the account; Musk and SpaceX did not respond to the paper. Nvidia closed 4.36% higher at $140.81 on Wednesday, a move market reports linked to the SpaceX report and to easing worries about export limits.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "positive",
+          "strength": "moderate",
+          "why": "A single buyer reported to account for about a third of projected 2027 sales supports demand, but it concentrates revenue in one customer that receives discounts and funds purchases with debt."
+        },
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Spending on this scale, after $40 billion already borrowed for chips, adds to questions about how its AI build-out is financed; the report itself changes little."
+        }
+      ]
+    },
+    {
+      "id": "e184",
+      "date": "2026-12-23",
+      "people": [
+        "warsh",
+        "trump"
+      ],
+      "title": "US inflation gauge comes in above forecasts at 3.8%, with the core rate at a three-year high of 3.4%",
+      "where": "",
+      "summary": "The personal consumption expenditures price index rose 3.8% in November from a year earlier, against forecasts of 3.7%, and the core measure rose 3.4%, against 3.3% expected and the highest in three years. Yahoo Finance reported that the figures reinforced expectations of another Federal Reserve rate rise at the meeting on 26 and 27 January, with markets pricing a chance of roughly 85%. New York Fed President Williams said spending on AI is adding to inflation pressure, while Governor Bowman said conditions could shift in either direction.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+        },
+        {
+          "name": "Yahoo Finance (market report)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Firms up a January rate rise that was already largely priced in; shares rose on the day regardless."
+        },
+        {
+          "company": "usbanks",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Higher rates for longer support lending margins, a small effect given how much was already expected."
+        }
+      ]
+    },
+    {
+      "id": "e185",
+      "date": "2026-12-23",
+      "people": [
+        "trump",
+        "huang",
         "warsh"
       ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "usgrowth",
-          "usbanks"
-        ],
-        "note": "Futures priced a nearly 83% chance of a January rate rise as of 20 December (CME FedWatch, reported); inflation above forecasts would firm that up and weigh on growth shares, while a soft reading would ease it."
-      },
-      "alerted": "2026-12-21"
+      "title": "Wall Street rebounds: S&P 500 up 0.82% at 7,378, Nasdaq up 1.14% and the Dow closes above 50,000",
+      "where": "",
+      "summary": "US shares rose on Wednesday, the last full session before Christmas: the S&P 500 gained 0.82% to 7,378.44, the Nasdaq Composite 1.14% to 25,028.96 and the Dow 0.65% to 50,106.46. Oil fell by more than 3% after Trump said there was no immediate plan for military action against Iran, and chip shares recovered part of Tuesday's losses, with Nvidia up 4.36%, Broadcom 2.75% and AMD 2.52%. The 10-year Treasury yield stayed near 5.02% after the stronger inflation data. Tesla ended about 0.5% higher at $394.02.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+        },
+        {
+          "name": "Yahoo Finance (Nvidia)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A 1.1% rise on lower oil prices and a chip rebound in thin pre-holiday trading, with yields still near 5%."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share recovered 2.5% of Tuesday's roughly 7% intraday fall as export worries eased."
+        }
+      ]
     },
+    {
+      "id": "e186",
+      "date": "2026-12-23",
+      "people": [
+        "arnault"
+      ],
+      "title": "Arnault family sets its cash offer for the remaining Christian Dior shares at €426, below the €469 indicated in September",
+      "where": "",
+      "summary": "Christian Dior said on Wednesday that the Arnault family group will offer €426 in cash for each share it does not already own, a price set at 95% of net asset value. The September announcement had given an illustrative €469.05 and said the final price would follow LVMH's share price, which has since fallen. Shareholders vote on 30 December on converting Christian Dior into a partnership limited by shares; the offer document is to be filed with the French regulator in January, the offer is expected to open in the first quarter, and no squeeze-out is planned.",
+      "sources": [
+        {
+          "name": "Christian Dior via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427082/0/en/christian-dior-proposed-tender-offer-for-christian-dior-shares.html"
+        },
+        {
+          "name": "WWD",
+          "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e187",
+      "date": "2026-12-23",
+      "people": [
+        "blume",
+        "busch",
+        "merz"
+      ],
+      "title": "DAX closes 1.4% higher at 26,306 in its last session before Christmas; carmakers and Siemens gain",
+      "where": "",
+      "summary": "The DAX ended Wednesday 1.41% higher at 26,305.62 points. Volkswagen, Mercedes-Benz and BMW rose by up to 2.3% as the sector's recovery continued, and Siemens was about 2.1% higher at €265.05 in late trading. Dow Jones attributed the gains to year-end buying, a sharp fall in oil prices after Trump said there were no new plans to attack Iran, and a recovery in technology shares after the sell-off over US export limits; Rheinmetall rose 3.6%.",
+      "sources": [
+        {
+          "name": "Dow Jones via finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852035"
+        },
+        {
+          "name": "finanzen.ch (Siemens)",
+          "url": "https://finanzen.ch/nachrichten/aktien/siemens-aktie-kursbewegung-23-12-2026-1031803633"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Rose with the sector for a third day without company news; the wage dispute is unresolved."
+        },
+        {
+          "company": "sie",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share gained about 2% in a broad market rise, with no company news cited."
+        }
+      ]
+    },
+    {
+      "id": "e188",
+      "date": "2026-12-24",
+      "people": [
+        "xi",
+        "leijun"
+      ],
+      "title": "Hang Seng gains 1.6% on Wednesday and a further 103 points in the Christmas Eve half-day; Tencent rises 4.6%",
+      "where": "",
+      "summary": "The Hang Seng index rose 1.63% to 22,593.49 on Wednesday as internet shares led a rebound: Tencent gained 4.64% and Alibaba 2.88%, which a market report linked to money moving into lower-valued shares and to usage data for a Tencent AI product. In Thursday's shortened Christmas Eve session the index added 103 points to close at 22,697 and the Hang Seng Tech index rose 0.8%, with Alibaba down 0.1% and Tencent down 0.4%. A Hong Kong market headline said Xiaomi gained more than 2% on Thursday.",
+      "sources": [
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309570804"
+        },
+        {
+          "name": "Dimsum Daily",
+          "url": "https://www.dimsumdaily.hk/hang-seng-index-closes-103-points-higher-at-22697-in-christmas-eve-half-day-session/"
+        },
+        {
+          "name": "AASTOCKS",
+          "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1555343/latest-news"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tencent",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A 4.6% one-day gain in a sector rebound, helped by product usage data, before a small fall on Thursday."
+        },
+        {
+          "company": "baba",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share recovered 2.9% on Wednesday after Tuesday's fall, in a sector-wide move."
+        }
+      ]
+    },
+    {
+      "id": "e189",
+      "date": "2026-12-23",
+      "people": [
+        "altman"
+      ],
+      "title": "Altman publicly calls for a new US federal agency to set capability limits for the most powerful AI systems",
+      "where": "",
+      "summary": "In a post on X reported on Wednesday, Altman urged the US government to create an agency that would oversee only the most capable AI developers and systems able to cause catastrophic harm. Such systems would have to observe common capability limits and present a safety case to go beyond them. He wrote that models are now smarter than people in some important ways and that the agency would eventually need to limit how capable AI can be relative to people. Other AI company leaders had not responded when the report appeared; Altman took a similar proposal to Washington last week.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ],
+      "impacts": []
+    }
+  ],
+  "calendar": [
     {
       "date": "2026-12-29",
       "what": "China's export controls on robots take effect",
@@ -4603,7 +4590,7 @@
     },
     {
       "date": "2026-12-30",
-      "what": "Christian Dior shareholders vote on the merger with the Arnault family holding company Agache, which would hold 49.76% of LVMH's capital and 65.55% of its votes (date reported by Reuters; the company says the meetings are at the end of December). The French regulator has exempted the family from a mandatory bid, and a cash offer for the remaining Christian Dior shares is to be filed in early 2027",
+      "what": "Christian Dior combined shareholder meeting on the reorganisation with the Arnault family holding company Agache, including the company's conversion into a partnership limited by shares (date given in the company's 23 December release); the combined entity would hold 49.76% of LVMH's capital and 65.55% of its votes (reported). The family has set its cash offer for the remaining Christian Dior shares at €426, to be filed with the French regulator in January and expected to open in the first quarter",
       "people": [
         "arnault"
       ]
@@ -4624,7 +4611,7 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued, talks were reported stalled as of 21 December, and the US ambassador has said the date could slip if talks progress",
+      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued and no deal had been announced as of 23 December (reported), and the US ambassador has said the date could slip if talks progress",
       "people": [
         "trump"
       ]
@@ -4646,7 +4633,7 @@
     },
     {
       "date": "2027-01-02",
-      "what": "Tesla's fourth-quarter production and delivery figures, expected around 2 January and possibly on Monday 4 January (date expected by Goldman Sachs from past practice, reported; not confirmed by Tesla)",
+      "what": "Tesla's fourth-quarter production and delivery figures, expected in early January: 2 January falls on a Saturday, so the report could come that day or on Monday 4 January (dates expected from past practice, reported; not confirmed by Tesla)",
       "people": [
         "musk"
       ],
@@ -4660,7 +4647,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 22 December that he had just received it and \"we'll see\", and told the Wall Street Journal it could push chip shares down substantially; he is reported to have 10 days to decide (Bloomberg), so a decision could come on any day. The defence policy bill failed in the Senate on 20 December and is expected to be rewritten in the new Congress (reported)",
+      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 22 December that he had just received it and \"we'll see\", and on 23 December was reported to be studying it in detail without ruling out a veto; he is reported to have 10 days to decide (Bloomberg), so a decision could come on any day. On 23 December the US announced a six-month extension of the trade truce with China, and Reuters reported that Beijing is weighing broad rare earth export curbs if the bill becomes law",
       "people": [
         "trump",
         "fouquet",
@@ -4674,7 +4661,7 @@
           "amd",
           "smic"
         ],
-        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, with China promising countermeasures; a veto or an unsigned bill would remove the risk for now, though the unanimous votes suggest Congress could override."
+        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, and could trigger the rare earth curbs Beijing is reported to be weighing despite the extended truce; a veto or an unsigned bill would remove the risk for now, though the unanimous votes suggest Congress could override."
       }
     },
     {
@@ -4758,23 +4745,6 @@
       ]
     },
     {
-      "date": "2027-01-10",
-      "what": "US-China trade truce expires unless extended (reported expiry date). China's commerce ministry said on 17 December that both sides will work toward extending it, and Trump has said it will be extended. Bloomberg reported on 22 December that officials are expected to agree on a call to extend it by two months; neither government has confirmed this or given a date. On 22 December China's commerce ministry said it would take countermeasures if the US chip export bill goes ahead, and Beijing is reported to be holding back until the law is implemented",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "baba",
-          "tencent",
-          "nvda"
-        ],
-        "note": "A formal extension before the date would make this a non-event; if Trump signs the chip export bill and China responds with limits on rare earths, or no extension is announced, higher tariffs and supply restrictions return as a risk."
-      }
-    },
-    {
       "date": "2027-01-18",
       "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde's last before she is due to leave the ECB in February, and Trump has been invited (attendance not confirmed)",
       "people": [
@@ -4847,7 +4817,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Futures priced a nearly 83% chance of another quarter-point rise as of 20 December (CME FedWatch, reported), and several Fed officials have said they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
+        "note": "Markets priced roughly an 85% chance of another quarter-point rise after November's inflation gauge came in above forecasts on 23 December (reported), and several Fed officials have said they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
       }
     },
     {
