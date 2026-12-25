@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "people": [
     {
       "id": "musk",
@@ -2190,40 +2190,6 @@
       "impacts": []
     },
     {
-      "id": "e54",
-      "date": "2026-12-10",
-      "people": [
-        "huang"
-      ],
-      "title": "TSMC reports November revenue of about NT$562 billion, up roughly 64% from a year earlier",
-      "where": "",
-      "summary": "TSMC reported November revenue of about NT$561.9 billion on Thursday 10 December, roughly 64% more than a year earlier, according to Bloomberg and CNBC. Growth was at about the same pace as in October, which reports read as a sign that demand for AI chips remains strong after the recent sell-off in the sector.",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
-        },
-        {
-          "name": "Let's Data Science (citing Bloomberg)",
-          "url": "https://letsdatascience.com/news/tsmc-reports-64-jump-in-november-revenue-on-ai-demand-2cb20387"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsmc",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Monthly sales kept growing at October's pace, in line with what analysts expect for the quarter."
-        },
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Steady orders at its main manufacturer point to continued demand for AI chips."
-        }
-      ]
-    },
-    {
       "id": "e38",
       "date": "2026-12-11",
       "people": [
@@ -2274,292 +2240,6 @@
       "impacts": []
     },
     {
-      "id": "e22",
-      "date": "2026-12-10",
-      "people": [
-        "leijun"
-      ],
-      "title": "Xiaomi launches the Xiaomi 18 in China from RMB 5,499; Lei Jun misses the launch event",
-      "where": "China",
-      "summary": "Xiaomi launched its Xiaomi 18 flagship phone in China on the evening of 10 December at a starting price of RMB 5,499, or RMB 4,999 after subsidy, with a Qualcomm Snapdragon 8 Elite chip made on a 2-nanometre process. The event was hosted by president Lu Weibing; Lei Jun was absent from an in-person launch for the first time, which AAStocks reports was due to a meeting at the Xiaomi car factory. Xiaomi also launched AI glasses. The share had risen earlier in the week from its lowest level since mid-October.",
-      "sources": [
-        {
-          "name": "AAStocks",
-          "url": "https://www.aastocks.com/en/stocks/news/aafn-con/now.1559134/latest-news"
-        },
-        {
-          "name": "Futu News",
-          "url": "https://news.futunn.com/en/post/1007042964/xiaomi-18-officially-launches-with-a-starting-price-of-cny"
-        },
-        {
-          "name": "Beebom",
-          "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "xiaomi",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A flagship launch supports phone sales, but it is a regular product cycle the market expects."
-        }
-      ]
-    },
-    {
-      "id": "e8",
-      "date": "2026-12-10",
-      "people": [
-        "blume",
-        "trump"
-      ],
-      "title": "Volkswagen board postpones its decision on Audi's US plant and aims to decide before Christmas",
-      "where": "Germany",
-      "summary": "Volkswagen's supervisory board discussed Audi's planned US plant on Thursday 10 December without voting; a spokesperson said final talks should follow quickly and the board will take the decision before Christmas. Audi's own board had approved the plan unanimously on 7 December, but a new plant needs a two-thirds majority on the 20-member group board, half of which is held by employee representatives who have tied approval to secure prospects for German sites. Works council chief Daniela Cavallo says a model promised to Audi's Neckarsulm plant had already been promised to Zwickau, and dpa-AFX reports it is not known what part that dispute played in the delay. The plan announced in October named Georgia, about $4 billion and roughly 200,000 SUVs a year.",
-      "sources": [
-        {
-          "name": "onvista (dpa-AFX)",
-          "url": "https://www.onvista.de/news/2026/12-10-roundup-audi-werk-in-den-usa-vw-will-vor-weihnachten-entscheiden-0-10-26590339"
-        },
-        {
-          "name": "autoevolution",
-          "url": "https://www.autoevolution.com/news/audi-s-4-billion-us-factory-is-stuck-in-the-volkswagen-group-s-boardroom-279726.html"
-        },
-        {
-          "name": "finanzen.net (dpa-AFX)",
-          "url": "https://www.finanzen.net/nachricht/aktien/standortentscheidung-volkswagen-aktie-kaum-veraendert-audi-aufsichtsrat-billigt-neues-us-werk-00-16105824"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "The delay prolongs uncertainty over Audi's answer to US tariffs and shows the conflict with labour over German sites is unresolved, but a decision is still expected this month."
-        }
-      ]
-    },
-    {
-      "id": "e58",
-      "date": "2026-12-10",
-      "people": [
-        "huang"
-      ],
-      "title": "Lawmakers criticise Huang after closed House Intelligence hearing; Nvidia changes how it sells to smaller cloud firms and closes about 5% lower",
-      "where": "Washington, DC",
-      "summary": "Jensen Huang appeared at a classified House Intelligence Committee hearing on Thursday 10 December. In a published opening statement he took responsibility for a personal relationship with a former executive of Nvidia customer Megaspeed and for poor device security abroad, and acknowledged that Nvidia chips had been smuggled to China. He said Nvidia will supply smaller cloud providers with complete systems that it keeps ownership of and tracks, and has raised its security chief to executive rank. Afterwards the committee's senior Democrat, Jim Himes, called the matter a counterintelligence catastrophe and Republican Pat Fallon said he did not think Huang should remain chief executive, CNBC reported. Nvidia closed about 5% lower near $126, its lowest level of 2026, on a day when the wider market fell about 3%; its quarterly report also says fines over deliveries to a Taiwan customer are reasonably possible.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-        },
-        {
-          "name": "The Inference",
-          "url": "https://theinference.org/article/nvidia-sheds-150-billion-as-ceo-jensen-huang-admits-poor-judgment-about-security-to-congress"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "strong",
-          "why": "Members of both parties questioned Huang's position, oversight is set to continue, and keeping ownership of systems sold to smaller cloud firms changes how Nvidia books part of its business."
-        }
-      ]
-    },
-    {
-      "id": "e59",
-      "date": "2026-12-10",
-      "people": [
-        "warsh"
-      ],
-      "title": "Wall Street has its worst day in weeks as inflation stays at 3.7% a day after the Fed rate rise",
-      "where": "",
-      "summary": "US consumer prices fell 0.1% in November from October but were 3.7% higher than a year earlier, in line with forecasts, while core inflation rose to 2.9%. Coming a day after the Fed raised rates and projected two more rises in 2027, the data pushed the 10-year Treasury yield as high as 4.99%. The S&P 500 closed down 2.9%, the Dow 3.1% and the Nasdaq 3.0%, with about 95% of S&P 500 stocks lower and AI-related shares also weak, the Associated Press reported. An analyst quoted by CBS News said a further rise at the Fed's January meeting remains the most likely outcome.",
-      "sources": [
-        {
-          "name": "Yahoo Finance (AP)",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
-        },
-        {
-          "name": "BNN Bloomberg (AP)",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Inflation well above target keeps further Fed rises in view and long-term yields near 5%, which weighs most on highly valued growth shares; the Nasdaq fell 3%."
-        }
-      ]
-    },
-    {
-      "id": "e60",
-      "date": "2026-12-10",
-      "people": [
-        "trump",
-        "fouquet",
-        "huang"
-      ],
-      "title": "House rejects the procedural rule for the defence bill 197 to 224, stalling the MATCH Act and AI chip export measures",
-      "where": "Washington, DC",
-      "summary": "The House voted 197 to 224 on Thursday 10 December against the rule needed to debate the annual defence bill, with 14 Republicans joining Democrats, Chip Dispatch reported. The bill carries the MATCH Act on chipmaking equipment sales to China and several AI chip export measures; the vote blocks debate rather than rejecting those measures, but they now depend on a rescue of the bill before Congress adjourns. Separately, Senate Majority Leader John Thune dropped his attempt to attach the defence bill to year-end funding legislation, and the New York Times reports the fate of major pending bills is uncertain before Democrats take control of Congress in January.",
-      "sources": [
-        {
-          "name": "Chip Dispatch",
-          "url": "https://chipdispatch.com/articles/197224-house-vote-leaves-chip-export-controls-in-ndaa-limbo"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
-        },
-        {
-          "name": "GV Wire (New York Times)",
-          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "The measure that would restrict ASML's China sales and servicing is now less likely to become law this year, though it could return in the next Congress."
-        },
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "New statutory limits on AI chip exports are delayed, but existing licence rules and the investigations are unchanged."
-        },
-        {
-          "company": "amd",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The same AI chip export measures would apply to AMD and are delayed."
-        },
-        {
-          "company": "smic",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Chinese chipmakers benefit when US restrictions tighten, and that tightening is postponed."
-        }
-      ]
-    },
-    {
-      "id": "e61",
-      "date": "2026-12-10",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "Trump says the US will extend its trade truce with China ahead of the G20",
-      "where": "Washington, DC",
-      "summary": "Asked by reporters on Thursday 10 December about the trade truce with Beijing, which expires on 10 January, President Trump said it will be extended; he gave no length, AFP reported. Trump and Xi are widely expected to meet at the G20 summit in Miami on 14 and 15 December. A Chinese embassy spokesperson said the two heads of state intend to attend each other's meetings, though Beijing has not formally announced Xi's attendance. China has warned it could take countermeasures against new US tariffs aimed at excess industrial capacity.",
-      "sources": [
-        {
-          "name": "Yahoo News (AFP)",
-          "url": "https://sg.news.yahoo.com/trump-says-extend-china-trade-153025852.html"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "An extended truce lowers the risk of new tariffs and countermeasures in January, but no terms or length have been set."
-        },
-        {
-          "company": "tencent",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "An extended truce lowers the risk of new tariffs and countermeasures in January, but no terms or length have been set."
-        }
-      ]
-    },
-    {
-      "id": "e62",
-      "date": "2026-12-10",
-      "people": [
-        "xi"
-      ],
-      "title": "China's Central Economic Work Conference pledges a more proactive fiscal stance, rate cuts and higher imports for 2027",
-      "where": "Beijing",
-      "summary": "China's annual Central Economic Work Conference was held in Beijing on 9 and 10 December, and Xi Jinping gave the main speech, Xinhua reported. According to Reuters' account of the readout, leaders pledged to lift domestic consumption and imports to promote more balanced trade, take a proactive fiscal stance, cut interest rates and add liquidity, and speed up the adoption of AI across the economy. Chinese press analysis says stabilising the property market moved up the list of priorities. Reuters notes that similar pledges on domestic demand in earlier years produced limited results. Xinhua's account of the readout also calls for closer monitoring and assessment of how AI affects employment and for a system of AI governance and risk prevention.",
-      "sources": [
-        {
-          "name": "Yahoo Finance (Reuters)",
-          "url": "https://finance.yahoo.com/economy/policy/articles/chinese-leaders-pledge-maintain-proper-102935836.html"
-        },
-        {
-          "name": "Global Times (Xinhua)",
-          "url": "https://www.globaltimes.cn/page/202612/1375992.shtml"
-        },
-        {
-          "name": "Chinese government (readout, in Chinese)",
-          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Consumption support and easier money help online retail, but the readout gave no figures and earlier pledges had limited effect."
-        },
-        {
-          "company": "tencent",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Support for domestic demand and AI adoption is favourable, but the readout gave no figures."
-        }
-      ]
-    },
-    {
-      "id": "e63",
-      "date": "2026-12-10",
-      "people": [
-        "busch"
-      ],
-      "title": "Siemens and Siemens Healthineers sign the agreement to spin off a 34.1% stake to Siemens shareholders",
-      "where": "",
-      "summary": "Siemens and Siemens Healthineers said on 10 December that they have concluded the spin-off agreement under which Siemens will hand 34.1% of Healthineers directly to its own shareholders, at one Healthineers share for every two Siemens shares. Both companies' shareholder meetings, planned for February 2027, must approve the step, and it is due to take effect on 30 April 2027. Siemens will stop consolidating Healthineers in fiscal 2027. The joint spin-off report is due on 17 December.",
-      "sources": [
-        {
-          "name": "Siemens (press release)",
-          "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-siemens-healthineers-conclude-spin-agreement"
-        },
-        {
-          "name": "Siemens Healthineers (press release)",
-          "url": "https://www.siemens-healthineers.com/press/releases/separation"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/siemens-and-healthineers-sign-separation-pact-ahead-of-april-2027-spinoff-5080065"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sie",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The signing fixes the terms and timetable of a separation that was already announced and that investors expected."
-        }
-      ]
-    },
-    {
       "id": "e64",
       "date": "2026-12-11",
       "people": [
@@ -2590,55 +2270,6 @@
           "why": "A second day of losses took the two-day fall to about 5%; it reflects sector-wide worry about AI competition and higher rates rather than news from SAP itself."
         }
       ]
-    },
-    {
-      "id": "e65",
-      "date": "2026-12-10",
-      "people": [
-        "musk"
-      ],
-      "title": "Tesla starts public Cybercab robotaxi rides in Miami, its third city",
-      "where": "Miami, Florida",
-      "summary": "Tesla opened Cybercab rides to the public in Miami on Thursday 10 December, according to its Robotaxi account, making Miami the third Cybercab city after Austin and Dallas and the first outside Texas. Tesla enlarged its Miami service area to about 125 square miles two days earlier and has not said how many vehicles are in use or what fares apply. Miami-Dade County says it has no data-sharing agreements with autonomous vehicle operators, EVXL reported.",
-      "sources": [
-        {
-          "name": "EVXL",
-          "url": "https://evxl.co/2026/12/10/tesla-cybercab-miami-rides-start-third-city-first-outside-texas/"
-        },
-        {
-          "name": "Local 10 News",
-          "url": "https://local10.com/features/2026/12/10/teslas-driverless-cybercab-hits-miami-streets-offering-glimpse-into-future-of-transportation"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The launch took place on the announced date and widens the robotaxi service, but fleet size and revenue are undisclosed."
-        }
-      ]
-    },
-    {
-      "id": "e67",
-      "date": "2026-12-10",
-      "people": [
-        "merz"
-      ],
-      "title": "Merz meets state premiers on energy and bureaucracy; EU budget summit is postponed to January",
-      "where": "Berlin",
-      "summary": "Chancellor Friedrich Merz met the premiers of the German states at the Chancellery on Thursday 10 December and described the talks as constructive. He said no gas shortage is expected, asked the Bundesrat to approve a six-law energy package on 18 December, and announced a financing tool through KfW to strengthen the equity of local utilities, along with a law to cut reporting duties in the first half of 2027. Merz also said the EU summit on the next long-term budget planned for next week has been called off because Spain's caretaker government could not negotiate; Euronews reports it has moved to the second half of January.",
-      "sources": [
-        {
-          "name": "Berlin Story News (dts)",
-          "url": "https://www.berlinstory.de/news/merz-zieht-positive-bilanz-nach-bund-laender-treffen"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
-        }
-      ],
-      "impacts": []
     },
     {
       "id": "e78",
@@ -4570,11 +4201,200 @@
       ],
       "title": "Altman publicly calls for a new US federal agency to set capability limits for the most powerful AI systems",
       "where": "",
-      "summary": "In a post on X reported on Wednesday, Altman urged the US government to create an agency that would oversee only the most capable AI developers and systems able to cause catastrophic harm. Such systems would have to observe common capability limits and present a safety case to go beyond them. He wrote that models are now smarter than people in some important ways and that the agency would eventually need to limit how capable AI can be relative to people. Other AI company leaders had not responded when the report appeared; Altman took a similar proposal to Washington last week.",
+      "summary": "In a post on X on Wednesday, Altman urged the US government to create an agency that would oversee only the most capable AI developers and systems able to cause catastrophic harm. Such systems would have to observe common capability limits and present a safety case to go beyond them. He wrote that models are now smarter than people in some important ways, and the Associated Press reported that OpenAI says it has substantially slowed its own pace of capability gains to concentrate on safety and security. Altman took a similar proposal to Washington last week.",
       "sources": [
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e190",
+      "date": "2026-12-24",
+      "people": [
+        "trump",
+        "xi",
+        "huang",
+        "fouquet"
+      ],
+      "title": "Trump says he will sign the chip export bill and rules out a veto; China warns of \"resolute countermeasures\"",
+      "where": "Mar-a-Lago, Palm Beach, Florida",
+      "summary": "Trump told reporters at Mar-a-Lago on Thursday that he would read the Export Controls Modernization Act that evening and sign it, and told NBC News by phone that he would not veto it although it could cause problems. No signing date was given and none had been reported by late Thursday evening. China's embassy in Washington told Reuters that Beijing would respond with resolute countermeasures if the bill goes ahead. In the shortened US session ASML's US-listed shares fell 1.5%, AMD 1.3% and Intel 1.6%, while Nvidia rose 0.7%.",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "A signature would make limits on servicing chip equipment in China law, and Chinese customers took about a fifth of ASML's sales; the share fell 1.5% after sharper falls earlier in the week."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The bill fixes the existing ban on its most advanced chips in China in law and raises the risk of Chinese retaliation, but the share rose on the day and much of this was already expected."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The same limits apply to AMD's AI chips, though it describes its China AI chip sales as not material at present."
+        },
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Tighter limits on equipment servicing would make it harder for Chinese chipmakers to maintain foreign tools, though the detail depends on how the law is applied."
+        }
+      ]
+    },
+    {
+      "id": "e191",
+      "date": "2026-12-24",
+      "people": [
+        "trump",
+        "warsh"
+      ],
+      "title": "Wall Street rises in the shortened Christmas Eve session: S&P 500 up 0.7% at 7,431 and the Dow up 0.9%",
+      "where": "",
+      "summary": "US shares gained on Thursday in a session that ended at 1 p.m. Eastern time: the S&P 500 rose 0.7% to 7,430.93, the Dow 0.9% to 50,539.15 and the Nasdaq Composite 0.6% to 25,187.15. Market reports linked the rise to the six-month extension of the US-China trade truce. Reuters reported that the S&P 500 is still more than 5% below its October high and that markets price at least two more Fed rate rises in 2027, including one in January; minutes of the Fed's December meeting are due on Wednesday. US markets are closed on Friday.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/the-nightcap-december-24-2026"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A modest gain in thin holiday trading on easing trade tensions, with further Fed rate rises still priced in."
+        }
+      ]
+    },
+    {
+      "id": "e192",
+      "date": "2026-12-23",
+      "people": [
+        "musk"
+      ],
+      "title": "SpaceX confirms it limited Starlink speeds in Ukraine; Democrats pledge investigations when they take control of Congress",
+      "where": "",
+      "summary": "SpaceX said on Wednesday that it capped Starlink speeds in Ukraine in October after learning that connections bought under a US Air Force contract, which excludes use on aircraft, might be used for drones; it has since lifted the cap in Ukrainian-held territory and kept it in Russian-held areas. Ukrainian officials dispute the account and say they received no warning. Democrats, who take control of both chambers in January, said they would investigate, with Senator Gallego writing that subpoenas are coming. On Thursday Musk called a House Democrat who joined the effort a traitor in a post on X. SpaceX shares closed 3% higher on Wednesday at $154.91 (reported).",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/24/democrats-investigate-elon-musk-spacex-ukraine-starlink/"
+        },
+        {
+          "name": "The Hill via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/musk-blasts-house-democrat-traitor-001606842.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Congressional investigations and a bill that would bar affected providers from new federal funding add political risk to its government business, but nothing has been decided and the share rose on the day."
+        }
+      ]
+    },
+    {
+      "id": "e193",
+      "date": "2026-12-24",
+      "people": [
+        "trump",
+        "warsh"
+      ],
+      "title": "Trump writes that the Fed and its rate rises are a bigger problem than China",
+      "where": "",
+      "summary": "In a Truth Social post on Christmas Eve, Trump wrote that the biggest problem the US has is not China but the Federal Reserve and its interest rate rises. He called for US borrowing costs to be lower than those of other countries, arguing this would cut the government's debt costs. The report did not record a response from the Fed. It follows his remark on 17 December that he was disappointed so far with Warsh.",
+      "sources": [
+        {
+          "name": "Tampa Free Press",
+          "url": "https://www.tampafp.com/trump-says-federal-reserve-is-a-bigger-problem-than-china-in-christmas-eve-broadside/"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/24/trump-says-the-feds-rate-hikes-are-a-bigger-problem-than-china/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e194",
+      "date": "2026-12-23",
+      "people": [
+        "busch"
+      ],
+      "title": "Siemens Mobility wins an order for 30 locomotives from leasing company ELL, with an option for 30 more",
+      "where": "",
+      "summary": "Siemens Mobility said on Wednesday that European Locomotive Leasing, based in Vienna and Munich, has ordered 30 Vectron dual-mode locomotives and taken an option on a further 30, Reuters reported. The value was not disclosed and the first units are due in 2028. It follows Deutsche Bahn's order for 105 commuter trains earlier in the month.",
+      "sources": [
+        {
+          "name": "Reuters via onvista",
+          "url": "https://onvista.de/news/2026/12-23-siemens-mobility-ergattert-lokauftrag-von-leasingfirma-ell-0-20-26596365"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "sie",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A further rail order adds to the Mobility backlog, but its undisclosed value is small against group orders."
+        }
+      ]
+    },
+    {
+      "id": "e195",
+      "date": "2026-12-24",
+      "people": [
+        "leijun"
+      ],
+      "title": "Lei Jun visits Harbin's Ice and Snow World, where Xiaomi's car brand has an exhibit",
+      "where": "Harbin Ice and Snow World, Harbin, China",
+      "summary": "Lei Jun appeared at the Harbin Ice and Snow World on Thursday, where Xiaomi's car brand is exhibiting for the first time with ice sculptures of its N90 model. Chinese media reported that he recorded the visit with the Xiaomi AI Glasses Pro launched on 10 December and was surrounded by visitors. No business announcement was reported.",
+      "sources": [
+        {
+          "name": "Sina Tech",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkffwuf7557330.shtml"
+        },
+        {
+          "name": "Tencent News",
+          "url": "https://news.qq.com/rain/a/20261224A0E30400"
         }
       ],
       "impacts": []
@@ -4596,6 +4416,21 @@
       ]
     },
     {
+      "date": "2026-12-30",
+      "what": "Minutes of the Federal Reserve's 8 and 9 December meeting, at which rates were raised a quarter point, are due (day reported by Reuters)",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "Larger if the minutes show broad support for raising rates again in January or point to a faster pace in 2027; trading volumes are thin in the holiday week."
+      }
+    },
+    {
       "date": "2026-12-31",
       "what": "Strike truce at Volkswagen expires; IG Metall's bargaining commission voted unanimously on 21 December to call warning strikes from early January and will announce timing and scale after New Year",
       "people": [
@@ -4611,14 +4446,14 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued and no deal had been announced as of 23 December (reported), and the US ambassador has said the date could slip if talks progress",
+      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued and no deal had been announced when checked on 25 December. Canada's prime minister Carney has said a deal is close but might not be signed until the new year (reported), and the US ambassador has said the date could slip if talks progress",
       "people": [
         "trump"
       ]
     },
     {
       "date": "2027-01-01",
-      "what": "Start date written into the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for 15 years, if Trump signs it (start date reported; no report of a signature was found as of 22 December, after a Senate sponsor had expected one as early as 21 December)",
+      "what": "Start date written into the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for 15 years, if Trump signs it (start date reported; no report of a signature was found as of 25 December, after a Senate sponsor had expected one as early as 21 December)",
       "people": [
         "trump",
         "xi"
@@ -4647,7 +4482,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 22 December that he had just received it and \"we'll see\", and on 23 December was reported to be studying it in detail without ruling out a veto; he is reported to have 10 days to decide (Bloomberg), so a decision could come on any day. On 23 December the US announced a six-month extension of the trade truce with China, and Reuters reported that Beijing is weighing broad rare earth export curbs if the bill becomes law",
+      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; no signing date was given and no signature had been reported by late that evening, so it could come on any day (he is reported to have 10 days, not counting Sundays, from formal presentation). China's embassy has warned of \"resolute countermeasures\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; the US-China trade truce was extended on 23 December to 10 July 2027",
       "people": [
         "trump",
         "fouquet",
@@ -4661,7 +4496,7 @@
           "amd",
           "smic"
         ],
-        "note": "A signature would make limits on chip equipment servicing and AI chip sales to China law and weigh on the shares, and could trigger the rare earth curbs Beijing is reported to be weighing despite the extended truce; a veto or an unsigned bill would remove the risk for now, though the unanimous votes suggest Congress could override."
+        "note": "With Trump now saying he will sign, the open questions are the timing and China's response: rare earth curbs or other countermeasures would enlarge the effect on chip and equipment shares, while a restrained response or wide presidential discretion in applying the law would reduce it."
       }
     },
     {
@@ -4743,6 +4578,21 @@
       "people": [
         "merz"
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "what": "US employment report for December (date reported in a market calendar)",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "The last jobs report before the Fed's 27 January decision, with a rate rise largely priced in; a clearly weak report would lower those odds and a strong one would raise expectations of further rises."
+      }
     },
     {
       "date": "2027-01-18",
