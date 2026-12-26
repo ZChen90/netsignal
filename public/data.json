@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "people": [
     {
       "id": "musk",
@@ -1929,292 +1929,6 @@
       ]
     },
     {
-      "id": "e68",
-      "date": "2026-12-11",
-      "people": [
-        "huang"
-      ],
-      "title": "Nvidia rises about 2% as chip shares rebound; a second House member attacks Huang's testimony",
-      "where": "",
-      "summary": "Nvidia closed about 1.9% higher on Friday 11 December as semiconductor shares rebounded roughly 4%, but it remained one of the week's largest losers by market value and has nearly halved since its record on 6 October, according to Yahoo Finance. House Intelligence Committee member Josh Gottheimer, a Democrat, said on Friday that Huang's testimony had been unsatisfying; a spokesman for Huang declined to comment, The Next Web reported. No response from Nvidia's board to Republican Pat Fallon's statement that Huang should not be chief executive has been reported, and Senator Richard Blumenthal has said his investigations panel may subpoena the board.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        },
-        {
-          "name": "The Next Web",
-          "url": "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Criticism from both parties keeps Huang's position in question, although the share recovered some ground with the sector on the day."
-        }
-      ]
-    },
-    {
-      "id": "e69",
-      "date": "2026-12-11",
-      "people": [
-        "altman"
-      ],
-      "title": "OpenAI releases GPT-6.3 Astra and will not show its hardware device this year",
-      "where": "",
-      "summary": "OpenAI released a new flagship model, GPT-6.3 Astra, on Friday 11 December for paying ChatGPT and Codex users and through its programming interface, at the same prices as its predecessor, Fortune reported. On a press call Altman said there had clearly been things people did not like about GPT-6.2, which an earlier report had linked to revenue that did not accelerate. Fortune also reported that the consumer device OpenAI is developing with designer Jony Ive will not be unveiled in 2026 as planned and is now due to be shown in 2027; OpenAI gave no reason.",
-      "sources": [
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "msft",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A better-received model would ease the revenue worries that have weighed on OpenAI's backers, but there is no evidence yet on uptake."
-        }
-      ]
-    },
-    {
-      "id": "e70",
-      "date": "2026-12-11",
-      "people": [
-        "xi",
-        "trump"
-      ],
-      "title": "China confirms Xi will attend the G20 in Florida but does not confirm a trade truce extension",
-      "where": "Beijing",
-      "summary": "China's foreign ministry said on Friday 11 December that Xi Jinping will attend the G20 summit in Florida and give a speech on global growth, travelling from Sunday 13 to Wednesday 16 December, the Associated Press reported. A meeting with President Trump on the sidelines is expected but has not been confirmed. Asked about Trump's statement that the truce expiring on 10 January will be extended, spokesperson Mao Ning did not confirm it and said the two sides should implement what the leaders had already agreed. Yahoo Finance, citing Reuters, says Washington plans to raise newer tariffs on Chinese goods to 20%.",
-      "sources": [
-        {
-          "name": "Associated Press (via KRCG)",
-          "url": "https://krcgtv.com/news/nation-world/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e71",
-      "date": "2026-12-11",
-      "people": [
-        "warsh"
-      ],
-      "title": "Wall Street ends a losing week mixed; Fed governor Waller points to a further rise in January",
-      "where": "",
-      "summary": "On Friday 11 December the S&P 500 rose 0.3% and the Nasdaq 1.1% while the Dow slipped 0.3%, leaving the S&P 500 about 3.2% and the Nasdaq 2.5% lower for the week, according to Yahoo Finance. A fall of about 6% in oil prices helped on the day, while the Fed's signals, inflation of 3.7% and doubts about AI spending weighed on the week. Fed governor Christopher Waller said he had backed Wednesday's quarter-point rise because the new projections sent a very hawkish signal, including a further rise following quickly in January, though he added that the next move depends on the data, Reuters reported. At an Atlantic Council event the same day, Waller said he had read and deleted the email that a White House aide sent on Trump's behalf urging a rate cut, adding that it contained nothing new, Reuters reported.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        },
-        {
-          "name": "Reuters (via Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601"
-        },
-        {
-          "name": "Reuters (via Yahoo Finance)",
-          "url": "https://sg.finance.yahoo.com/news/feds-waller-says-read-email-200054960.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A governor's signal that rates may rise again in January keeps pressure on highly valued shares, though the Nasdaq recovered 1.1% on the day."
-        }
-      ]
-    },
-    {
-      "id": "e72",
-      "date": "2026-12-11",
-      "people": [
-        "musk"
-      ],
-      "title": "SpaceX closes about 4% higher on heavy volume; Tesla ends a week of steep losses slightly up",
-      "where": "",
-      "summary": "SpaceX closed at $144.76 on Friday 11 December, up about 4%, with roughly twice its average trading volume. A Motley Fool market report attributed the gain to progress in the company's launch operations and to the end of merger talks with Tesla, which removed uncertainty about a combination. Tesla rose about 0.4% to $349.17 on the day; Yahoo Finance listed it among the week's largest losers by market value.",
-      "sources": [
-        {
-          "name": "The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "spacex",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The share recovered about 4% in a rebounding market; the stated causes are general rather than a new contract or result."
-        }
-      ]
-    },
-    {
-      "id": "e73",
-      "date": "2026-12-11",
-      "people": [
-        "huang",
-        "musk"
-      ],
-      "title": "A paused data centre and delayed Texas grid connections deepen doubts about how the AI build-out is financed",
-      "where": "",
-      "summary": "Data centre operator Nscale is pausing construction of a large West Virginia site built for an AI developer while it arranges project financing, Bloomberg reported on 9 December; the delay is tied to a credit backstop from Nvidia that Nscale has not yet secured, and the company expects financing to close in the first quarter of 2027. Musk wrote on X on 10 December that borrowers without an investment-grade rating or other large income have little hope of raising debt if even Meta has difficulty. On 11 December the Texas grid operator ERCOT delayed 18 proposed AI-related projects with an estimated 11 gigawatts of demand after an audit, while saying most reviewed proposals are advancing, Seeking Alpha reported.",
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
-        },
-        {
-          "name": "Yahoo Finance (24/7 Wall St.)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-issues-grave-warning-110812873.html"
-        },
-        {
-          "name": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Paused and delayed projects point to slower demand for AI systems, and the reported credit backstop shows Nvidia's own exposure to customers' financing."
-        },
-        {
-          "company": "sie",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Siemens supplies electrical and building equipment for data centres and fell about 2% on 11 December on the same worry."
-        }
-      ]
-    },
-    {
-      "id": "e74",
-      "date": "2026-12-11",
-      "people": [
-        "busch"
-      ],
-      "title": "Siemens falls 2.1%, among the weakest DAX shares, as data centre worries reach electrical suppliers",
-      "where": "",
-      "summary": "Siemens closed 2.1% lower at €260.10 on Friday 11 December after being down about 4% in the morning; the DAX lost 1.1%. There was no company news: German market reports linked the fall to concern about the financing of data centre projects, for which Siemens supplies electrification, building technology and automation, after an operator halted a large project. Schneider Electric and ABB also fell about 3% in the morning, and Siemens recovered almost half of its loss as US technology shares rebounded.",
-      "sources": [
-        {
-          "name": "aktiencheck.de",
-          "url": "https://aktiencheck.de/artikel/siemens-aktie-dax-verlierer-des-tages-2026-12-11"
-        },
-        {
-          "name": "NTG24",
-          "url": "https://www.ntg24.de/Boersenschluss-DAX-bremst-die-Talfahrt-Autowerte-trotzen-der-Zinsangst-11122026-MF"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sie",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A sector-wide reaction to data centre financing worries rather than news from Siemens, and part of the loss was recovered by the close."
-        }
-      ]
-    },
-    {
-      "id": "e75",
-      "date": "2026-12-11",
-      "people": [
-        "xi"
-      ],
-      "title": "Hang Seng falls 0.9% after Wall Street's sell-off; Alibaba and Tencent slip",
-      "where": "",
-      "summary": "The Hang Seng index closed 0.88% lower at 22,227 on Friday 11 December after briefly dropping below 22,000. Market reports cited Thursday's losses of about 3% on Wall Street, expectations of a further Fed rise in January, worries about the financing of AI data centres and a rise in Hong Kong banks' prime rates. Alibaba fell 1.1% to HK$84.40 and Tencent 0.6% to HK$347.20.",
-      "sources": [
-        {
-          "name": "The Library (closing report)",
-          "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-falls-0-88-as-geely-and-meituan-rise-against-the-market-dec-11-2026/"
-        },
-        {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/308454620"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A small fall in line with the wider market, driven by US rates and AI financing worries rather than company news."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A small fall in line with the wider market, driven by US rates and AI financing worries rather than company news."
-        }
-      ]
-    },
-    {
-      "id": "e77",
-      "date": "2026-12-11",
-      "people": [
-        "merz",
-        "trump"
-      ],
-      "title": "German delegation expects a G20 summit shaped around US economic interests",
-      "where": "Berlin",
-      "summary": "Ahead of the G20 summit at Trump National Doral on 14 and 15 December, the German delegation expects a meeting tailored to the host, with three working sessions on growth, innovation and energy under a US motto that it sees as largely overlapping with an America-first agenda, dpa reported on Friday 11 December. Ukraine is expected to play only a minor role; Russia's president is not attending. Seventeen guest countries bring the number of delegations to 37, and the US has withdrawn South Africa's invitation.",
-      "sources": [
-        {
-          "name": "news.de (dpa)",
-          "url": "https://news.de/politik/860264842/merz-delegation-erwartet-america-first-agenda-bei-g20-friedrich-merz-news-der-dpa-aktuell-zu-diplomatie-gipfel-und-g20/1"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e38",
-      "date": "2026-12-11",
-      "people": [
-        "trump"
-      ],
-      "title": "Senate passes the stopgap to 19 March by 82 votes to 14, averting a shutdown; the defence bill stays unresolved",
-      "where": "Washington, DC",
-      "summary": "The Senate adopted the House-passed stopgap on Friday 11 December by 82 votes to 14, hours before the midnight deadline, funding most agencies until 19 March; the bill went to President Trump, who had indicated he would sign it. The House had passed it on 9 December by 344 to 74, and Senate leaders dropped their attempt to attach the defence policy bill after a test vote failed on 10 December. The defence bill and its chip export measures remain open: the House Rules Committee is due to take the bill up again on Monday 14 December, and the current Congress ends on 3 January.",
-      "sources": [
-        {
-          "name": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
-        },
-        {
-          "name": "Government Executive",
-          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e36",
       "date": "2026-12-15",
       "people": [
@@ -2238,38 +1952,6 @@
         }
       ],
       "impacts": []
-    },
-    {
-      "id": "e64",
-      "date": "2026-12-11",
-      "people": [
-        "klein"
-      ],
-      "title": "SAP loses about 5% in two days after Adobe's cautious outlook hits software stocks",
-      "where": "",
-      "summary": "SAP closed 3.4% lower at €186.60 on Thursday 10 December, the largest fall in the DAX, and lost a further 1.9% on Friday 11 December to end at €183.12, about 5% below Wednesday's close. German market reports named Adobe's revenue forecast for fiscal 2027, which was below analysts' expectations, as the trigger, because it revived concern that AI tools could displace established software vendors; rising interest rates were a second factor. There was no price-relevant news from SAP itself on either day, and the DAX fell 1.1% on Friday to 25,315.60.",
-      "sources": [
-        {
-          "name": "aktiencheck.de (10 December)",
-          "url": "https://aktiencheck.de/artikel/sap-aktie-dax-verlierer-des-tages-2026-12-10"
-        },
-        {
-          "name": "aktiencheck.de (11 December)",
-          "url": "https://aktiencheck.de/artikel/sap-aktie-tecdax-verlierer-des-tages-2026-12-11"
-        },
-        {
-          "name": "NTG24",
-          "url": "https://www.ntg24.de/Boersenschluss-DAX-bremst-die-Talfahrt-Autowerte-trotzen-der-Zinsangst-11122026-MF"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sap",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "A second day of losses took the two-day fall to about 5%; it reflects sector-wide worry about AI competition and higher rates rather than news from SAP itself."
-        }
-      ]
     },
     {
       "id": "e78",
@@ -2332,49 +2014,6 @@
       "impacts": []
     },
     {
-      "id": "e80",
-      "date": "2026-12-11",
-      "people": [
-        "huang",
-        "trump"
-      ],
-      "title": "Commerce Secretary Lutnick is reported to have urged senators to blame the Treasury for Nvidia chips reaching China",
-      "where": "",
-      "summary": "Punchbowl News, CNN and other outlets reported on 11 December that Commerce Secretary Howard Lutnick privately told Republican members of the Senate Banking Committee that Treasury Secretary Scott Bessent should be held responsible for gaps that let advanced chips reach China, arguing that he was carrying out policy Bessent had set. A Commerce spokesperson called the account a complete lie, according to a summary of the reports. Quartz, citing CNN, says many Republican senators still expect Lutnick to answer for the delays, and some say he should be dismissed. Lutnick testifies in public to the committee on 17 December.",
-      "sources": [
-        {
-          "name": "Quartz",
-          "url": "https://qz.com/lutnick-tells-senators-bessent-blame-chip-export-gaps-121126"
-        },
-        {
-          "name": "CASRAI",
-          "url": "https://casrai.org/news/lutnick-bessent-chip-export-oversight-dispute-december-2026"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e81",
-      "date": "2026-12-11",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman and South Africa's President Ramaphosa discuss AI infrastructure and skills in a video call",
-      "where": "",
-      "summary": "Sam Altman and President Cyril Ramaphosa held a virtual meeting on Friday 11 December, following Ramaphosa's working visit to Silicon Valley in November, MyBroadband reported. They discussed using AI in health care, education and public services, South Africa's potential as a hub for AI infrastructure on the continent, and wider skills training through OpenAI's free learning platform. No agreement was announced; the presidency said a working team will hold technical talks and that further announcements will follow.",
-      "sources": [
-        {
-          "name": "MyBroadband",
-          "url": "https://mybroadband.co.za/news/ai/683394-president-cyril-ramaphosa-meets-with-openai-ceo-sam-altman.html"
-        },
-        {
-          "name": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-12-ramaphosa-openai-ceo-sam-altman-explore-ai-co-operation-in-south-africa"
-        }
-      ],
-      "impacts": []
-    },
-    {
       "id": "e83",
       "date": "2026-12-13",
       "people": [
@@ -2417,52 +2056,6 @@
         {
           "name": "Crypto Briefing",
           "url": "https://cryptobriefing.com/altman-openai-no-evidence-australian-cyberattacks/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e85",
-      "date": "2026-12-11",
-      "people": [
-        "huang",
-        "trump"
-      ],
-      "title": "Senior House Democrat asks the SEC to investigate Huang's reinstatement at Nvidia and possible insider trading",
-      "where": "",
-      "summary": "Maxine Waters, the senior Democrat on the House Financial Services Committee, asked the Securities and Exchange Commission on 11 December to examine how Nvidia's board came to reinstate Jensen Huang in November. Her letter asks whether the White House gave assurances about enforcement, whether officials or others traded on advance knowledge of the decision, and whether Nvidia met its disclosure duties. She asked for a written reply by 23 December. These are a lawmaker's allegations; no SEC response has been reported.",
-      "sources": [
-        {
-          "name": "House Financial Services Committee Democrats",
-          "url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518"
-        },
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A request from a minority-party lawmaker does not bind the SEC, but it adds to the list of inquiries into Nvidia's governance and disclosures."
-        }
-      ]
-    },
-    {
-      "id": "e86",
-      "date": "2026-12-11",
-      "people": [
-        "trump"
-      ],
-      "title": "US Commerce Department issues worldwide export licence rule for four quantum and advanced chip technologies",
-      "where": "",
-      "summary": "The Bureau of Industry and Security released an interim final rule on 11 December that requires a licence to export four categories of technology to any country, with applications reviewed case by case, according to a KPMG summary. The categories are large helium cooling systems for quantum computers, design software for chips that operate at very low temperatures, ultra-stable resonator cavities, and software and technology for delivering power through the back of a chip. The rule takes effect when it is published in the Federal Register, scheduled for 15 December, and comments are due 60 days later. The summary names no companies.",
-      "sources": [
-        {
-          "name": "KPMG",
-          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
         }
       ],
       "impacts": []
@@ -4398,9 +3991,241 @@
         }
       ],
       "impacts": []
+    },
+    {
+      "id": "e196",
+      "date": "2026-12-25",
+      "people": [
+        "xi",
+        "trump",
+        "huang"
+      ],
+      "title": "China's commerce and foreign ministries warn of \"chaos\" and countermeasures if Trump signs the chip bill; Shanghai shares fall 0.7%",
+      "where": "",
+      "summary": "China's commerce ministry said in a statement on Friday that the US chip export bill would cause severe disruption to supply chains if it takes effect and that Washington would bear full responsibility, Axios reported; a foreign ministry spokesperson called the bill a departure from the understanding between the two presidents and repeated the threat of countermeasures (reported). Trump had not signed the bill by Christmas evening, and China had announced no rare earth measure. The Shanghai Composite closed 0.73% lower at 3,557.74, with semiconductor and computing hardware shares falling and rare earth magnet makers rising, according to a market report citing Xinhua. US and Hong Kong markets were closed.",
+      "sources": [
+        {
+          "name": "Axios via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/china-warns-chaos-trump-signs-215218945.html"
+        },
+        {
+          "name": "Storm Media",
+          "url": "https://world.storm.mg/articles/1194597"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-closes-0-73-prozent-lower-as-chip-curbs-weigh/70701183"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Chinese semiconductor shares fell in Shanghai on the prospect of tighter US limits on chips and chipmaking equipment; Hong Kong, where SMIC is rated here, was closed."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Repeated official threats of countermeasures raise the risk of Chinese retaliation once the bill is signed, though nothing specific has been announced."
+        }
+      ]
+    },
+    {
+      "id": "e197",
+      "date": "2026-12-24",
+      "people": [
+        "huang"
+      ],
+      "title": "Singapore court records show Megaspeed is to be charged on 28 December with two offences involving criminal proceeds",
+      "where": "",
+      "summary": "Court records seen by AFP on Thursday show that Megaspeed, the Singapore cloud company at the centre of allegations that Nvidia chips were diverted to China, is due to be charged on Monday 28 December with two offences under Singapore's law on the proceeds of serious crime. The charges concern converting or transferring benefits from its own and from another party's criminal conduct. Nvidia is not charged in Singapore, and Megaspeed has previously denied breaching export controls. The step follows the appointment of a government inspector to examine Megaspeed and connected companies.",
+      "sources": [
+        {
+          "name": "AFP via Malay Mail",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/singapore-megaspeed-criminal-charges-nvidia-chip-smuggling-122426"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A criminal case against a former customer could put more detail about how its chips reached China into the public record; Nvidia itself is not charged."
+        }
+      ]
+    },
+    {
+      "id": "e198",
+      "date": "2026-12-23",
+      "people": [
+        "huang",
+        "trump"
+      ],
+      "title": "Taiwan's Taiex falls 3.6% and TSMC 3.7% on 23 December after the chip bill vote, then recover part of the loss on 24 December",
+      "where": "",
+      "summary": "The Taiex fell 1,396 points, or 3.61%, to 37,271 on Wednesday, with TSMC down 3.73% at NT$2,065 and about 5.9% lower over two sessions; a market report attributed the fall to Congress passing the chip export bill and to Nvidia's credit downgrade. On Thursday the index rose 2.06% to 38,040 and TSMC gained 2.66% to NT$2,120 as foreign investors were net buyers, according to another market report.",
+      "sources": [
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/tsmc-stock-falls-3-7-to-nt2065-as-the-taiex-drops-1396-points-on-the-chip-export-bill/"
+        },
+        {
+          "name": "NERO Signal",
+          "url": "https://nerosignal.substack.com/p/asia-bought-the-open-and-faded-by"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsmc",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share lost about 6% in two sessions on the export bill and Nvidia's downgrade and regained under half of that the next day; the bill mainly writes existing limits on advanced chips for China into law."
+        }
+      ]
+    },
+    {
+      "id": "e199",
+      "date": "2026-12-22",
+      "people": [
+        "lagarde"
+      ],
+      "title": "ECB clears Lagarde to chair the World Economic Forum after she leaves on 7 February, with no cooling-off period",
+      "where": "",
+      "summary": "The ECB's ethics committee, in an opinion endorsed by the Governing Council, found no conflict of interest in Lagarde becoming chair of the World Economic Forum and set no cooling-off period, Reuters reported on 22 December. Her term at the ECB ends on 7 February 2027 and she could take up the new role most likely in the second half of March. She is to attend January's Davos meeting as ECB president and limit her participation to events relevant to the bank.",
+      "sources": [
+        {
+          "name": "Reuters via Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/lagarde-gets-ecbs-approval-join-wef-attend-davos/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e200",
+      "date": "2026-12-24",
+      "people": [
+        "lagarde"
+      ],
+      "title": "ECB board member Schnabel says inflation near 4% is almost twice the target and a March rate move depends on data",
+      "where": "",
+      "summary": "In an interview with the Frankfurter Allgemeine Zeitung published by the ECB on 24 December, Executive Board member Isabel Schnabel said euro zone inflation of almost 4% is nearly double the bank's target and that whether rates rise again in March depends on incoming data, especially services prices and wage settlements. She said second-round effects have so far stayed contained, described valuations of AI-related shares as elevated and noted that AI investment is increasingly financed with debt. Schnabel leaves the board on 3 January 2027 to join the IMF.",
+      "sources": [
+        {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e201",
+      "date": "2026-12-24",
+      "people": [
+        "merz"
+      ],
+      "title": "Merz calls for the Christmas truce in Ukraine to be extended without a break until 8 January",
+      "where": "",
+      "summary": "Merz wrote on X on 24 December that he welcomed the US-brokered Christmas truce between Russia and Ukraine and that it should be extended across the whole period until 8 January, adding that Germany is ready to negotiate a longer pause and a ceasefire. He also joined a statement by European leaders making the same call. The agreement covers three 48-hour truces around Christmas, New Year and Orthodox Christmas; both sides reported violations during the first, and the Kremlin said it had received no concrete proposal for an extension.",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-polytics/4198614-merz-calls-for-ukraine-christmas-ceasefire-to-be-extended-until-jan-8.html"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e202",
+      "date": "2026-12-25",
+      "people": [
+        "xi"
+      ],
+      "title": "Xi chairs a two-day Politburo meeting on Party discipline ahead of the 2027 Party congress",
+      "where": "",
+      "summary": "Xi chaired a criticism and self-criticism meeting of the Communist Party's Political Bureau on 24 and 25 December, Xinhua reported. He called the leadership's rules on official conduct ironclad, told senior officials to stay alert to corruption and to deliver concrete results, and framed the meeting as preparation for the 21st Party congress in 2027. Members called for innovation-driven, high-quality economic development; no economic policy measures were announced.",
+      "sources": [
+        {
+          "name": "Xinhua via People's Daily Online",
+          "url": "https://en.people.cn/n3/2026/1226/c90000-20533306.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-xi-signals-he-ll-press-ahead-with-anti-graft-campaign"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e203",
+      "date": "2026-12-25",
+      "people": [
+        "leijun"
+      ],
+      "title": "Lei Jun livestreams a cold-weather drive to Xiaomi's Heihe test base and says monthly car deliveries topped 50,000 for two months running",
+      "where": "Heihe, Heilongjiang, China",
+      "summary": "Lei Jun drove a Xiaomi N70 Max from Harbin to the company's winter test base in Heihe on Friday in a livestreamed range test, Chinese media reported; the base has more than 200 test vehicles and more than 300 engineers. In a Weibo post the same day reviewing Xiaomi's car business in 2026, he said monthly deliveries had exceeded 50,000 for two consecutive months and that the updated SU7 was the best-selling sedan priced above 200,000 yuan. He announced no new products or targets.",
+      "sources": [
+        {
+          "name": "Sina Tech",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfiztc6478903.shtml"
+        },
+        {
+          "name": "Sina Tech (IT Home)",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-26/doc-inkfminp6081435.shtml"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e204",
+      "date": "2026-12-23",
+      "people": [
+        "musk"
+      ],
+      "title": "Tesla registers 416 Cybercabs in Texas in one day, taking its authorised robotaxi fleet there to 2,862",
+      "where": "",
+      "summary": "Texas vehicle registry data showed Tesla added 416 Cybercabs to its authorised autonomous fleet on Wednesday, the most in a single day, a Tesla news site reported. That brings the fleet to 2,862 vehicles, of which 2,128 are Cybercabs and 734 are Model Ys, compared with 1,615 registered for Waymo. The registry does not show how many of the vehicles are carrying passengers rather than being tested or waiting to enter service.",
+      "sources": [
+        {
+          "name": "Drive Tesla Canada",
+          "url": "https://driveteslacanada.ca/news/tesla-adds-416-cybercabs-texas-registry"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsla",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A larger authorised fleet supports the planned expansion of the robotaxi service, but registrations do not show vehicles in paid use."
+        }
+      ]
     }
   ],
   "calendar": [
+    {
+      "date": "2026-12-28",
+      "what": "Megaspeed, the Singapore cloud company at the centre of the Nvidia chip diversion allegations, is due to be charged in a Singapore court with two offences involving criminal proceeds (date from court records, reported by AFP)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "nvda"
+        ],
+        "note": "Larger if the charges or court papers describe how Nvidia chips were obtained or name Nvidia staff; Nvidia itself is not charged."
+      }
+    },
     {
       "date": "2026-12-29",
       "what": "China's export controls on robots take effect",
@@ -4417,7 +4242,7 @@
     },
     {
       "date": "2026-12-30",
-      "what": "Minutes of the Federal Reserve's 8 and 9 December meeting, at which rates were raised a quarter point, are due (day reported by Reuters)",
+      "what": "Minutes of the Federal Reserve's 8 and 9 December meeting, at which rates were raised a quarter point, are due at 14:00 US Eastern time (day and time reported by market calendars)",
       "people": [
         "warsh"
       ],
@@ -4442,18 +4267,34 @@
           "vow"
         ],
         "note": "Larger if walkouts begin at several plants; smaller if talks are extended."
+      },
+      "alerted": "2026-12-26"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "China's official purchasing managers' indices for December (date listed by an economic calendar site)",
+      "people": [
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "baba",
+          "tencent"
+        ],
+        "note": "Larger if the manufacturing reading moves clearly away from November's level in either direction; Hong Kong trades a half day."
       }
     },
     {
       "date": "2027-01-01",
-      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order has been issued and no deal had been announced when checked on 25 December. Canada's prime minister Carney has said a deal is close but might not be signed until the new year (reported), and the US ambassador has said the date could slip if talks progress",
+      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order had been issued and no deal announced according to reports on 25 December. The US trade representative has described the talks as close to a breakthrough while Canada's prime minister Carney says significant disagreements remain (reported), and the US ambassador has said the date could be briefly extended if talks progress",
       "people": [
         "trump"
       ]
     },
     {
       "date": "2027-01-01",
-      "what": "Start date written into the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for 15 years, if Trump signs it (start date reported; no report of a signature was found as of 25 December, after a Senate sponsor had expected one as early as 21 December)",
+      "what": "Start date written into the Connected Vehicle Security Act, which bars Chinese-linked vehicles from the US market for 15 years, if Trump signs it (start date reported; no report of a signature was found as of 26 December, after a Senate sponsor had expected one as early as 21 December)",
       "people": [
         "trump",
         "xi"
@@ -4482,7 +4323,7 @@
     },
     {
       "date": "2027-01-03",
-      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; no signing date was given and no signature had been reported by late that evening, so it could come on any day (he is reported to have 10 days, not counting Sundays, from formal presentation). China's embassy has warned of \"resolute countermeasures\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; the US-China trade truce was extended on 23 December to 10 July 2027",
+      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; he had not signed by the evening of 25 December (reported), and some reports give 1 January as his deadline, so the signature could come on any day. China's commerce and foreign ministries warned again on 25 December of countermeasures and supply chain \"chaos\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; no such measure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027",
       "people": [
         "trump",
         "fouquet",
@@ -4596,7 +4437,7 @@
     },
     {
       "date": "2027-01-18",
-      "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde's last before she is due to leave the ECB in February, and Trump has been invited (attendance not confirmed)",
+      "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde attends as ECB president before her term ends on 7 February and has been cleared to chair the forum afterwards (reported by Reuters), and Trump has been invited (attendance not confirmed)",
       "people": [
         "lagarde",
         "trump"
@@ -4739,6 +4580,13 @@
         ],
         "note": "Larger if a hearing with directors is scheduled and produces new detail about Huang's reinstatement; smaller if testimony slips or is given in private."
       }
+    },
+    {
+      "date": "2027-02-08",
+      "what": "Pablo Hernández de Cos takes office as ECB president, a day after Lagarde's term ends on 7 February",
+      "people": [
+        "lagarde"
+      ]
     }
   ]
 }
