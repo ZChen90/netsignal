@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "people": [
     {
       "id": "musk",
@@ -1949,66 +1949,6 @@
         {
           "name": "Eunews (17 December)",
           "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e78",
-      "date": "2026-12-12",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "White House says Trump will host Xi for dinner on Tuesday at the end of the G20; no announcements expected",
-      "where": "",
-      "summary": "The White House said on Saturday 12 December that President Trump and Xi Jinping will hold a small dinner on Tuesday night, 15 December, as the G20 summit at Trump National Doral ends, Reuters reported. Officials said the two will discuss extending the trade truce that expires on 10 January, rare earth supplies and trade more broadly, and that a detailed discussion of AI is not expected. A senior US official described the dinner as fairly unscripted and said no announcements are expected from it. Another official said the truce should be extended if China keeps raising farm purchases and keeps critical minerals flowing.",
-      "sources": [
-        {
-          "name": "Reuters (via The Korea Herald)",
-          "url": "https://www.koreaherald.com/article/10967806"
-        },
-        {
-          "name": "Reuters (via WTVB)",
-          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A confirmed leaders' meeting with the truce on the agenda lowers the risk of a lapse in January, but officials say no announcement is expected."
-        },
-        {
-          "company": "tencent",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Same reasoning: the meeting is now confirmed, yet an extension of the truce has still not been formalised."
-        }
-      ]
-    },
-    {
-      "id": "e79",
-      "date": "2026-12-12",
-      "people": [
-        "trump"
-      ],
-      "title": "Trump to sign a trade deal with Vietnam at the G20; US official sees a good chance of an India announcement and no Mexico deal",
-      "where": "",
-      "summary": "The White House said on 12 December that President Trump will sign a trade agreement with Vietnam's President To Lam during the G20 summit; no terms were released, Reuters reported. A US official said there is a good chance of announcing the substantial completion of a deal with India's Prime Minister Modi, and Trump told reporters on Saturday that he will meet Modi and that the India deal is going fine. India's foreign secretary said only a few final details remain, while Secretary of State Rubio suggested more time may be needed. A senior US official was also reported as saying that no trade agreement with Mexico is expected at the summit.",
-      "sources": [
-        {
-          "name": "Reuters (via WTVB)",
-          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
-        },
-        {
-          "name": "The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/mexico-no-trade-deal-expected-g20-india-close-december-12-2026"
-        },
-        {
-          "name": "India News Network",
-          "url": "https://www.indianewsnetwork.com/en/trump-confirms-modi-meeting-g20-summit-trade-deal-nears-completion-20261213"
         }
       ],
       "impacts": []
@@ -4209,6 +4149,85 @@
           "why": "A larger authorised fleet supports the planned expansion of the robotaxi service, but registrations do not show vehicles in paid use."
         }
       ]
+    },
+    {
+      "id": "e207",
+      "date": "2026-12-26",
+      "people": [
+        "trump"
+      ],
+      "title": "No order issued days before the 1 January date for 50% tariffs on Canadian vehicles and steel; reports differ on whether they will take effect",
+      "where": "",
+      "summary": "Trump had still not issued a formal order to raise tariffs on Canadian vehicles, parts and steel to 50% from 1 January, the news agency IANS reported on Saturday, citing Politico. Negotiators are reported to have made progress on low-tariff quotas for vehicles and parts, while talks on steel and on US conditions for Canada's trade deals with other countries remain stuck. A US car industry official quoted anonymously said he would be surprised if the higher rate ever applied, whereas a trade lawyer close to the administration said preparations assume it will; Senator Jerry Moran said a deal could come within a few weeks.",
+      "sources": [
+        {
+          "name": "IANS via Prokerala",
+          "url": "https://www.prokerala.com/news/articles/a1853669.html"
+        },
+        {
+          "name": "GazeWire",
+          "url": "https://gazewire.com/economy/trump-s-pledge-to-double-canadian-auto-tariffs-reaches-jan-1-deadline"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e206",
+      "date": "2026-12-26",
+      "people": [
+        "musk"
+      ],
+      "title": "US aviation planning documents list 27 January as the earliest date for SpaceX's first Starship launch from Florida",
+      "where": "",
+      "summary": "Air traffic planning documents from the US Federal Aviation Administration list a mission named Starlink 30-1 for no earlier than 27 January, which would be Starship's seventeenth flight and its first from Launch Complex 39A in Florida, Drive Tesla reported on Saturday. SpaceX has not confirmed the date or the mission name, and the report says the booster still needs engines installed and a static fire, the upper stage must be tested in Texas and shipped by barge, and a launch licence is still required. The flight would carry the larger third-generation Starlink satellites.",
+      "sources": [
+        {
+          "name": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/starship-florida-launch-january-27"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "A second launch site and a flight carrying larger Starlink satellites would add capacity, but the date is a planning entry that SpaceX has not confirmed and several steps remain."
+        }
+      ]
+    },
+    {
+      "id": "e205",
+      "date": "2026-12-27",
+      "people": [
+        "xi"
+      ],
+      "title": "China's industrial profit growth slows to 4.9% in November from 20.1% in October; electronics profits double while carmakers' fall",
+      "where": "",
+      "summary": "Profits at China's larger industrial companies rose 4.9% in November from a year earlier, down from 20.1% in October and the slowest pace in three months, the National Bureau of Statistics said on Sunday, according to Reuters. Profits for January to November were up 14.8% at 7.45 trillion yuan, against 16% for the first ten months. Makers of computers, communication equipment and other electronics more than doubled their profits over the eleven months, which a bureau statistician linked to demand for computing chips and smart devices, while carmakers' profits fell 28.5%.",
+      "sources": [
+        {
+          "name": "Reuters via WHBL",
+          "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+        },
+        {
+          "name": "Reuters via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A 28.5% fall in Chinese carmakers' profits points to weak demand and price pressure in a market that is important for Volkswagen, though the figure is not specific to the company."
+        },
+        {
+          "company": "smic",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The statistics bureau tied the doubling of electronics profits to demand for computing chips, which supports China's largest chipmaker indirectly."
+        }
+      ]
     }
   ],
   "calendar": [
@@ -4287,7 +4306,7 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Deadline Trump set in August for raising US tariffs on Canadian cars, trucks and parts to 50%; no order had been issued and no deal announced according to reports on 25 December. The US trade representative has described the talks as close to a breakthrough while Canada's prime minister Carney says significant disagreements remain (reported), and the US ambassador has said the date could be briefly extended if talks progress",
+      "what": "Date Trump set in August for raising US tariffs on Canadian cars, trucks, parts and steel to 50%; no formal order had been issued and no deal announced according to reports on 26 December. Progress is reported on low-tariff quotas for vehicles and parts while steel and US conditions on Canada's other trade deals remain unresolved; the US trade representative has described the talks as close, Canada's prime minister Carney says he will not sign a bad deal, and the US ambassador has said the date could be briefly extended if talks progress (all reported)",
       "people": [
         "trump"
       ]
@@ -4308,22 +4327,8 @@
       }
     },
     {
-      "date": "2027-01-02",
-      "what": "Tesla's fourth-quarter production and delivery figures, expected in early January: 2 January falls on a Saturday, so the report could come that day or on Monday 4 January (dates expected from past practice, reported; not confirmed by Tesla)",
-      "people": [
-        "musk"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "tsla"
-        ],
-        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus cited by Goldman Sachs, reported), while Goldman estimates about 510,000; a clear miss or beat against the consensus decides the size."
-      }
-    },
-    {
-      "date": "2027-01-03",
-      "what": "The current US Congress ends. The chip export package (Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act) passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; he had not signed by the evening of 25 December (reported), and some reports give 1 January as his deadline, so the signature could come on any day. China's commerce and foreign ministries warned again on 25 December of countermeasures and supply chain \"chaos\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; no such measure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027",
+      "date": "2027-01-01",
+      "what": "Last day for Trump to sign the chip export package before it would become law without his signature (ten days excluding Sundays from its presentation on 21 December; reports put the deadline at about New Year's Day). The Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; no signature had been reported by early 26 December, so it could come on any day. China's commerce and foreign ministries warned again on 25 December of countermeasures and supply chain \"chaos\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; no such measure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027. The current Congress ends on 3 January",
       "people": [
         "trump",
         "fouquet",
@@ -4338,6 +4343,21 @@
           "smic"
         ],
         "note": "With Trump now saying he will sign, the open questions are the timing and China's response: rare earth curbs or other countermeasures would enlarge the effect on chip and equipment shares, while a restrained response or wide presidential discretion in applying the law would reduce it."
+      },
+      "alerted": "2026-12-27"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Tesla's fourth-quarter production and delivery figures, expected in early January: 2 January falls on a Saturday, so the report could come that day or on Monday 4 January (dates expected from past practice, reported; not confirmed by Tesla)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsla"
+        ],
+        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus cited by Goldman Sachs, reported), while Goldman estimates about 510,000; a clear miss or beat against the consensus decides the size."
       }
     },
     {
@@ -4436,12 +4456,57 @@
       }
     },
     {
+      "date": "2027-01-12",
+      "what": "Delta Air Lines fourth-quarter results, with a webcast at 10:00 US Eastern time (date from Delta's investor calendar, as reported); Berkshire Hathaway holds about 10.6% of the airline",
+      "people": [
+        "abel"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "dal",
+          "brk"
+        ],
+        "note": "Larger if fuel costs or the 2027 outlook differ clearly from forecasts; the effect on Berkshire itself is small because the holding is a minor part of its portfolio."
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "what": "US consumer price index for December, 08:30 US Eastern time (date from the statistics agency's schedule, as listed by a market calendar)",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "The last consumer price report before the Fed's 27 January decision, with markets pricing about an 85% chance of a rise as of 23 December (reported); a clearly lower reading would cut those odds and a higher one would add to expectations of further rises."
+      }
+    },
+    {
       "date": "2027-01-18",
       "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde attends as ECB president before her term ends on 7 February and has been cleared to chair the forum afterwards (reported by Reuters), and Trump has been invited (attendance not confirmed)",
       "people": [
         "lagarde",
         "trump"
       ]
+    },
+    {
+      "date": "2027-01-18",
+      "what": "China's fourth-quarter and full-year 2026 GDP, with December output and retail sales, 10:00 Beijing time (date from the statistics bureau's schedule, as listed by a calendar site)",
+      "people": [
+        "xi"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "baba",
+          "tencent"
+        ],
+        "note": "Larger if growth falls clearly short of the 4.5% to 5% target for 2026 or the data prompt new stimulus signals."
+      }
     },
     {
       "date": "2027-01-19",
@@ -4554,6 +4619,20 @@
       }
     },
     {
+      "date": "2027-01-27",
+      "what": "Earliest date listed in US aviation planning documents for SpaceX's first Starship launch from Florida, a flight carrying third-generation Starlink satellites (reported; not confirmed by SpaceX, and testing and a launch licence are still outstanding)",
+      "people": [
+        "musk"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "spacex"
+        ],
+        "note": "Larger if the flight repeats the recovery of both stages or fails; the date is likely to move."
+      }
+    },
+    {
       "date": "2027-01-28",
       "what": "SAP fourth-quarter and full-year 2026 results (date estimated by an earnings calendar site from past schedules; not confirmed by SAP)",
       "people": [
@@ -4568,6 +4647,21 @@
       }
     },
     {
+      "date": "2027-01-28",
+      "what": "US fourth-quarter GDP, first estimate, and the December PCE inflation gauge, 08:30 US Eastern time, a day after the Fed decision (date as listed by a market calendar; release dates can change)",
+      "people": [
+        "warsh"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "usgrowth",
+          "usbanks"
+        ],
+        "note": "Comes after the Fed has decided; matters more if inflation moves further from November's 3.8% or growth slows sharply."
+      }
+    },
+    {
       "date": "2027-01-29",
       "what": "Date by which the Senate Banking Committee's chairman and senior Democrat want Nvidia's general counsel to testify in public; the committee has also asked four Nvidia directors to appear and says it will compel them if needed (reported; no hearing date set)",
       "people": [
@@ -4579,6 +4673,21 @@
           "nvda"
         ],
         "note": "Larger if a hearing with directors is scheduled and produces new detail about Huang's reinstatement; smaller if testimony slips or is given in private."
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "what": "ECB rate decision and press conference after the 3 and 4 February meeting, Lagarde's last as president before her term ends on 7 February (dates from the ECB's calendar)",
+      "people": [
+        "lagarde"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "dbk",
+          "vna"
+        ],
+        "note": "The ECB raised rates in December and has kept a further rise on the table, with one board member pointing to March; a rise at this meeting would be the larger surprise, and the effect is smaller if rates are held and guidance is unchanged."
       }
     },
     {
