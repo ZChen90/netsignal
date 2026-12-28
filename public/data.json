@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "people": [
     {
       "id": "musk",
@@ -834,7 +834,7 @@
       ],
       "title": "Musk and SpaceX begin depositing SpaceX shares in children's Trump Accounts, about $2.8 billion so far",
       "where": "",
-      "summary": "Musk and SpaceX started depositing shares on Monday into the Trump Accounts of 9.2 million American children, one share from the company and one matched by Musk, Reuters reported. The two shares were worth about $304 together at midday, putting the deposits at roughly $2.8 billion. Musk said more will be distributed each month as parents activate accounts, and the pledge could exceed $20 billion if all eligible accounts are claimed.",
+      "summary": "Musk and SpaceX started depositing shares on Monday into the Trump Accounts of 9.2 million American children, one share from the company and one matched by Musk, Reuters reported. The two shares were worth about $304 together at midday, putting the deposits at roughly $2.8 billion. Musk said more will be distributed each month as parents activate accounts, and the pledge could exceed $20 billion if all eligible accounts are claimed. On 26 December Musk said SpaceX will transfer two shares as soon as possible to every child whose account was claimed after the first distribution.",
       "sources": [
         {
           "name": "Reuters via Yahoo Finance",
@@ -843,6 +843,10 @@
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+        },
+        {
+          "name": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-spacex-two-shares-033924759.html"
         }
       ],
       "impacts": []
@@ -1949,53 +1953,6 @@
         {
           "name": "Eunews (17 December)",
           "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e83",
-      "date": "2026-12-13",
-      "people": [
-        "xi",
-        "merz"
-      ],
-      "title": "Xi arrives in Miami for the G20 and meets Merz and EU leaders; Merz raises trade imbalances and Ukraine",
-      "where": "Miami, Florida",
-      "summary": "Xi Jinping arrived in Miami on Sunday 13 December for the G20 summit and is due to stay in the United States until Wednesday; the South China Morning Post noted that President Trump did not greet him on arrival. That evening Xi met Chancellor Merz, who according to German government sources, as reported by dpa, said trade imbalances must be reduced and fair competition maintained, and asked Xi to use his influence on Russia over the war in Ukraine. China's account, carried by Xinhua, says Xi hoped Germany would encourage the EU to accommodate China and that he also met Ursula von der Leyen and António Costa. Merz separately met India's Prime Minister Modi.",
-      "sources": [
-        {
-          "name": "dpa (via Handelsblatt)",
-          "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-merz-trifft-xi-und-modi-vor-g20-gipfel/100277423.html"
-        },
-        {
-          "name": "dpa (via WEB.DE)",
-          "url": "https://web.de/magazine/politik/russland-krieg-ukraine/merz-xi-ukraine-krieg-pflicht-43048366"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e84",
-      "date": "2026-12-13",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman meets Australia's prime minister in Miami; OpenAI says it found no link between its models and recent Australian hacks",
-      "where": "Miami, Florida",
-      "summary": "Australian Prime Minister Anthony Albanese met Sam Altman and the heads of two other AI developers in Miami on Sunday 13 December, beside the G20 summit, after cyberattacks on Australian companies including Woolworths and Australia Post. OpenAI said it had so far found no evidence connecting its models to the incidents it examined; the statement does not say which incidents those were. Albanese said the talks covered Australian access to the most advanced models for cyber defence, according to a report citing his press conference. Altman offered OpenAI's help and called AI security one of the company's main concerns.",
-      "sources": [
-        {
-          "name": "3News",
-          "url": "https://3news.com/tech/openai-altman-albanese-australia-hacks"
-        },
-        {
-          "name": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/altman-openai-no-evidence-australian-cyberattacks/"
         }
       ],
       "impacts": []
@@ -4228,23 +4185,184 @@
           "why": "The statistics bureau tied the doubling of electronics profits to demand for computing chips, which supports China's largest chipmaker indirectly."
         }
       ]
-    }
-  ],
-  "calendar": [
+    },
     {
+      "id": "e208",
+      "date": "2026-12-27",
+      "people": [
+        "trump",
+        "xi",
+        "huang",
+        "fouquet"
+      ],
+      "title": "Trump reverses course and says he will not sign the chip export bill but will let it become law",
+      "where": "",
+      "summary": "In a Truth Social post on Sunday, Trump wrote that he will not sign the Export Controls Modernization Act but will allow it to go ahead, calling it unnecessary and damaging to relations with China; three days earlier he had said he would sign it. Reports say the bill becomes law without his signature on 1 January. He wrote that a large Chinese purchase of US farm goods he said was being prepared is now dead, without giving evidence, and no cancelled orders had been confirmed by Beijing as of Monday. China's foreign and commerce ministries had already warned of countermeasures, and no new measure had been announced in the reports read.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+        },
+        {
+          "name": "Investing.com via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The limits on chip equipment sales and servicing in China now look set to become law on 1 January, and the president's criticism of the bill adds doubt about how strictly it will be applied and how China will respond."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The ban on its most advanced chips in China becomes statute and Congress gains a say over licences for weaker chips, while Trump himself now describes the relationship with China as damaged, raising the risk of retaliation."
+        },
+        {
+          "company": "amd",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The same limits apply to AMD's AI chips, though it describes its China AI chip sales as not material at present."
+        },
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Limits on chip-making machinery for China would constrain Chinese chipmakers' production; the share fell for a fifth session on Monday."
+        }
+      ]
+    },
+    {
+      "id": "e209",
       "date": "2026-12-28",
-      "what": "Megaspeed, the Singapore cloud company at the centre of the Nvidia chip diversion allegations, is due to be charged in a Singapore court with two offences involving criminal proceeds (date from court records, reported by AFP)",
+      "people": [
+        "trump",
+        "xi",
+        "huang"
+      ],
+      "title": "Asian chip shares fall after Trump clears the way for the chip bill: KOSPI down 2%, SMIC down 4.9% at midday",
+      "where": "",
+      "summary": "Asian markets fell on Monday after Trump said the chip export bill would become law. Reuters reported South Korea's KOSPI down 2%, Japan's Nikkei down 0.7%, Taiwan's benchmark down 0.4% and Nasdaq futures down 0.6%, with SK Hynix and Samsung Electronics leading losses in Seoul according to AFP. In Hong Kong the Hang Seng was down 1% at 22,462 at midday and the technology index 2.5% lower; SMIC fell 4.9% to HK$41.9, a fifth straight loss that takes its decline over the run to 16.4%. These are intraday figures, not closing levels.",
+      "sources": [
+        {
+          "name": "Reuters via AOL",
+          "url": "https://www.aol.com/articles/stocks-hesitant-us-bill-curb-010434000.html"
+        },
+        {
+          "name": "AFP via Kuwait Times",
+          "url": "https://kuwaittimes.com/article/56297/business/asian-chip-stocks-sink-as-trump-lets-export-bill-become-law/"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309842335"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "smic",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "The share was down 4.9% at midday and has lost 16.4% over five sessions as limits on chip-making equipment for China move towards becoming law."
+        },
+        {
+          "company": "samsung",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share was among those leading losses in Seoul; the direct effect depends on how the law treats foreign-owned chip plants in China."
+        },
+        {
+          "company": "tsmc",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell with the sector while Taiwan's index lost a modest 0.4%; tighter AI chip export rules could trim orders linked to China."
+        }
+      ]
+    },
+    {
+      "id": "e210",
+      "date": "2026-12-28",
       "people": [
         "huang"
       ],
-      "expect": {
-        "strength": "weak",
-        "companies": [
-          "nvda"
-        ],
-        "note": "Larger if the charges or court papers describe how Nvidia chips were obtained or name Nvidia staff; Nvidia itself is not charged."
-      }
+      "title": "Singapore charges Megaspeed over the transfer of 576 servers with Nvidia chips worth about $162 million",
+      "where": "",
+      "summary": "Megaspeed was charged in a Singapore court on Monday with two offences under the law on proceeds of serious crime, as court records had indicated last week. Prosecutors allege it conspired with another company between January and May 2024 to transfer 512 Dell servers and 64 Asustek servers containing Nvidia chips, together valued at about $161.8 million. Police said five individuals and seven companies have now been charged over the transfers; Megaspeed's lawyer declined to comment, and the case returns to court on 22 February, Reuters reported. Nvidia is not charged and the reports carried no comment from it.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The charges were expected and Nvidia is not a defendant, but a criminal case could put more detail on how its chips were moved into the public record."
+        }
+      ]
     },
+    {
+      "id": "e211",
+      "date": "2026-12-27",
+      "people": [
+        "trump",
+        "warsh"
+      ],
+      "title": "Trump calls the Federal Reserve America's \"biggest and most dangerous enemy\" and demands the world's lowest rates",
+      "where": "",
+      "summary": "In a Truth Social post on Sunday night, Trump wrote that the Federal Reserve, rather than China or Russia, is the country's biggest and most dangerous enemy and that the US should have the lowest interest rate in the world. It is his sharpest attack since the Fed raised rates on 9 December and follows similar posts on 23 and 24 December. The reports read recorded no response from the Fed. Traders price about an 85% chance of another quarter-point rise on 27 January, according to CME data cited by Reuters, and the minutes of the December meeting are due on Wednesday.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/27/trump-calls-federal-reserve-americas-most-dangerous-enemy-in-push-for-lower-rates/"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309835854"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e212",
+      "date": "2026-12-27",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China says its two investigations into US trade practices are complete but withholds the findings",
+      "where": "",
+      "summary": "China's commerce ministry said on Sunday that the two investigations into US trade practices it opened in March have reached final conclusions, and that the results will be published at an appropriate time. The probes mirror two US trade cases launched in March, and the ministry has said China will take corresponding measures based on the findings. The deadline fell while the US chip export bill was awaiting Trump's decision, leaving Beijing with a ready basis for a response; no measure has been announced.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
+        },
+        {
+          "name": "Storm Media",
+          "url": "https://world.storm.mg/articles/1194872"
+        }
+      ],
+      "impacts": []
+    }
+  ],
+  "calendar": [
     {
       "date": "2026-12-29",
       "what": "China's export controls on robots take effect",
@@ -4271,7 +4389,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Larger if the minutes show broad support for raising rates again in January or point to a faster pace in 2027; trading volumes are thin in the holiday week."
+        "note": "Larger if the minutes show broad support for raising rates again in January, which markets price at about 85%, or point to a faster pace in 2027; trading volumes are thin in the holiday week."
       }
     },
     {
@@ -4328,7 +4446,7 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Last day for Trump to sign the chip export package before it would become law without his signature (ten days excluding Sundays from its presentation on 21 December; reports put the deadline at about New Year's Day). The Export Controls Modernization Act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. Trump said on 24 December that he will sign it and will not veto it; no signature had been reported by early 26 December, so it could come on any day. China's commerce and foreign ministries warned again on 25 December of countermeasures and supply chain \"chaos\", and Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs if the bill becomes law; no such measure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027. The current Congress ends on 3 January",
+      "what": "Date on which the chip export package is reported to become law without Trump's signature (ten days excluding Sundays from its presentation on 21 December). Trump wrote on 27 December that he will not sign the Export Controls Modernization Act but will let it go ahead, reversing his 24 December statement that he would sign it; he has not vetoed it. The act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. China's commerce and foreign ministries have warned of countermeasures and supply chain \"chaos\", Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs, and China's commerce ministry said on 27 December that its two investigations into US trade practices are complete without publishing findings; no countermeasure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027. Trump says a large Chinese farm purchase is now off, which Beijing has not confirmed. The current Congress ends on 3 January",
       "people": [
         "trump",
         "fouquet",
@@ -4342,13 +4460,13 @@
           "amd",
           "smic"
         ],
-        "note": "With Trump now saying he will sign, the open questions are the timing and China's response: rare earth curbs or other countermeasures would enlarge the effect on chip and equipment shares, while a restrained response or wide presidential discretion in applying the law would reduce it."
+        "note": "With the bill set to become law unsigned, the open questions are China's response and how strictly the administration applies it: rare earth curbs or other countermeasures would enlarge the effect on chip and equipment shares, while a restrained response or lenient enforcement by a president who opposes the law would reduce it."
       },
       "alerted": "2026-12-27"
     },
     {
       "date": "2027-01-02",
-      "what": "Tesla's fourth-quarter production and delivery figures, expected in early January: 2 January falls on a Saturday, so the report could come that day or on Monday 4 January (dates expected from past practice, reported; not confirmed by Tesla)",
+      "what": "Tesla's fourth-quarter production and delivery figures, expected around 2 January: that day is a Saturday and US markets are closed on 1 January, so the report could come on 2 January or on Monday 4 January (timing expected from past practice, reported; not confirmed by Tesla)",
       "people": [
         "musk"
       ],
@@ -4357,8 +4475,9 @@
         "companies": [
           "tsla"
         ],
-        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus cited by Goldman Sachs, reported), while Goldman estimates about 510,000; a clear miss or beat against the consensus decides the size."
-      }
+        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus, reported), with broker estimates from about 482,500 to about 510,000; more than about 483,900 would make 2026 a record year (reported), and a clear miss or beat against the consensus decides the size."
+      },
+      "alerted": "2026-12-28"
     },
     {
       "date": "2027-01-03",
@@ -4486,6 +4605,22 @@
       }
     },
     {
+      "date": "2027-01-14",
+      "what": "TSMC fourth-quarter 2026 earnings conference, 14:00 Taiwan time (date from TSMC's investor relations page; earlier listed here as an estimated 21 January)",
+      "people": [
+        "huang"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "tsmc",
+          "nvda",
+          "asml"
+        ],
+        "note": "TSMC's 2027 spending plan and AI demand outlook set the tone for chip and equipment shares; a cautious outlook after the recent AI sell-off would enlarge the effect."
+      }
+    },
+    {
       "date": "2027-01-18",
       "what": "World Economic Forum annual meeting in Davos, 18 to 22 January; Lagarde attends as ECB president before her term ends on 7 February and has been cleared to chair the forum afterwards (reported by Reuters), and Trump has been invited (attendance not confirmed)",
       "people": [
@@ -4526,22 +4661,6 @@
     },
     {
       "date": "2027-01-21",
-      "what": "TSMC fourth-quarter results (date expected by earnings calendar sites from past practice; TSMC has not confirmed it, and one site estimates 14 January instead)",
-      "people": [
-        "huang"
-      ],
-      "expect": {
-        "strength": "moderate",
-        "companies": [
-          "tsmc",
-          "nvda",
-          "asml"
-        ],
-        "note": "TSMC's 2027 spending plan and AI demand outlook set the tone for chip and equipment shares; a cautious outlook after the recent AI sell-off would enlarge the effect."
-      }
-    },
-    {
-      "date": "2027-01-21",
       "what": "EU leaders' summit on the 2028 to 2034 budget, after the December talks were postponed (date reported by dpa); further loans to Ukraine for 2027 are also due to be discussed in January",
       "people": [
         "merz"
@@ -4573,7 +4692,7 @@
           "usgrowth",
           "usbanks"
         ],
-        "note": "Markets priced roughly an 85% chance of another quarter-point rise after November's inflation gauge came in above forecasts on 23 December (reported), and several Fed officials have said they favour higher rates, while Trump says he is disappointed that rates are not falling; a pause or a larger move would enlarge the effect."
+        "note": "Markets price roughly an 85% chance of another quarter-point rise and about 61% for a further move in March (CME data, reported), and several Fed officials have said they favour higher rates, while Trump has called the Fed the country's most dangerous enemy and demands lower rates; a pause or a larger move would enlarge the effect."
       }
     },
     {
@@ -4592,7 +4711,7 @@
     },
     {
       "date": "2027-01-27",
-      "what": "Tesla fourth-quarter results (date estimated by an earnings calendar site; not confirmed by Tesla)",
+      "what": "Tesla fourth-quarter results (late January date estimated by earnings calendar sites; not confirmed by Tesla, which usually gives the date with its early-January delivery figures)",
       "people": [
         "musk"
       ],
