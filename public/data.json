@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "people": [
     {
       "id": "musk",
@@ -1953,66 +1953,6 @@
         {
           "name": "Eunews (17 December)",
           "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e87",
-      "date": "2026-12-14",
-      "people": [
-        "trump"
-      ],
-      "title": "US signs interim trade deals with Vietnam and India on the first day of the G20",
-      "where": "Trump National Doral, Doral, Florida",
-      "summary": "Trump signed trade agreements with Vietnam and India on the sidelines of the G20 summit and described them as interim. He said Vietnam would remove tariffs on most US exports and buy US farm goods and Boeing aircraft, and the White House put the value of Vietnamese deals at $19.2 billion; the US tariff rate on Vietnamese goods was not stated at the signing. Few details of the India deal were released; the US trade representative said it aims to lift two-way trade to $500 billion a year by 2030.",
-      "sources": [
-        {
-          "name": "BBC via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/us-signs-trade-deals-vietnam-040803105.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e88",
-      "date": "2026-12-14",
-      "people": [
-        "merz",
-        "trump"
-      ],
-      "title": "Merz confronts Russia's foreign minister over Ukraine at the G20; Trump singles out his speech",
-      "where": "Trump National Doral, Doral, Florida",
-      "summary": "In the G20 working session on 14 December Merz challenged Russian foreign minister Sergei Lavrov over the war in Ukraine, rejected Moscow's stated justification for it and said the key to peace lay with Russia. At the leaders' dinner that evening Trump called the German speech the strongest of the day. The report contains nothing on trade or the economy.",
-      "sources": [
-        {
-          "name": "dpa via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-singles-merz-strong-speech-041843384.html"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e89",
-      "date": "2026-12-14",
-      "people": [
-        "musk"
-      ],
-      "title": "SpaceX targets 20 December for its next Starship flight and a first catch of both stages; US regulator issues the licence",
-      "where": "",
-      "summary": "SpaceX is aiming to launch Starship's sixteenth flight from Starbase in Texas on Sunday 20 December, with further attempts possible on 21 and 22 December, and plans to catch both the booster and the ship with the launch tower for the first time. The US aviation regulator issued an updated licence covering the launch and both catch attempts, made public on 15 December, and SpaceX closed 1.6% higher that day. SpaceX said a small fire at its Starbase test site late on 15 December was unrelated to the vehicle and caused no injuries. Separately, SpaceX president Gwynne Shotwell and her husband committed to donate shares to about two million children's Trump Accounts.",
-      "sources": [
-        {
-          "name": "TipRanks, citing Space.com",
-          "url": "https://www.tipranks.com/news/spacex-targets-starship-flight-16-for-sunday-can-it-achieve-a-first-ever-double-catch"
-        },
-        {
-          "name": "Yahoo Finance (licence)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html"
-        },
-        {
-          "name": "Yahoo Finance (test site fire)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-says-starbase-fire-unrelated-145716261.html"
         }
       ],
       "impacts": []
@@ -4247,9 +4187,9 @@
         "xi",
         "huang"
       ],
-      "title": "Asian chip shares fall after Trump clears the way for the chip bill: KOSPI down 2%, SMIC down 4.9% at midday",
+      "title": "Asian chip shares fall after Trump clears the way for the chip bill: Hang Seng closes 1.38% lower, SMIC down 5.6%",
       "where": "",
-      "summary": "Asian markets fell on Monday after Trump said the chip export bill would become law. Reuters reported South Korea's KOSPI down 2%, Japan's Nikkei down 0.7%, Taiwan's benchmark down 0.4% and Nasdaq futures down 0.6%, with SK Hynix and Samsung Electronics leading losses in Seoul according to AFP. In Hong Kong the Hang Seng was down 1% at 22,462 at midday and the technology index 2.5% lower; SMIC fell 4.9% to HK$41.9, a fifth straight loss that takes its decline over the run to 16.4%. These are intraday figures, not closing levels.",
+      "summary": "Asian markets fell on Monday after Trump said the chip export bill would become law. Reuters reported South Korea's KOSPI down 2% and Japan's Nikkei down 0.7% during the session, with SK Hynix and Samsung Electronics leading losses in Seoul according to AFP. In Hong Kong, in the first session after Christmas, the Hang Seng closed 1.38% lower at 22,383.55 and the technology index lost 3.48%; SMIC fell 5.63%, Hua Hong 6.42%, Xiaomi more than 5% and Alibaba about 3%. Reports on Tuesday morning described a partial rebound across the region.",
       "sources": [
         {
           "name": "Reuters via AOL",
@@ -4260,8 +4200,8 @@
           "url": "https://kuwaittimes.com/article/56297/business/asian-chip-stocks-sink-as-trump-lets-export-bill-become-law/"
         },
         {
-          "name": "Longbridge",
-          "url": "https://longbridge.com/en/news/309842335"
+          "name": "N Globe News",
+          "url": "https://nglobenews.com/en/article/hong-kong-hang-seng-closes-down-138-percent-chip-stocks-2026-12-28"
         }
       ],
       "impacts": [
@@ -4269,7 +4209,7 @@
           "company": "smic",
           "dir": "negative",
           "strength": "moderate",
-          "why": "The share was down 4.9% at midday and has lost 16.4% over five sessions as limits on chip-making equipment for China move towards becoming law."
+          "why": "The share closed 5.63% lower, extending a run of losses as limits on chip-making equipment for China move towards becoming law."
         },
         {
           "company": "samsung",
@@ -4282,6 +4222,18 @@
           "dir": "negative",
           "strength": "weak",
           "why": "The share fell with the sector while Taiwan's index lost a modest 0.4%; tighter AI chip export rules could trim orders linked to China."
+        },
+        {
+          "company": "xiaomi",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell more than 5% with Hong Kong technology stocks; the chip law affects it indirectly through access to advanced chips for its AI and car units."
+        },
+        {
+          "company": "baba",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share lost about 3% as tighter limits on advanced AI chips weigh on Chinese cloud and AI developers."
         }
       ]
     },
@@ -4360,6 +4312,282 @@
         }
       ],
       "impacts": []
+    },
+    {
+      "id": "e213",
+      "date": "2026-12-28",
+      "people": [
+        "trump",
+        "xi",
+        "merz"
+      ],
+      "title": "US strikes military sites in the Port of Havana; China condemns the attack and Berlin questions its legal basis",
+      "where": "",
+      "summary": "Trump announced that US forces struck a military facility and naval shipyard in the Port of Havana, which he said were used to build and test attack drones, and called the operation completely successful; he was reported to have told the Wall Street Journal that further strikes were not anticipated. China's foreign ministry called the strike a serious violation of international law and of Cuba's sovereignty. A German government spokesman said Berlin had not seen sufficient evidence to justify the strike under international law; Merz had not commented personally in the reports read. In Congress, several members of both parties questioned the lack of authorisation.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "US shares slipped and oil briefly rose on the news, but losses narrowed by the close after Trump was reported to say no further strikes were expected."
+        }
+      ]
+    },
+    {
+      "id": "e214",
+      "date": "2026-12-28",
+      "people": [
+        "trump",
+        "musk",
+        "huang"
+      ],
+      "title": "Wall Street slips after the Cuba strike: S&P 500 down 0.16% at 7,418.97; chip index recovers to close 0.8% higher",
+      "where": "",
+      "summary": "The S&P 500 closed 0.16% lower at 7,418.97, the Nasdaq Composite fell 0.38% to 25,090.63 and the Dow lost 0.11% to 50,481.92 in thin holiday trading, according to a market report. Coverage tied the decline to the US strike on Cuba and early weakness in chip shares, but the Philadelphia semiconductor index reversed a morning loss to end 0.84% higher, with Nvidia flat at $141.85 and AMD up 0.6%. Tesla was down about 3% during the session, the largest fall among the biggest companies in live coverage, and rare earth miners jumped on concern about Chinese export curbs. The 10-year Treasury yield was unchanged at 5.04%.",
+      "sources": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The Nasdaq 100 fell 0.28% in a quiet session, with geopolitical news and expected Fed rate rises weighing on large technology shares."
+        }
+      ]
+    },
+    {
+      "id": "e215",
+      "date": "2026-12-28",
+      "people": [
+        "fouquet",
+        "trump"
+      ],
+      "title": "ASML's US-listed shares rise 4.3% as investors weigh how strictly the unsigned chip law will be enforced",
+      "where": "",
+      "summary": "ASML's New York-listed shares closed 4.28% higher at $1,402.11 on Monday, recovering part of the fall that followed Congress's passage of the chip export package. One market commentary attributed the gain to a reading that Trump's refusal to sign the law suggests his administration may not enforce it aggressively; that is an interpretation, not a stated policy. Dutch reporting noted that the package includes the MATCH Act, which could bar ASML from exporting older machines to China, and cited an analyst estimate from November that it could cut ASML's revenue by about 10%.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/"
+        },
+        {
+          "name": "NL Times",
+          "url": "https://nltimes.nl/2026/12/28/turmoil-american-law-blocking-asmls-china-exports-may-sent-back-congress"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "asml",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share recovered 4.3% on hopes of lenient enforcement, but the law's limits on China sales and servicing are still due to take effect and nothing about them has changed."
+        }
+      ]
+    },
+    {
+      "id": "e216",
+      "date": "2026-12-28",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "title": "China repeats its warning of countermeasures over the chip law; a rare earth pause that ends on 10 January is seen as the first test",
+      "where": "",
+      "summary": "China's foreign ministry spokeswoman Mao Ning said the chip legislation departs from the understanding reached between Xi and Trump and that China will respond with resolute countermeasures if it is fully enforced; China's embassy in Washington said nobody stands to gain. No specific measure has been announced. A market report noted that China's published pause on broader rare earth export controls ends on 10 January and that the commerce ministry has said extension notices will follow, making a routine renewal or a delay an early signal of Beijing's intentions.",
+      "sources": [
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e217",
+      "date": "2026-12-28",
+      "people": [
+        "altman"
+      ],
+      "title": "Financial Times: OpenAI is behind its fourth-quarter revenue targets and some investors doubt a 2027 listing",
+      "where": "",
+      "summary": "The Financial Times is reported to say that OpenAI is trailing its own fourth-quarter revenue targets, that growth has slowed since annualised revenue reached about $50 billion, and that the company used $13.5 billion of cash last quarter. Some prospective investors are reported to doubt that it can list in the first half of 2027 as planned and to have resisted the valuation it is seeking. President Greg Brockman is reported to have told staff that revenue is now the main measure, with plans for custom models, more advertising and wider sales through cloud partners including Microsoft and Amazon. OpenAI was not quoted publicly in the reports read.",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "msft",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "Microsoft is a major OpenAI shareholder and cloud supplier, so slower OpenAI revenue and a delayed listing would weigh on the value of its stake and on related Azure demand; the report adds to concerns already known."
+        },
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "OpenAI's reported commitments of about $600 billion for computing through 2030 underpin AI chip demand, and missed revenue targets raise doubts about how much of that spending is affordable."
+        }
+      ]
+    },
+    {
+      "id": "e218",
+      "date": "2026-12-28",
+      "people": [
+        "musk"
+      ],
+      "title": "US judge closes the investor fund created by Musk's and Tesla's 2018 settlement with the securities regulator",
+      "where": "",
+      "summary": "A federal judge in Manhattan closed the fund set up under the 2018 settlement between Musk, Tesla and the US securities regulator over Musk's posts about taking Tesla private, Reuters reported. The fund paid $41.53 million to 3,350 investors, and the remaining $448,830 goes to the US Treasury. Musk and Tesla each paid $20 million in 2018 without admitting wrongdoing.",
+      "sources": [
+        {
+          "name": "Reuters via WHBL",
+          "url": "https://whbl.com/2026/12/28/us-judge-closes-musk-tesla-fund-created-through-sec-settlement/"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e219",
+      "date": "2026-12-28",
+      "people": [
+        "huang"
+      ],
+      "title": "Filing shows Huang gave away 933,000 Nvidia shares on 22 December",
+      "where": "",
+      "summary": "A regulatory filing dated 28 December shows that Huang transferred 933,000 Nvidia shares as gifts on 22 December: 622,000 to his charitable foundation and 311,000 to a donor-advised fund. The filing lists about 500.7 million shares still held through his living trust. Gifts of this kind do not involve a sale on the market.",
+      "sources": [
+        {
+          "name": "The Filing Fool (Form 4 summary)",
+          "url": "https://www.thefilingfool.com/filing/0001197649-26-000017"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e220",
+      "date": "2026-12-28",
+      "people": [
+        "leijun"
+      ],
+      "title": "A Xiaomi-run fund takes 9.68% of CRRC's electric drive unit, days after Xiaomi agreed to raise its stake in battery maker CALB",
+      "where": "",
+      "summary": "An investment fund run by a Xiaomi company and controlled by Lei Jun agreed to pay RMB 300 million for 9.68% of Hunan CRRC Times Electric Drive Technology, according to a filing reported on Monday; the parent, Zhuzhou CRRC Times Electric, adds RMB 800 million and keeps control. The unit is reported to make the front drive motor for Xiaomi's newest SUVs. Days earlier Xiaomi agreed to lift its holding in battery maker CALB to about 5.71% through a share purchase of roughly $99 million.",
+      "sources": [
+        {
+          "name": "Electric-Vehicles.com",
+          "url": "https://eletric-vehicles.com/xiaomi/xiaomi-fund-takes-9-7-stake-in-crrcs-ev-drive-unit-for-45-million/"
+        },
+        {
+          "name": "Global China EV",
+          "url": "https://www.globalchinaev.com/post/xiaomi-lifts-calb-stake-to-about-5-7-to-deepen-battery-ties"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "xiaomi",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "Stakes in a motor supplier and a battery supplier tighten Xiaomi's hold on parts for its car business, but the sums are small relative to the company."
+        }
+      ]
+    },
+    {
+      "id": "e221",
+      "date": "2026-12-28",
+      "people": [
+        "blume"
+      ],
+      "title": "DAX rises 0.57% to 26,454 for a sixth straight gain while carmakers fall on weak Chinese car-industry profits",
+      "where": "",
+      "summary": "The DAX closed 0.57% higher at 26,454.58 on Monday, its sixth gain in a row and the highest close since mid-November, with Rheinmetall up 3.19% after the US strike on Cuba lifted defence shares. Carmakers were the weakest group: BMW fell 1.21%, Volkswagen preferred shares 1.12% to €68.66 and Mercedes-Benz 0.88%. A market report linked the falls to Chinese data showing car-industry profits down 28.5% in the first eleven months, profit-taking after the previous week's rally and, for Volkswagen, the end of the strike truce on 31 December, while noting no single confirmed trigger.",
+      "sources": [
+        {
+          "name": "aktiencheck.de (market close)",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+        },
+        {
+          "name": "aktiencheck.de (Volkswagen)",
+          "url": "https://aktiencheck.de/artikel/warum-faellt-volkswagen-aktie-heute-28-dezember-2026"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "vow",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell 1.12% with weak Chinese car-industry profit data and warning strikes possible from January."
+        },
+        {
+          "company": "bmw",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell 1.21%, the weakest in the DAX, after data showing a sharp fall in Chinese car-industry profits."
+        },
+        {
+          "company": "mbg",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The share fell 0.88% with the sector and without company news."
+        }
+      ]
+    },
+    {
+      "id": "e222",
+      "date": "2026-12-29",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "Asian shares rebound on Tuesday: Taiwan up 2.4%, KOSPI up 1.8% and the Hang Seng up 1.1% during the session",
+      "where": "",
+      "summary": "Asian markets recovered on Tuesday from Monday's falls, with a market report showing Taiwan's benchmark up 2.4%, South Korea's KOSPI up 1.8%, Japan's Nikkei up 1.2% and the Hang Seng up 1.1% during the session; SK Hynix gained 2.1% and TSMC 1%. The report said investors were reassured that Cuba had not retaliated immediately after the US strikes and were looking ahead to the Federal Reserve minutes on Wednesday. The US chip restrictions are still expected to take effect on 1 January and Beijing has not specified any countermeasure. These are intraday figures, not closing levels.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "tsmc",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The share rose about 1% as Taiwan's market recovered Monday's loss; the chip law and China's response remain open."
+        }
+      ]
     }
   ],
   "calendar": [
@@ -4423,8 +4651,15 @@
       }
     },
     {
+      "date": "2026-12-31",
+      "what": "Merz's New Year's address is broadcast (annual address; date from broadcast listings)",
+      "people": [
+        "merz"
+      ]
+    },
+    {
       "date": "2027-01-01",
-      "what": "Date Trump set in August for raising US tariffs on Canadian cars, trucks, parts and steel to 50%; no formal order had been issued and no deal announced according to reports on 26 December. Progress is reported on low-tariff quotas for vehicles and parts while steel and US conditions on Canada's other trade deals remain unresolved; the US trade representative has described the talks as close, Canada's prime minister Carney says he will not sign a bad deal, and the US ambassador has said the date could be briefly extended if talks progress (all reported)",
+      "what": "Date Trump set in August for raising US tariffs on Canadian cars, trucks, parts and steel to 50%; no formal order had been issued and no deal announced according to reports on 28 December. Progress is reported on low-tariff quotas for vehicles and parts while steel and US conditions on Canada's other trade deals remain unresolved; the US trade representative has described the talks as close, Canada's prime minister Carney says he will not sign a bad deal, and the US ambassador has said the date could be briefly extended if talks progress (all reported)",
       "people": [
         "trump"
       ]
@@ -4446,7 +4681,7 @@
     },
     {
       "date": "2027-01-01",
-      "what": "Date on which the chip export package is reported to become law without Trump's signature (ten days excluding Sundays from its presentation on 21 December). Trump wrote on 27 December that he will not sign the Export Controls Modernization Act but will let it go ahead, reversing his 24 December statement that he would sign it; he has not vetoed it. The act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. China's commerce and foreign ministries have warned of countermeasures and supply chain \"chaos\", Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs, and China's commerce ministry said on 27 December that its two investigations into US trade practices are complete without publishing findings; no countermeasure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027. Trump says a large Chinese farm purchase is now off, which Beijing has not confirmed. The current Congress ends on 3 January",
+      "what": "Date on which the chip export package is reported to become law without Trump's signature (ten days excluding Sundays from its presentation on 21 December). Trump wrote on 27 December that he will not sign the Export Controls Modernization Act but will let it go ahead, reversing his 24 December statement that he would sign it; he has not vetoed it. The act, combining the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, passed the Senate without objection on 20 December and the House by 331 to 0 on 21 December. China's commerce and foreign ministries have warned of countermeasures and supply chain \"chaos\", Reuters reported on 23 December that Beijing is weighing broad rare earth export curbs, and China's commerce ministry said on 27 December that its two investigations into US trade practices are complete without publishing findings; China's foreign ministry repeated on 28 December that it will respond with resolute countermeasures if the law is fully enforced; no countermeasure has been announced, and the US-China trade truce was extended on 23 December to 10 July 2027. Trump says a large Chinese farm purchase is now off, which Beijing has not confirmed. The current Congress ends on 3 January",
       "people": [
         "trump",
         "fouquet",
@@ -4475,7 +4710,7 @@
         "companies": [
           "tsla"
         ],
-        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus, reported), with broker estimates from about 482,500 to about 510,000; more than about 483,900 would make 2026 a record year (reported), and a clear miss or beat against the consensus decides the size."
+        "note": "Analysts expect about 477,000 deliveries (Visible Alpha consensus, reported), with broker estimates from about 482,500 to about 510,000 and another reported average near 479,600; about 483,900 is the reported threshold for a record, and a clear miss or beat against the consensus decides the size."
       },
       "alerted": "2026-12-28"
     },
@@ -4511,7 +4746,7 @@
     },
     {
       "date": "2027-01-05",
-      "what": "Huang is reported to plan an invitation-only keynote of about an hour at CES in Las Vegas at noon local time, plus an analyst briefing, covering open-source AI models and robotics (details reported, citing The Information; not confirmed by Nvidia or the organiser). CES runs 6 to 9 January",
+      "what": "Huang is reported to plan a separate invitation-only event for media and analysts in Las Vegas on 5 January, described in earlier reports as a keynote of about an hour at noon local time plus an analyst briefing, covering open AI models, robotics and possibly Nvidia's proposed server leasing model (reported, citing The Information and TrendForce; his name is not on Nvidia's official CES schedule). CES runs 6 to 9 January, and an Nvidia executive is listed to discuss orbital computing with SpaceX's Starlink head on 6 January (reported)",
       "people": [
         "huang"
       ],
@@ -4572,6 +4807,25 @@
           "usbanks"
         ],
         "note": "The last jobs report before the Fed's 27 January decision, with a rate rise largely priced in; a clearly weak report would lower those odds and a strong one would raise expectations of further rises."
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "what": "China's published pause on broader rare earth export controls ends; the commerce ministry has said notices extending it will follow (reported by a market news site, not confirmed against the ministry's own notice). Reuters reported on 23 December that Beijing is weighing broad rare earth curbs in response to the US chip law",
+      "people": [
+        "xi",
+        "trump"
+      ],
+      "expect": {
+        "strength": "moderate",
+        "companies": [
+          "vow",
+          "bmw",
+          "mbg",
+          "tsla",
+          "nvda"
+        ],
+        "note": "A routine renewal would have little effect; a delay, new conditions or wider curbs would hit carmakers and chip companies that depend on rare earth magnets and materials and would put the trade truce in doubt."
       }
     },
     {
