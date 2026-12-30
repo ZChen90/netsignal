@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "people": [
     {
       "id": "musk",
@@ -1933,346 +1933,6 @@
       ]
     },
     {
-      "id": "e36",
-      "date": "2026-12-15",
-      "people": [
-        "lagarde"
-      ],
-      "title": "European Parliament approves Pablo Hernández de Cos as the next ECB president",
-      "where": "Brussels",
-      "summary": "The European Parliament voted on 15 December by 477 to 89, with 37 abstentions, to approve Pablo Hernández de Cos as Christine Lagarde's successor at the ECB, after its economic committee backed him on 7 December. A day earlier the ECB's Governing Council said it had no objection to him or to the two nominees for its executive board, Laurence Boone and Markus Brunnermeier. Lagarde is due to step down on 7 February 2027 and Hernández de Cos to start the next day; EU leaders gave their final approval at their summit on 17 December.",
-      "sources": [
-        {
-          "name": "PiQ Markets",
-          "url": "https://piqmarkets.com/story/meps-back-de-cos-for-ecb-president-in-non-binding-committee-vote"
-        },
-        {
-          "name": "LB.ua, citing the European Parliament",
-          "url": "https://en.lb.ua/news/2026/12/15/54668_european_parliament_backs_pablo.html"
-        },
-        {
-          "name": "Eunews (17 December)",
-          "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e90",
-      "date": "2026-12-15",
-      "people": [
-        "huang"
-      ],
-      "title": "Nvidia is reported to have halted China shipments of several export-compliant AI chips; the share closes at its lowest since May 2025",
-      "where": "",
-      "summary": "Reuters reported, citing sources, that Nvidia told Chinese customers it is suspending shipments of four products it is allowed to sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December shipments of the RTX Pro 5500; no reason or duration was given and Nvidia did not comment. Customers in China and Hong Kong accounted for $11.05 billion of revenue in the quarter to 25 October. The share fell 3.1% on 14 December to $123.62, below its level before Huang's reinstatement, and a further 3.6% on 15 December to $119.22, its lowest close since May 2025, while AMD rose 1.8%.",
-      "sources": [
-        {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026"
-        },
-        {
-          "name": "Stock Analysis",
-          "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/"
-        },
-        {
-          "name": "The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "negative",
-          "strength": "strong",
-          "why": "A halt to compliant China sales, if it lasts, removes a market that brought in about $11 billion last quarter, and the reason is unexplained."
-        },
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Alibaba was reported in October to be among the largest buyers of the chips whose shipments were cancelled."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Tencent was reported in October to be among the largest buyers of the chips whose shipments were cancelled."
-        },
-        {
-          "company": "smic",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "Chinese buyers cut off from Nvidia products turn to domestically made chips."
-        },
-        {
-          "company": "amd",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "AMD rose while Nvidia fell, and it sells competing chips under the same export rules."
-        }
-      ]
-    },
-    {
-      "id": "e91",
-      "date": "2026-12-15",
-      "people": [
-        "trump",
-        "xi"
-      ],
-      "title": "Trump and Xi dine for two and a half hours with no truce extension announced; China's account says Trump is willing to export more chips",
-      "where": "Trump National Doral, Doral, Florida",
-      "summary": "Trump hosted Xi for a private dinner after the G20 closed, their fourth meeting this year; the White House said the talks lasted about two and a half hours and no agreement was announced. Chinese state media reported that Trump said the US was willing to export more chips to China and that the two sides would cooperate on chips, without details; the White House had not confirmed this, and the Chinese account does not mention tariffs or the trade truce. Before the dinner US trade representative Jamieson Greer told Reuters that relations were on a path that should allow a short extension of the truce, which expires on 10 January.",
-      "sources": [
-        {
-          "name": "AP via The Korea Times",
-          "url": "https://www.koreatimes.co.kr/world/20261216/trump-gives-xi-vip-treatment-at-g20-but-little-substance-followed-meetings"
-        },
-        {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/articles/us-trade-chief-eyes-short-212442786.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A US willingness to allow more chip exports would help Nvidia, but it is reported only by the Chinese side and comes as Nvidia itself is reported to be halting China shipments."
-        }
-      ]
-    },
-    {
-      "id": "e92",
-      "date": "2026-12-15",
-      "people": [
-        "trump",
-        "fouquet",
-        "huang"
-      ],
-      "title": "House rejects the defence bill rule a second time, 212 to 216, leaving the MATCH Act and chip export measures unlikely to pass this year",
-      "where": "",
-      "summary": "The House Rules Committee approved a new rule for the $1.15 trillion defence policy bill by 8 votes to 3 on 14 December, and US-listed ASML shares fell 3.2% that day with other chip equipment makers. On 15 December the full House rejected that rule by 212 to 216, with four Republicans joining all Democrats, the second such defeat in two weeks. The incoming Democratic chair of the Armed Services Committee called passage this year increasingly unlikely, and senators said the bill may have to be taken up again by the new Congress in January; leaders warned members they could be recalled during the holiday break.",
-      "sources": [
-        {
-          "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
-        },
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "asml",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "A second failed vote makes it less likely that the MATCH Act limits on equipment sales and servicing in China become law this year."
-        },
-        {
-          "company": "nvda",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The AI chip export rules in the same bill are stalled with it."
-        },
-        {
-          "company": "amd",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "The AI chip export rules in the same bill are stalled with it."
-        },
-        {
-          "company": "smic",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Chinese chipmakers gain less protection if tighter US limits on rivals are delayed."
-        }
-      ]
-    },
-    {
-      "id": "e93",
-      "date": "2026-12-15",
-      "people": [
-        "musk"
-      ],
-      "title": "EU member states vote to approve Tesla's assisted-driving system across the bloc",
-      "where": "",
-      "summary": "The EU's Technical Committee on Motor Vehicles backed EU-wide approval of Tesla's supervised driving system, sold in Europe as Tesla Assisted Driving, by qualified majority on 15 December; how each country voted has not been published. The system is already available in 12 member states and would reach the other 15, including Germany, France and Spain, once the European Commission publishes its decision, which one report expects in January. Tesla shares were up about 3.5% in morning trading in New York; a later quote showed a gain of about 1%.",
-      "sources": [
-        {
-          "name": "Quartz",
-          "url": "https://qz.com/tesla-assisted-driving-eu-approval-stock-rises-121526"
-        },
-        {
-          "name": "GuruFocus via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-51-182403452.html"
-        },
-        {
-          "name": "TeslAnt",
-          "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "tsla",
-          "dir": "positive",
-          "strength": "moderate",
-          "why": "Approval opens a paid software subscription to 15 more EU countries, though the vote was widely expected and the Commission must still publish the decision."
-        }
-      ]
-    },
-    {
-      "id": "e94",
-      "date": "2026-12-15",
-      "people": [
-        "blume"
-      ],
-      "title": "Second round of Volkswagen wage talks ends without result; next round set for 7 January after the strike truce expires",
-      "where": "",
-      "summary": "Talks between Volkswagen and IG Metall on the company wage agreement for about 120,000 employees ended in Zwickau after roughly three hours without a result, after about 4,000 people demonstrated beforehand. The union says the company linked the future of the Zwickau, Emden and Hanover plants to conditions it has not defined and is seeking pay freezes and changes to working time; Volkswagen says competitiveness is the precondition for investment in German sites. IG Metall's bargaining commission meets on 21 December, the strike truce ends on 31 December and talks resume in Hanover on 7 January.",
-      "sources": [
-        {
-          "name": "IG Metall",
-          "url": "https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-15-rund-4000-menschen-stehen-in-zwickau-gegen-den-kahlschlag-bei-volkswagen-auf0"
-        },
-        {
-          "name": "Goldesel",
-          "url": "https://goldesel.de/aktien/news/vw-aktie-tarifrunde-endet-ohne-einigung-werkserhalt-bleibt-an-bedingungen-geknupft"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "vow",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "No deal before the truce ends keeps warning strikes possible from early January, an outcome the union had already signalled."
-        }
-      ]
-    },
-    {
-      "id": "e95",
-      "date": "2026-12-15",
-      "people": [
-        "xi"
-      ],
-      "title": "China's November factory output, retail sales and investment all miss forecasts; Hang Seng closes below 22,000",
-      "where": "",
-      "summary": "Industrial output rose 4.6% from a year earlier in November, down from 4.8% in October and below the 5% forecast in a Reuters poll, and retail sales grew 0.5% against an expected 0.7%. Fixed-asset investment fell 8.9% in the first eleven months, a steeper drop than expected. The Hang Seng closed 0.9% lower on 15 December and a further 0.77% lower at 21,956.81 on 16 December, with car makers and internet shares among the weakest and the technology index down 1.1%; reports also cited US rate worries after firm producer prices.",
-      "sources": [
-        {
-          "name": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly-ce7850dedc80f426"
-        },
-        {
-          "name": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40453817/china-hk-stocks-end-lower-on-weak-economic-data"
-        },
-        {
-          "name": "BBN Times (16 December close)",
-          "url": "https://www.bbntimes.com/companies/hong-kong-stock-exchange-today-hang-seng-falls-0-77-to-21-956-81-closing-below-22-000-on-fed-rate-fears"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "baba",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Retail sales growth of 0.5% points to weak consumer demand for online retailers."
-        },
-        {
-          "company": "tencent",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Weak domestic demand and falling internet shares weigh on the sector."
-        },
-        {
-          "company": "xiaomi",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "Weak consumer spending and falling car shares weigh on a maker of phones and electric cars."
-        }
-      ]
-    },
-    {
-      "id": "e96",
-      "date": "2026-12-15",
-      "people": [
-        "warsh",
-        "trump"
-      ],
-      "title": "Wall Street falls as core producer prices raise the odds of a January Fed rise above 80%; Trump tells the Fed to \"wise up\"",
-      "where": "",
-      "summary": "Core producer prices rose 0.4% in November, twice the forecast, and futures put the chance of another quarter-point Fed rise on 27 January at about 81%, according to CME FedWatch. The Dow fell 1.6% and turned negative for the year, the S&P 500 lost 1.3% and the Nasdaq 0.9%. New York Fed president John Williams said inflation was much too high and that he expects some further tightening next year, while Trump said at his closing G20 news conference that the Fed should lower rates to cut the government's interest costs.",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
-        },
-        {
-          "name": "FXStreet",
-          "url": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225"
-        },
-        {
-          "name": "IANS via Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/15/trump-asks-fed-to-wise-up-cut-rates/"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "usgrowth",
-          "dir": "negative",
-          "strength": "moderate",
-          "why": "Firmer core inflation makes a further rate rise in January more likely, which weighs on growth-stock valuations."
-        }
-      ]
-    },
-    {
-      "id": "e97",
-      "date": "2026-12-15",
-      "people": [
-        "altman"
-      ],
-      "title": "Altman and Brockman take a proposal for a federal AI agency to Washington after G20 sideline meetings",
-      "where": "Washington, DC",
-      "summary": "OpenAI's two top executives went to Washington on 15 December to present lawmakers and administration officials with their idea for a new federal agency to regulate AI, working with a similar international body, the Associated Press reported; Axios first reported the plan. Bloomberg reported that Altman met members of both chambers, including senators Mike Rounds and Mark Warner, and described common limits and safety standards as the aim, with an agency as one possible form. Warner said he agreed on the need for more AI safety but doubted a new agency would be created under the current administration.",
-      "sources": [
-        {
-          "name": "AP via News4JAX",
-          "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
-        },
-        {
-          "name": "Bloomberg via The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/dec/16/sam-altman-discussing-common-limits-on-ai-with-us-/"
-        }
-      ],
-      "impacts": []
-    },
-    {
-      "id": "e98",
-      "date": "2026-12-15",
-      "people": [
-        "arnault"
-      ],
-      "title": "LVMH falls to a 12-month low as luxury shares weaken in Paris",
-      "where": "",
-      "summary": "LVMH was down about 2.5% at around €371 in afternoon trading in Paris on 15 December, its lowest level in twelve months, and was among the weakest shares in the CAC 40. Kering and Hermès also fell, and a broker lowered its valuation of LVMH while keeping a positive rating. The report gives no single cause beyond a falling market and continued concern about demand.",
-      "sources": [
-        {
-          "name": "Idéal Investisseur",
-          "url": "https://ideal-investisseur.fr/en/stock-news/lvmh-shares-hit-a-12-month-low-and-fall-more-than-hermes-and-kering/31733.html"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "lvmh",
-          "dir": "negative",
-          "strength": "weak",
-          "why": "A new 12-month low reflects continued doubts about luxury demand rather than new company news."
-        }
-      ]
-    },
-    {
       "id": "e99",
       "date": "2026-12-16",
       "people": [
@@ -2629,34 +2289,6 @@
           "dir": "negative",
           "strength": "weak",
           "why": "More officials pointing to further rate rises supports higher yields, which weigh on growth-stock valuations; a January rise is already largely priced."
-        }
-      ]
-    },
-    {
-      "id": "e144",
-      "date": "2026-12-15",
-      "people": [
-        "busch"
-      ],
-      "title": "Deutsche Bahn orders 105 commuter trains from Siemens Mobility for more than €1 billion",
-      "where": "",
-      "summary": "DB Regio ordered 105 Mireo City trains from Siemens Mobility for the Rhine-Main S-Bahn network, Deutsche Bahn said on 15 December. The order is worth more than €1 billion and is the first call-off under a framework contract; the trains are due to run on four lines from December 2033. Siemens closed at €255.75 on 18 December, down 1.7% over the week, a German market report said.",
-      "sources": [
-        {
-          "name": "Deutsche Bahn",
-          "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/DB-investiert-fuer-die-S-Bahn-Rhein-Main-in-105-neue-S-Bahnen-von-Siemens-14117596"
-        },
-        {
-          "name": "ad-hoc-news",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/siemens-aktie-db-bestellt-105-neue-s-bahnen-fuer-rhein-main/70688770"
-        }
-      ],
-      "impacts": [
-        {
-          "company": "sie",
-          "dir": "positive",
-          "strength": "weak",
-          "why": "A large rail order adds to the Mobility backlog, but revenue is spread over years and it is small relative to group sales."
         }
       ]
     },
@@ -4053,9 +3685,9 @@
       "people": [
         "trump"
       ],
-      "title": "No order issued days before the 1 January date for 50% tariffs on Canadian vehicles and steel; reports differ on whether they will take effect",
+      "title": "No order issued three days before the 1 January date for 50% tariffs on Canadian vehicles; talks continue",
       "where": "",
-      "summary": "Trump had still not issued a formal order to raise tariffs on Canadian vehicles, parts and steel to 50% from 1 January, the news agency IANS reported on Saturday, citing Politico. Negotiators are reported to have made progress on low-tariff quotas for vehicles and parts, while talks on steel and on US conditions for Canada's trade deals with other countries remain stuck. A US car industry official quoted anonymously said he would be surprised if the higher rate ever applied, whereas a trade lawyer close to the administration said preparations assume it will; Senator Jerry Moran said a deal could come within a few weeks.",
+      "summary": "Trump had still not issued a formal order to raise tariffs on Canadian vehicles, parts and steel to 50% from 1 January, the news agency IANS reported on Saturday, citing Politico. Negotiators are reported to have made progress on low-tariff quotas for vehicles and parts, while talks on steel and on US conditions for Canada's trade deals with other countries remain stuck. A US car industry official quoted anonymously said he would be surprised if the higher rate ever applied, whereas a trade lawyer close to the administration said preparations assume it will; Senator Jerry Moran said a deal could come within a few weeks. As of the evening of 29 December Trump had still not signed an order putting the higher rate in place, according to Canadian press reports; negotiators were still talking, Prime Minister Carney repeated that he will not rush into a bad deal, and Ontario's trade minister said he will spend most of January in the US lobbying lawmakers.",
       "sources": [
         {
           "name": "IANS via Prokerala",
@@ -4064,6 +3696,10 @@
         {
           "name": "GazeWire",
           "url": "https://gazewire.com/economy/trump-s-pledge-to-double-canadian-auto-tariffs-reaches-jan-1-deadline"
+        },
+        {
+          "name": "CP24",
+          "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/"
         }
       ],
       "impacts": []
@@ -4571,13 +4207,21 @@
         "trump",
         "xi"
       ],
-      "title": "Asian shares rebound on Tuesday: Taiwan up 2.4%, KOSPI up 1.8% and the Hang Seng up 1.1% during the session",
+      "title": "Asian shares rebound on Tuesday: Hang Seng closes 0.5% higher at 22,496 and SK Hynix gains about 4%",
       "where": "",
-      "summary": "Asian markets recovered on Tuesday from Monday's falls, with a market report showing Taiwan's benchmark up 2.4%, South Korea's KOSPI up 1.8%, Japan's Nikkei up 1.2% and the Hang Seng up 1.1% during the session; SK Hynix gained 2.1% and TSMC 1%. The report said investors were reassured that Cuba had not retaliated immediately after the US strikes and were looking ahead to the Federal Reserve minutes on Wednesday. The US chip restrictions are still expected to take effect on 1 January and Beijing has not specified any countermeasure. These are intraday figures, not closing levels.",
+      "summary": "Asian markets recovered on Tuesday from Monday's falls. The Hang Seng closed 0.50% higher at 22,496.09 and its technology index gained 0.48%, with Lenovo up 7.4% while Tencent slipped 1%; a market note put the KOSPI at 5,160.97 and the Nikkei at 60,755.81 at the close, with SK Hynix up about 4% in Seoul. Reports said investors were reassured that Cuba had not retaliated immediately after the US strikes and were looking ahead to the Federal Reserve minutes on Wednesday. The US chip restrictions are still expected to take effect on 1 January and Beijing has not specified any countermeasure.",
       "sources": [
         {
           "name": "Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/309954937"
+        },
+        {
+          "name": "Saxo",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026"
         }
       ],
       "impacts": [
@@ -4588,16 +4232,214 @@
           "why": "The share rose about 1% as Taiwan's market recovered Monday's loss; the chip law and China's response remain open."
         }
       ]
+    },
+    {
+      "id": "e223",
+      "date": "2026-12-29",
+      "people": [
+        "musk",
+        "altman"
+      ],
+      "title": "Musk and Altman are named among five technology chiefs due to testify at a House hearing on AI rules on 9 February",
+      "where": "",
+      "summary": "Frank Pallone, who is due to chair the House Energy and Commerce Committee when Democrats take control, announced a hearing on artificial intelligence for 9 February. The witness list names Elon Musk, Sam Altman, the chief executives of Alphabet and Meta and the head of another AI developer. Reports say the session will cover tougher federal rules, consumer protection, jobs, privacy, national security and the effect of data centres on power prices; none of the companies was reported to have commented, and the hearing itself changes no law.",
+      "sources": [
+        {
+          "name": "AFP via Yahoo Finance",
+          "url": "https://uk.finance.yahoo.com/news/musk-zuckerberg-altman-face-us-161122236.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e224",
+      "date": "2026-12-29",
+      "people": [
+        "huang"
+      ],
+      "title": "Reuters: Nvidia's hold on the AI chip market is loosening as customers weigh rivals and some distributors report cancellations",
+      "where": "",
+      "summary": "Reuters reported that large customers are turning to alternatives to Nvidia: Google is widening sales of its own AI chips and expects production at TSMC to roughly match Nvidia's next year, Meta has agreed to lease capacity for those chips, and a Microsoft executive said the company will keep developing its own. Some Nvidia distributors reported more order cancellations, which the report linked to the leadership upheaval, scrutiny of chips diverted to China and tighter financing. Nvidia says demand still exceeds supply and expects revenue to rise 75% in its coming fiscal year. The report added that congressional inquiries could run for a year or longer and that a senator has asked the FBI to examine company devices.",
+      "sources": [
+        {
+          "name": "Reuters via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "moderate",
+          "why": "Reported cancellations at distributors and customers shifting to other chips point to some loss of share, although Nvidia still forecasts 75% revenue growth."
+        },
+        {
+          "company": "amd",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The report names AMD among the alternatives customers are considering, without citing specific orders."
+        }
+      ]
+    },
+    {
+      "id": "e225",
+      "date": "2026-12-29",
+      "people": [
+        "huang"
+      ],
+      "title": "New York Times is reported to link Megaspeed to an $820 million server agreement with Alibaba",
+      "where": "",
+      "summary": "According to accounts of a New York Times investigation, Singapore-based Megaspeed pitched Alibaba on 1,500 Nvidia-powered servers for its Singapore cloud operations and an agreement worth $820 million followed, with Alibaba making advance payments. The same accounts say Megaspeed's Malaysian unit received more than $1.1 billion of Nvidia server shipments by September 2024 and that the firm became Nvidia's largest customer in Southeast Asia. The report is described as not establishing that export rules were broken. Megaspeed was charged in Singapore on 28 December in a separate matter.",
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/nvidia-jensen-huang-megaspeed-alibaba-deal/"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "nvda",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The details add to scrutiny of how Nvidia's chips reached Chinese buyers, but the report does not show a rule was broken."
+        }
+      ]
+    },
+    {
+      "id": "e226",
+      "date": "2026-12-29",
+      "people": [
+        "warsh",
+        "trump"
+      ],
+      "title": "Wall Street falls again as large technology shares slide: S&P 500 down 0.3% at 7,393.40 and the 10-year yield near 5.07%",
+      "where": "",
+      "summary": "The S&P 500 closed 25.57 points lower at 7,393.40, the Nasdaq Composite lost 0.6% to 24,936.33 and the Dow slipped 0.1% to 50,455.94, the Associated Press reported, citing a renewed drop in big technology shares. Micron fell about 4.5% on concern about Chinese memory competition, Nvidia lost 1.2%, and Alphabet fell about 1.5% after Google disclosed that an attacker had copied code from two of its Gemini models. Treasury yields rose after a weak seven-year note auction, with the 10-year near 5.07%, and a consumer confidence index fell to 92.2. ASML's US-listed shares closed 1.9% lower. The Federal Reserve's December minutes are due on Wednesday.",
+      "sources": [
+        {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+        },
+        {
+          "name": "Stock Titan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "usgrowth",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "The Nasdaq 100 fell 0.6% as heavily weighted technology shares declined and bond yields rose ahead of the Fed minutes."
+        }
+      ]
+    },
+    {
+      "id": "e227",
+      "date": "2026-12-28",
+      "people": [
+        "trump",
+        "xi"
+      ],
+      "title": "Pentagon removes Chinese memory chip maker CXMT from its list of Chinese military companies; memory shares fall",
+      "where": "",
+      "summary": "The US Defense Department disclosed on 28 December that it is removing CXMT, China's largest maker of DRAM memory chips, from its list of Chinese military companies, according to reports citing Reuters. The stated basis is an appeals court ruling in August that companies must be able to contest the evidence; the department said it could list CXMT again on other grounds, and Commerce Department export controls are unchanged. Memory chip shares fell: Samsung Electronics closed 2.7% lower and SK Hynix 3.7% lower on 28 December, and Micron lost about 4.5% on 29 December.",
+      "sources": [
+        {
+          "name": "VLSI.kr",
+          "url": "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "samsung",
+          "dir": "negative",
+          "strength": "weak",
+          "why": "A lighter US stance on a Chinese memory rival could add competition in DRAM; the share fell 2.7%, partly also on the US chip law."
+        }
+      ]
+    },
+    {
+      "id": "e228",
+      "date": "2026-12-29",
+      "people": [
+        "blume",
+        "busch"
+      ],
+      "title": "DAX gains for a seventh session, closing 0.15% higher at 26,493.64; Volkswagen and BMW rise more than 1%",
+      "where": "",
+      "summary": "Germany's DAX closed 0.15% higher at 26,493.64 on Tuesday, a seventh straight gain and, according to a market note, its highest close since mid-November. Siemens Energy led with a rise of 1.8%, Volkswagen preference shares gained 1.3% and BMW 1.2%, while Henkel, Merck and Bayer each lost about 1%. Reports gave no specific cause for the individual moves. Volkswagen's strike truce ends on 31 December.",
+      "sources": [
+        {
+          "name": "MS Aktuell",
+          "url": "https://ms-aktuell.de/welt/dax-aktuell-schluss-29-12-2026/"
+        },
+        {
+          "name": "Saxo",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "e229",
+      "date": "2026-12-29",
+      "people": [
+        "musk"
+      ],
+      "title": "SpaceX asks the US communications regulator to approve Lunarlink, a 605-satellite network around the Moon",
+      "where": "",
+      "summary": "SpaceX has applied to the Federal Communications Commission for a network called Lunarlink, according to reports on the filing. It would have 288 satellites in orbit around the Moon to serve the surface and 317 between the Earth and the Moon to serve spacecraft, each weighing about 2,500 kg and launched on Starship, with traffic relayed by laser to the existing Starlink network. The filing gives no launch date or cost and the regulator has yet to review it.",
+      "sources": [
+        {
+          "name": "Tesla North",
+          "url": "https://teslanorth.com/2026/12/29/spacex-lunarlink-moon-satellites-fcc"
+        },
+        {
+          "name": "New Atlas",
+          "url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application"
+        }
+      ],
+      "impacts": [
+        {
+          "company": "spacex",
+          "dir": "positive",
+          "strength": "weak",
+          "why": "The plan extends Starlink towards government and commercial lunar missions, but it is an early application with no timetable or revenue attached."
+        }
+      ]
+    },
+    {
+      "id": "e230",
+      "date": "2026-12-29",
+      "people": [
+        "musk"
+      ],
+      "title": "Musk says the Grok 4.8 model is in testing only inside SpaceX, Tesla and trusted partners",
+      "where": "",
+      "summary": "Musk wrote on Tuesday that the Grok 4.8 AI model is being beta tested within SpaceX, Tesla and unnamed trusted partners and is not yet a public release, Benzinga reported. He gave no release date or benchmark results. Prediction-market traders had put about a 90% chance on a release that day.",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64481580/elon-musk-grok-4-8-testing"
+        }
+      ],
+      "impacts": []
     }
   ],
   "calendar": [
-    {
-      "date": "2026-12-29",
-      "what": "China's export controls on robots take effect",
-      "people": [
-        "xi"
-      ]
-    },
     {
       "date": "2026-12-30",
       "what": "Christian Dior combined shareholder meeting on the reorganisation with the Arnault family holding company Agache, including the company's conversion into a partnership limited by shares (date given in the company's 23 December release); the combined entity would hold 49.76% of LVMH's capital and 65.55% of its votes (reported). The family has set its cash offer for the remaining Christian Dior shares at €426, to be filed with the French regulator in January and expected to open in the first quarter",
@@ -4658,8 +4500,15 @@
       ]
     },
     {
+      "date": "2026-12-31",
+      "what": "Xi's New Year's Eve address (annual address; date listed in a market note)",
+      "people": [
+        "xi"
+      ]
+    },
+    {
       "date": "2027-01-01",
-      "what": "Date Trump set in August for raising US tariffs on Canadian cars, trucks, parts and steel to 50%; no formal order had been issued and no deal announced according to reports on 28 December. Progress is reported on low-tariff quotas for vehicles and parts while steel and US conditions on Canada's other trade deals remain unresolved; the US trade representative has described the talks as close, Canada's prime minister Carney says he will not sign a bad deal, and the US ambassador has said the date could be briefly extended if talks progress (all reported)",
+      "what": "Date Trump set in August for raising US tariffs on Canadian cars, trucks, parts and steel to 50%; no formal order had been issued and no deal announced according to reports on 29 December. Progress is reported on low-tariff quotas for vehicles and parts while steel and US conditions on Canada's other trade deals remain unresolved; the US trade representative has described the talks as close, Canada's prime minister Carney says he will not sign a bad deal, and the US ambassador has said the date could be briefly extended if talks progress (all reported)",
       "people": [
         "trump"
       ]
@@ -4701,7 +4550,7 @@
     },
     {
       "date": "2027-01-02",
-      "what": "Tesla's fourth-quarter production and delivery figures, expected around 2 January: that day is a Saturday and US markets are closed on 1 January, so the report could come on 2 January or on Monday 4 January (timing expected from past practice, reported; not confirmed by Tesla)",
+      "what": "Tesla's fourth-quarter production and delivery figures, expected around 2 January: that day is a Saturday and US markets are closed on 1 January, so the report could come on 2 January or on Monday 4 January (timing expected from past practice, reported; not confirmed by Tesla); market sites put the analyst consensus near 477,000 vehicles, with individual estimates up to about 495,000 (reported)",
       "people": [
         "musk"
       ],
@@ -4951,7 +4800,7 @@
     },
     {
       "date": "2027-01-27",
-      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar, re-checked on 19 December; not confirmed against ASML's own calendar)",
+      "what": "ASML fourth-quarter 2026 results (date listed by MarketScreener's company calendar and by a Zacks note on 29 December; not confirmed against ASML's own calendar)",
       "people": [
         "fouquet"
       ],
@@ -5069,6 +4918,23 @@
       "people": [
         "lagarde"
       ]
+    },
+    {
+      "date": "2027-02-09",
+      "what": "House Energy and Commerce Committee hearing on AI rules, announced on 29 December by incoming chairman Frank Pallone; Musk, Altman and the chief executives of Alphabet and Meta are among five named witnesses (reported; no start time or agenda published)",
+      "people": [
+        "musk",
+        "altman"
+      ],
+      "expect": {
+        "strength": "weak",
+        "companies": [
+          "usgrowth",
+          "msft",
+          "spacex"
+        ],
+        "note": "Larger if lawmakers attach a concrete bill on mandatory safety testing or liability; smaller if it stays a general exchange with no legislation behind it."
+      }
     }
   ]
 }
